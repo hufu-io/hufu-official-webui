@@ -1,5 +1,5 @@
 variables:
-  RELEASE_NAME: "aptoken-web"
+  RELEASE_NAME: "aplink-web"
   CHART_TEMPLATE: "node-chart"
   ROLLOUT_STATUS_DISABLED: "false"
   CI_GCR_REPOSITORY: "$GCR_REPOSITORY/nftland/$RELEASE_NAME"
