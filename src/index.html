@@ -46,6 +46,9 @@
     <script async="" src="./assets/js"></script>
     <script>
       window.dataLayer = window.dataLayer || [];
+      if (window.navigator.language === "zh-CN" && window.location.pathname !== "/home.html") {
+        window.location = "home.html";
+      }
       function gtag() {
         dataLayer.push(arguments);
       }
@@ -149,25 +152,25 @@
         </script>
         <section class="hero wrapper">
           <div class="hero__body">
-            <h1>The secure app to store crypto yourself</h1>
+            <h1>The most secure APP to store crypto</h1>
             <ul class="features -blue">
               <li class="features__item">
                 <svg class="features__icon">
                   <use xlink:href="#check"></use>
                 </svg>
-                <div class="features__text">Store all your crypto and NFTs in one place</div>
+                <div class="features__text">Manage all your crypto and NFTs</div>
               </li>
               <li class="features__item">
                 <svg class="features__icon">
                   <use xlink:href="#check"></use>
                 </svg>
-                <div class="features__text">Trade 700+ assets on DEXes and earn interest</div>
+                <div class="features__text">Support 700+ assets on blockchain and DeFi finance</div>
               </li>
               <li class="features__item">
                 <svg class="features__icon">
                   <use xlink:href="#check"></use>
                 </svg>
-                <div class="features__text">No APlink account required</div>
+                <div class="features__text">No APLink account required</div>
               </li>
             </ul>
             <div class="appstore-btns hero__actions">
@@ -187,8 +190,8 @@
 
         <section>
           <header class="section-heading wrapper">
-            <h2 class="section-heading__title">All your crypto and NFTs in one place</h2>
-            <p class="section-heading__text">Take full control of your crypto, digital art, and other assets by storing privately and securely on your own device.</p>
+            <h2 class="section-heading__title">Multi-chain assets and NFTs in one wallet</h2>
+            <p class="section-heading__text">Take full control of your crypto and digital art by storing all the information privately and securely on your own device.</p>
           </header>
           <div class="assets-wrapper">
             <ul class="assets-list"></ul>
@@ -197,15 +200,15 @@
             <div class="token-featurelist">
               <div class="token-feature">
                 <h3 class="token-feature__title">Support for 700+ tokens</h3>
-                <p>BTC, ETH, USDT, UNI, LINK, BCH, USDC, LTC, and hundreds more</p>
+                <p>AMAX, BTC, ETH, USDT, EOS, LINK, BCH, USDC, LTC, and hundreds more</p>
               </div>
               <div class="token-feature">
                 <h3 class="token-feature__title">Digital collectibles</h3>
-                <p>Punks, kitties, you name it. Buy, sell, and then store your NFTs</p>
+                <p>Punks, kitties, you name it. Buy, sell, and manage your NFTs as you wish</p>
               </div>
               <div class="token-feature">
-                <h3 class="token-feature__title">Secure, More Than Secure</h3>
-                <p>The private key does not leave the device.Your keys are protected with biometric authentication</p>
+                <h3 class="token-feature__title">Secure, more than secure</h3>
+                <p>The private key can’t be used without the device. Your keys are protected with biometric authentication.</p>
               </div>
             </div>
           </div>
@@ -213,8 +216,8 @@
 
         <section id="dapps">
           <header class="section-heading wrapper">
-            <h2 class="section-heading__title">Explore the universe of DeFi &amp; interesting DAPPs</h2>
-            <p class="section-heading__text">DeFi protocols, collectibles and interesting Dapps ! Experience the open financial system at its best.</p>
+            <h2 class="section-heading__title">Explore the universe of DeFi &amp; the interesting DAPPs</h2>
+            <p class="section-heading__text">Support various DeFi protocols, collectibles and interesting Dapps! Experience the open financial system at its best.</p>
           </header>
           <div class="swiper-container swiper-container-horizontal swiper-container-ios" id="slider">
             <div class="left-gradient"></div>
@@ -226,7 +229,7 @@
                   </div>
                   <div class="slide__copy">
                     <h3 class="section-heading__title">Trade hundreds of tokens on DEXes</h3>
-                    <p>Access decentralized exchanges in-app to instantly convert tokens without any centralized intermediaries.</p>
+                    <p>Access mainstream decentralized exchanges and SWAP to instantly convert tokens without any centralized intermediaries.</p>
                   </div>
                 </div>
               </li>
@@ -237,7 +240,7 @@
                   </div>
                   <div class="slide__copy">
                     <h3 class="section-heading__title">Collect unique digital items</h3>
-                    <p>Cats,robots and fine art.Trade and use your favorite collectibles in games and marketplaces.</p>
+                    <p>Collect cats, robots and other fine arts. Trade and use your favorite collectibles in games and marketplaces.</p>
                   </div>
                 </div>
               </li>
@@ -247,8 +250,9 @@
                     <img class="slide__image" src="./assets/main2.png" alt="" />
                   </div>
                   <div class="slide__copy">
-                    <h3 class="section-heading__title">Earn interest on your crypto</h3>
-                    <p>Lend out your crypto assets to earn interest:compare different rates, easily deposit your crypto,and view balances on your Wallet homescreen.</p>
+                    <h3 class="section-heading__title">Decentralized financial management</h3>
+                    <p>Assets never sleep</p>
+                    <p>Deposit to generate interest, financial lending, computing power mining… all these diversified Defi products, various ways to make profit, choose as you will.</p>
                   </div>
                 </div>
               </li>
@@ -271,7 +275,7 @@
                   </div>
                   <div class="slide__copy">
                     <h3 class="section-heading__title">Collect unique digital items</h3>
-                    <p>Cats,robots and fine art.Trade and use your favorite collectibles in games and marketplaces.</p>
+                    <p>Collect cats, robots and other fine arts. Trade and use your favorite collectibles in games and marketplaces.</p>
                   </div>
                 </div>
               </li>
@@ -281,8 +285,9 @@
                     <img class="slide__image" src="./assets/main2.png" alt="" />
                   </div>
                   <div class="slide__copy">
-                    <h3 class="section-heading__title">Earn interest on your crypto</h3>
-                    <p>Lend out your crypto assets to earn interest:compare different rates, easily deposit your crypto,and view balances on your Wallet homescreen.</p>
+                    <h3 class="section-heading__title">Decentralized financial management</h3>
+                    <p>Assets never sleep</p>
+                    <p>Deposit to generate interest, financial lending, computing power mining… all these diversified Defi products, various ways to make profit, choose as you will.</p>
                   </div>
                 </div>
               </li>
@@ -305,7 +310,7 @@
                   </div>
                   <div class="slide__copy">
                     <h3 class="section-heading__title">Collect unique digital items</h3>
-                    <p>Cats,robots and fine art.Trade and use your favorite collectibles in games and marketplaces.</p>
+                    <p>Collect cats, robots and other fine arts. Trade and use your favorite collectibles in games and marketplaces.</p>
                   </div>
                 </div>
               </li>
@@ -315,8 +320,9 @@
                     <img class="slide__image" src="./assets/main2.png" alt="" />
                   </div>
                   <div class="slide__copy">
-                    <h3 class="section-heading__title">Earn interest on your crypto</h3>
-                    <p>Lend out your crypto assets to earn interest:compare different rates, easily deposit your crypto,and view balances on your Wallet homescreen.</p>
+                    <h3 class="section-heading__title">Decentralized financial management</h3>
+                    <p>Assets never sleep</p>
+                    <p>Deposit to generate interest, financial lending, computing power mining… all these diversified Defi products, various ways to make profit, choose as you will.</p>
                   </div>
                 </div>
               </li>
