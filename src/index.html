@@ -46,7 +46,7 @@
     <script async="" src="./assets/js"></script>
     <script>
       window.dataLayer = window.dataLayer || [];
-      if (window.navigator.language === "zh-CN" && window.location.pathname !== "/home.html") {
+      if (window.location.search.split("?language=")[1] === "zh-CN" || window.navigator.language === "zh-CN") {
         window.location = "home.html";
       }
       function gtag() {
