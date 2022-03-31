@@ -750,8 +750,9 @@ p.large {
     height: 255px;
     grid-template-columns: repeat(12, 85px);
     grid-auto-columns: 85px;
-    position: absolute;
-    left: 50%;
+    position: relative;
+    left: 50%;  
+    overflow-x:auto;
     transform: translateX(-50%);
   }
 }
