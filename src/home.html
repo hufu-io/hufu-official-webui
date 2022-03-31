@@ -46,7 +46,7 @@
     <script async="" src="./assets/js"></script>
     <script>
       window.dataLayer = window.dataLayer || [];
-      if (window.navigator.language === "en-US") {
+      if (["en-US", "en"].indexOf(window.navigator.language) !== -1) {
         window.location = "index.html";
       }
       function gtag() {
@@ -174,9 +174,33 @@
               </li>
             </ul>
             <div class="appstore-btns hero__actions">
-              <a class="app-store-btn" target="_block" href="http://d.7short.com/wvxu"><img src="./assets/chromeWebStore.png" alt="Add Chrome Extension" /></a>
-              <a class="google-play-btn" target="_block" href="http://d.7short.com/wvxu"><img src="./assets/android.svg" alt="android" /></a>
-              <a class="app-store-btn" target="_block" href="http://d.7short.com/wvxu"><img src="./assets/ios.svg" alt="ios" /></a>
+              <a class="app-store-btn" target="_block" href="http://d.7short.com/wvxu">
+                <div class="down-btn">
+                  <img src="./assets/chromeWebStore.png" alt="Add Chrome Extension" />
+                  <div class="down-btn-title">
+                    <span class="down-btn-one">Download APK</span>
+                    <span class="down-btn-two">Google Play</span>
+                  </div>
+                </div>
+              </a>
+              <a class="google-play-btn" target="_block" href="http://d.7short.com/wvxu">
+                <div class="down-btn">
+                  <img class="down-btn-icon" src="./assets/android.svg" alt="android" />
+                  <div class="down-btn-title">
+                    <span class="down-btn-one">Download APK</span>
+                    <span class="down-btn-two">Android</span>
+                  </div>
+                </div>
+              </a>
+              <a class="app-store-btn" target="_block" href="http://d.7short.com/wvxu">
+                <div class="down-btn">
+                  <img class="down-btn-icon" src="./assets/ios.svg" alt="ios" />
+                  <div class="down-btn-title">
+                    <span class="down-btn-one">Download APK</span>
+                    <span class="down-btn-two">IOS</span>
+                  </div>
+                </div>
+              </a>
 
               <!-- Update with chrome web store link-->
             </div>
@@ -382,10 +406,33 @@
             </div>
             <div class="signup__buttonContainer">
               <div class="appstore-btns">
-                <a class="app-store-btn" target="_block" href="http://d.7short.com/wvxu"><img src="./assets/chromeWebStore.png" alt="Add Chrome Extension" /></a>
-                <a class="google-play-btn" target="_block" href="http://d.7short.com/wvxu"><img src="./assets/android.svg" alt="android" /></a>
-                <a class="app-store-btn" target="_block" href="http://d.7short.com/wvxu"><img src="./assets/ios.svg" alt="ios" /></a>
-
+                <a class="app-store-btn" target="_block" href="http://d.7short.com/wvxu">
+                  <div class="down-btn">
+                    <img src="./assets/chromeWebStore.png" alt="Add Chrome Extension" />
+                    <div class="down-btn-title">
+                      <span class="down-btn-one">Download APK</span>
+                      <span class="down-btn-two">Google Play</span>
+                    </div>
+                  </div>
+                </a>
+                <a class="google-play-btn" target="_block" href="http://d.7short.com/wvxu">
+                  <div class="down-btn">
+                    <img class="down-btn-icon" src="./assets/android.svg" alt="android" />
+                    <div class="down-btn-title">
+                      <span class="down-btn-one">Download APK</span>
+                      <span class="down-btn-two">Android</span>
+                    </div>
+                  </div>
+                </a>
+                <a class="app-store-btn" target="_block" href="http://d.7short.com/wvxu">
+                  <div class="down-btn">
+                    <img class="down-btn-icon" src="./assets/ios.svg" alt="ios" />
+                    <div class="down-btn-title">
+                      <span class="down-btn-one">Download APK</span>
+                      <span class="down-btn-two">IOS</span>
+                    </div>
+                  </div>
+                </a>
                 <!-- Update with chrome web store link-->
               </div>
             </div>

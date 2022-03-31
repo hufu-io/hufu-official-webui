@@ -1240,3 +1240,32 @@ p.large {
     font-size: 1rem;
   }
 }
+
+
+.down-btn {
+  display: flex;
+  background: black;
+  color: #fff;
+  width: 148px;
+  height: 56px;
+  padding: 12px 8px;
+  border-radius: 8px;
+  box-sizing: border-box;
+}
+.down-btn-title{
+  margin-left: 10px;
+  margin-top: -2px;
+  line-height: 14px;
+}
+ 
+.down-btn-one{
+  font-size: 10px;
+  line-height: 18px;
+}
+.down-btn-two{
+  font-size: 16px;
+}
+.down-btn-icon{
+  width: 30px;
+  height: 30px;
+}
