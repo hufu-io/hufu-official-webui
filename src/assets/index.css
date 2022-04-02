@@ -155,9 +155,9 @@
     margin: 0 20px;
     padding: 0;
   }
-  .footer {
+  /* .footer {
     margin: 40px 20px;
-  }
+  } */
   .footer > div {
     max-width: 1330px;
     margin: 0 auto;
@@ -177,6 +177,6 @@
   }
   .hero {
     padding-top: 0 !important;
-    margin-top: 100px !important;
+    margin-top: 50px !important;
   }
 }

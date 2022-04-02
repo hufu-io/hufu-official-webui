@@ -243,7 +243,6 @@ body {
 //   }
 // }
 section {
-  padding: 4rem 0;
   position: relative;
 }
 .section-heading {
@@ -816,13 +815,16 @@ p.large {
     display: none;
   }
 }
-#dapps:before {
+/* #dapps:before {
   content: "";
   display: block;
   position: relative;
   width: 0;
-  height: 5em;
+  height: em;
   margin-top: 0;
+} */
+#dapps{
+  margin-top: 50px;
 }
 .swiper-container {
   text-align: center;
@@ -1127,7 +1129,7 @@ p.large {
   }
 }
 @media (min-width: 1000px) {
-  // .signup {
+   .signup {
   //   margin-left: 12rem;
   //   margin-right: 12rem;
   // }
@@ -1254,12 +1256,19 @@ p.large {
   width: 158px;
   height: 56px;
   padding: 12px 8px;
+  padding-left: 18px;
   border-radius: 8px;
+  text-align: center;
   box-sizing: border-box;
+}
+.google-paly-btn .down-btn  {
+  padding-left: 15px;
 }
 .down-btn-title{
   margin-left: 10px;
   margin-top: -2px;
+  margin-left: 9px;
+  text-align: left;
   line-height: 14px;
 }
  
