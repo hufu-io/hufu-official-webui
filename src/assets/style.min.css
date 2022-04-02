@@ -1199,8 +1199,8 @@ p.large {
 @media (max-width: 960px) {
   .signup-features {
     border-radius: 8px;
-    margin-left: 2rem;
-    margin-right: 2rem;
+    /* margin-left: 2rem;
+    margin-right: 2rem; */
   }
   .signup-features div:last-of-type {
     padding-top: 0;
@@ -1283,4 +1283,13 @@ p.large {
 .down-btn-icon{
   width: 30px;
   height: 30px;
+}
+@media (max-width: 768px) {
+  .down-btn{
+    width: 200px;
+    padding-left: 30px;
+  }
+  .google-paly-btn .down-btn  {
+    padding-left: 30px;
+  }
 }
