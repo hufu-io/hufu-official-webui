@@ -236,14 +236,14 @@ body {
     padding-right: 4rem;
   }
 }
-// @media (min-width: 1000px) {
-//   .wrapper {
-//     padding-left: 12rem;
-//     padding-right: 12rem;
-//   }
-// }
+  /* @media (min-width: 1000px) {
+   .wrapper {
+     padding-left: 12rem;
+     padding-right: 12rem;
+   }
+ } */
 section {
-  position: relative;
+  padding: 4rem 0;
 }
 .section-heading {
   margin-bottom: 2.5rem;
