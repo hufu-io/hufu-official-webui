@@ -107,6 +107,56 @@
         src: url("chrome-extension://moombeodfomdpjnpocobemoiaemednkg/fonts/element-icons.woff") format("woff"), url("chrome-extension://moombeodfomdpjnpocobemoiaemednkg/fonts/element-icons.ttf ") format("truetype"); /* chrome, firefox, opera, Safari, Android, iOS 4.2+*/
       }
     </style>
+    <!-- toast -->
+    <style type="text/css">
+      @keyframes show {
+        0% {
+          opacity: 0;
+        }
+
+        100% {
+          opacity: 1;
+        }
+      }
+
+      @keyframes hide {
+        0% {
+          opacity: 1;
+        }
+
+        100% {
+          opacity: 0;
+        }
+      }
+
+      .toast_box {
+        /* width: 100%; */
+        position: fixed;
+        bottom: 40%;
+        left: 50%;
+        /* justify-content: center; */
+        z-index: 10;
+        transform: translate(-50%, -50%);
+        display: none;
+      }
+
+      .toast_box p {
+        box-sizing: border-box;
+        padding: 10px 20px;
+        width: max-content;
+        /* 提示框的背景色 */
+        background: #707070;
+        color: #fff;
+        font-size: 16px;
+        text-align: center;
+        border-radius: 6px;
+        opacity: 0.8;
+      }
+
+      .toliet {
+        margin: 0 auto;
+      }
+    </style>
   </head>
 
   <body>
@@ -162,7 +212,7 @@
                   </div>
                 </div>
               </a> -->
-              <a class="google-play-btn android-btn" target="_block" href="https://www.aplink.app/">
+              <a class="google-play-btn android-btn" target="_block" href="https://cdn.aplink.app/download/aplinkv1.apk">
                 <div class="down-btn">
                   <img class="down-btn-icon" src="./assets/android.svg" alt="android" />
                   <div class="down-btn-title">
@@ -171,7 +221,7 @@
                   </div>
                 </div>
               </a>
-              <a class="app-store-btn ios-btn" target="_block" href="https://www.aplink.app/">
+              <span class="app-store-btn ios-btn" target="_block" onclick="correct('敬请期待')">
                 <div class="down-btn">
                   <img class="down-btn-icon" src="./assets/ios.svg" alt="ios" />
                   <div class="down-btn-title">
@@ -179,12 +229,14 @@
                     <span class="down-btn-two">App Store</span>
                   </div>
                 </div>
-              </a>
+              </span>
 
               <!-- Update with chrome web store link-->
             </div>
           </div>
-
+          <div class="toast_box">
+            <p id="toast"></p>
+          </div>
           <div class="hero__aside">
             <img src="./assets/wallet-image.png" alt="app" />
             <div class="gradient"></div>
@@ -394,7 +446,7 @@
                     </div>
                   </div>
                 </a> -->
-                <a class="google-play-btn android-btn" target="_block" href="https://www.aplink.app/">
+                <a class="google-play-btn android-btn" target="_block" href="https://cdn.aplink.app/download/aplinkv1.apk">
                   <div class="down-btn">
                     <img class="down-btn-icon" src="./assets/android.svg" alt="android" />
                     <div class="down-btn-title">
@@ -403,7 +455,7 @@
                     </div>
                   </div>
                 </a>
-                <a class="app-store-btn ios-btn" target="_block" href="https://www.aplink.app/">
+                <span class="app-store-btn ios-btn" target="_block" onclick="correct('敬请期待')">
                   <div class="down-btn">
                     <img class="down-btn-icon" src="./assets/ios.svg" alt="ios" />
                     <div class="down-btn-title">
@@ -411,7 +463,7 @@
                       <span class="down-btn-two">App Store</span>
                     </div>
                   </div>
-                </a>
+                </span>
                 <!-- Update with chrome web store link-->
               </div>
             </div>
@@ -534,5 +586,6 @@
     <div class="backdrop"></div>
     <script src="./assets/script.min.js"></script>
     <script src="./assets/changeDom.js"></script>
+    <script src="./assets/changeToast.js"></script>
   </body>
 </html>
