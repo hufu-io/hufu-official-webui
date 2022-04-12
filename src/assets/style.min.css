@@ -1291,6 +1291,15 @@ p.large {
   position: absolute;
   left: 5px;
   bottom: -35px;
+  font-size: 10px;
+  color: #8294af;
+}
+.tip.bottom-tip {
+  position: relative;
+  width: 100vw;
+}
+.langeTip{
+  vertical-align: -0.5px;
 }
 @media (max-width: 768px) {
   .down-btn{
