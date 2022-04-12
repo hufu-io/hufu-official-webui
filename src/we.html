@@ -25,7 +25,8 @@
     <script async="" src="./assets/js"></script>
     <script>
       window.dataLayer = window.dataLayer || [];
-      if (["en-US", "en"].indexOf(window.navigator.language) !== -1) {
+      var APlinkLanguage = window.localStorage.APlinkLanguage || window.navigator.language;
+      if (["en-US", "en"].indexOf(APlinkLanguage) !== -1) {
         window.location = "about.html";
       }
       function gtag() {
@@ -118,7 +119,7 @@
     <header class="header_my wrapper">
       <div class="inner">
         <img src="./assets/logo.svg" class="logowrapper" />
-        <nav><a href="home.html">首页</a><a class="hover" href="we.html">关于</a></nav>
+        <nav><a onclick="changeLanguage('en','about.html')">EN</a><a href="home.html">首页</a><a class="hover" href="we.html">关于</a></nav>
       </div>
     </header>
     <div class="about-page">
@@ -244,5 +245,6 @@
     </footer>
     <div class="backdrop"></div>
     <script src="./assets/script.min.js"></script>
+    <script src="./assets/changeToast.js"></script>
   </body>
 </html>

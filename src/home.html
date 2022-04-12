@@ -25,7 +25,9 @@
     <script async="" src="./assets/js"></script>
     <script>
       window.dataLayer = window.dataLayer || [];
-      if (["en-US", "en"].indexOf(window.navigator.language) !== -1) {
+      console.log(window.localStorage.APlinkLanguage);
+      var APlinkLanguage = window.localStorage.APlinkLanguage || window.navigator.language;
+      if (["en-US", "en"].indexOf(APlinkLanguage) !== -1) {
         window.location = "index.html";
       }
       function gtag() {
@@ -169,7 +171,7 @@
     <header class="header_my wrapper">
       <div class="inner">
         <img src="./assets/logo.svg" class="logowrapper" />
-        <nav><a class="hover" href="home.html">首页</a><a href="we.html">关于</a></nav>
+        <nav><a onclick="changeLanguage('en','index.html')">EN</a><a class="hover" href="home.html">首页</a><a href="we.html">关于</a></nav>
       </div>
     </header>
     <div class="page">
@@ -212,12 +214,21 @@
                   </div>
                 </div>
               </a> -->
+              <a class="google-play-btn android-btn" target="_block" href="https://cdn2.aplink.app/download/aplinkv1.apk">
+                <div class="down-btn">
+                  <img class="down-btn-icon" src="./assets/android.svg" alt="android" />
+                  <div class="down-btn-title">
+                    <span class="down-btn-one">Download APK</span>
+                    <span class="down-btn-two">Android (链路 1)</span>
+                  </div>
+                </div>
+              </a>
               <a class="google-play-btn android-btn" target="_block" href="https://cdn.aplink.app/download/aplinkv1.apk">
                 <div class="down-btn">
                   <img class="down-btn-icon" src="./assets/android.svg" alt="android" />
                   <div class="down-btn-title">
                     <span class="down-btn-one">Download APK</span>
-                    <span class="down-btn-two">Android</span>
+                    <span class="down-btn-two">Android (链路 2)</span>
                   </div>
                 </div>
               </a>
@@ -230,7 +241,7 @@
                   </div>
                 </div>
               </span>
-
+              <div class="tip">注：如下载速度慢，请尝试不同链路</div>
               <!-- Update with chrome web store link-->
             </div>
           </div>
@@ -446,12 +457,22 @@
                     </div>
                   </div>
                 </a> -->
+
+                <a class="google-play-btn android-btn" target="_block" href="https://cdn2.aplink.app/download/aplinkv1.apk">
+                  <div class="down-btn">
+                    <img class="down-btn-icon" src="./assets/android.svg" alt="android" />
+                    <div class="down-btn-title">
+                      <span class="down-btn-one">Download APK</span>
+                      <span class="down-btn-two">Android (链路 1)</span>
+                    </div>
+                  </div>
+                </a>
                 <a class="google-play-btn android-btn" target="_block" href="https://cdn.aplink.app/download/aplinkv1.apk">
                   <div class="down-btn">
                     <img class="down-btn-icon" src="./assets/android.svg" alt="android" />
                     <div class="down-btn-title">
                       <span class="down-btn-one">Download APK</span>
-                      <span class="down-btn-two">Android</span>
+                      <span class="down-btn-two">Android (链路 2)</span>
                     </div>
                   </div>
                 </a>
@@ -464,6 +485,7 @@
                     </div>
                   </div>
                 </span>
+                <div class="tip">注：如下载速度慢，请尝试不同链路</div>
                 <!-- Update with chrome web store link-->
               </div>
             </div>

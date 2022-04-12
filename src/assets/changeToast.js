@@ -25,3 +25,9 @@ function warning() {
 function error() {
   toast("报错", 3000);
 }
+
+function changeLanguage(language, page) {
+  window.localStorage.APlinkLanguage = language || window.navigator.language;
+  console.log(window.localStorage.APlinkLanguage);
+  window.location = page;
+}

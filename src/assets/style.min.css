@@ -310,7 +310,8 @@ section {
   width: 1px;
 }
 .appstore-btns {
-  display: flex;
+  display: flex; 
+  position: relative;
 }
 .appstore-btns a:not(:last-child) {
   margin-right: 0.875rem;
@@ -1177,6 +1178,7 @@ p.large {
   display: flex;
   justify-content: center;
   padding-right: 24px;
+  position: relative;
 }
 @media (max-width: 960px) {
   .signup__buttonContainer {
@@ -1253,9 +1255,9 @@ p.large {
   display: flex;
   background: black;
   color: #fff;
-  width: 158px;
+  width: 180px;
   height: 56px;
-  padding: 12px 8px;
+  padding: 12px 0;
   padding-left: 15px;
   border-radius: 8px;
   text-align: center;
@@ -1285,13 +1287,21 @@ p.large {
   width: 30px;
   height: 30px;
 }
+.tip{
+  position: absolute;
+  left: 5px;
+  bottom: -35px;
+}
 @media (max-width: 768px) {
   .down-btn{
-    width: 200px;
-    padding-left: 30px;
+    width: 190px;
   }
-  .google-paly-btn .down-btn  {
-    padding-left: 30px;
+  .tip{
+    position: static;
+    left: 0;
+    bottom: 0;
+    margin: auto;
+    
   }
 }
 .logowrapper{
