@@ -1290,8 +1290,9 @@ p.large {
 }
 
 .copy-btn-icon{
-  width: 30px;
-  height: 30px;
+  width: 15px;
+  height: 18px;
+  margin-bottom: -5px;
   color: #8294af;
 }
 
