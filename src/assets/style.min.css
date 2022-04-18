@@ -1286,7 +1286,15 @@ p.large {
 .down-btn-icon{
   width: 30px;
   height: 30px;
+  
 }
+
+.copy-btn-icon{
+  width: 30px;
+  height: 30px;
+  color: #8294af;
+}
+
 .tip{
   position: absolute;
   left: 5px;
@@ -1298,9 +1306,18 @@ p.large {
 .langeTip{
   vertical-align: -0.5px;
 }
+
+.son-tip{
+  display: none;
+}
+ 
+   
 @media (max-width: 768px) {
   .down-btn{
     width: 190px;
+  }
+  .son-tip{
+    display: block;
   }
   .tip{
     position: static;
