@@ -67,3 +67,7 @@ function copyUrl(str = "Copy successful") {
   document.execCommand("copy");
   correct(str);
 }
+
+function iKnow() {
+  document.querySelector(".activity-tip").style.display = "none";
+}

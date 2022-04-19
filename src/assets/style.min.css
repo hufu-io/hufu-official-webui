@@ -1344,3 +1344,49 @@ p.large {
   width: 267px;
   height: 373px;
  }
+.activity-tip{
+  position:fixed;
+  width: 500px;
+  padding: 10px;
+  box-sizing: border-box;
+  border: 1px solid #8294af;
+  background: #fff; 
+  border-radius: 15px;
+  z-index: 1;
+  top:50%;
+  left:50%;
+  transform:translateX(-50%) translateY(-50%);
+  -ms-transform::translateX(-50%) translateY(-50%);
+  -moz-transform::translateX(-50%) translateY(-50%);
+  -webkit-transform::translateX(-50%) translateY(-50%);
+  -o-transform::translateX(-50%) translateY(-50%);
+}
+@media (max-width: 960px) {
+  .activity-tip{
+    width: 350px;
+  }
+}
+.activity-tip-content{
+  padding: 10px;
+  font-size: 14px;
+}
+.activity-tip-title{
+  width: 200px;
+  padding: 5px;
+  margin: auto;
+  font-size: 20px;
+  text-align: center;
+  font-weight: 800;
+}
+
+.activity-tip-btn{
+  color: white;
+  background: #1890ff;
+  width: 200px;
+  padding: 5px;
+  margin: auto;
+  text-align: center;
+  border-radius: 10px;
+  cursor:auto;
+  margin-bottom:6px;
+}
