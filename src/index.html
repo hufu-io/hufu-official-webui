@@ -18,7 +18,6 @@
     <link rel="shortcut icon" href="./assets/favicon.png" type="image/x-icon" />
     <link rel="stylesheet" href="./assets/style.min.css" />
     <link rel="stylesheet" type="text/css" href="./assets/index.css" />
-
     <!-- Global site tag (gtag.js) - Google Analytics -->
     <script type="text/javascript" async="" src="./assets/analytics.js"></script>
     <script type="text/javascript" async="" src="./assets/amplitude-4.4.0-min.gz.js"></script>
@@ -184,18 +183,20 @@
         <img src="./assets/logo.svg" class="logowrapper" />
         <nav class="pc-nav">
           <a onclick="changeLanguage('zh','home.html')">中</a>
-          <a onclick="iKnow('.activity-tip')">Linking</a>
           <a class="hover" href="index.html">Home</a>
+          <a onclick="iKnow('.activity-tip')">Linking</a>
           <a href="about.html">About</a>
         </nav>
         <div class="h5-nav">
-          <img class="h5-btn" src="./assets/close-btn.png" onclick="isH5('.h5-content')" />
-          <nav class="h5-content">
-            <a onclick="iKnow('.activity-tip')">Linking</a>
-            <a class="hover" href="index.html">Home</a>
-            <a href="about.html">About</a>
-            <a onclick="changeLanguage('zh','home.html')">中</a>
-          </nav>
+          <div class="h5-btn" onclick="isH5('.h5-content')"></div>
+          <div class="mask">
+            <nav class="h5-content">
+              <a class="hover" href="index.html">Home</a>
+              <a onclick="iKnow('.activity-tip')">Linking</a>
+              <a href="about.html">About</a>
+              <a onclick="changeLanguage('zh','home.html')">中</a>
+            </nav>
+          </div>
         </div>
       </div>
     </header>

@@ -31,6 +31,7 @@ if (u.indexOf("iPhone") !== -1) {
   });
 }
 
+document.querySelector(".activity-tip").style.display = "none";
 document.querySelector(".pc-nav").style.display = "none";
 document.querySelector(".h5-nav").style.display = "none";
 document.querySelector(".h5-content").style.display = "none";
