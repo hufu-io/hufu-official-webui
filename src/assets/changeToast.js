@@ -68,6 +68,23 @@ function copyUrl(str = "Copy successful") {
   correct(str);
 }
 
-function iKnow() {
-  document.querySelector(".activity-tip").style.display = "none";
+function iKnow(str) {
+  const nodeDisplay = document.querySelector(str).style.display;
+
+  if (nodeDisplay === "none") {
+    document.querySelector(str).style.display = "block";
+  } else {
+    document.querySelector(str).style.display = "none";
+  }
+  isH5(".h5-content");
+}
+
+function isH5(str) {
+  const nodeDisplay = document.querySelector(str).style.display;
+
+  if (nodeDisplay === "none") {
+    document.querySelector(str).style.display = "block";
+  } else {
+    document.querySelector(str).style.display = "none";
+  }
 }

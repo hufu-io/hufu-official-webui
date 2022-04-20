@@ -30,3 +30,14 @@ if (u.indexOf("iPhone") !== -1) {
     });
   });
 }
+
+document.querySelector(".pc-nav").style.display = "none";
+document.querySelector(".h5-nav").style.display = "none";
+document.querySelector(".h5-content").style.display = "none";
+
+if (/Android|webOS|iPhone|iPod|BlackBerry/i.test(navigator.userAgent)) {
+  document.querySelector(".h5-nav").style.display = "block";
+} else {
+  console.log(11);
+  document.querySelector(".pc-nav").style.display = "block";
+}

@@ -129,14 +129,19 @@
     align-items: center;
   }
   .header_my img {
-    width: 140px;
+    /* width: 140px; */
     height: auto;
+  }
+  .h5-btn{
+    width: 30px;
+    height: 30px;
   }
   .header_my nav {
     flex: 1;
   }
   .header_my nav a {
-    margin-left: 20px;
+    margin-left: 0;
+    font-weight: 500;
     font-size: 16px;
   }
   .about-header {

@@ -171,7 +171,7 @@
         <br />
         更多最新资讯请持续关注我们。
       </div>
-      <div class="activity-tip-btn" onclick="iKnow()">我知道了</div>
+      <div class="activity-tip-btn" onclick="iKnow('.activity-tip')">我知道了</div>
     </div>
     <svg xmlns="http://www.w3.org/2000/svg" style="display: none">
       <symbol id="check" viewBox="0 0 20 16" xmlns="http://www.w3.org/2000/svg">
@@ -182,7 +182,21 @@
     <header class="header_my wrapper">
       <div class="inner">
         <img src="./assets/logo.svg" class="logowrapper" />
-        <nav><a class="langeTip" onclick="changeLanguage('en','index.html')">EN</a><a class="hover" href="home.html">首页</a><a href="we.html">关于</a></nav>
+        <nav class="pc-nav">
+          <a class="langeTip" onclick="changeLanguage('en','index.html')">EN</a>
+          <a onclick="iKnow('.activity-tip')">Linking</a>
+          <a class="hover" href="home.html">首页</a>
+          <a href="we.html">关于</a>
+        </nav>
+        <div class="h5-nav">
+          <img class="h5-btn" src="./assets/close-btn.png" onclick="isH5('.h5-content')" />
+          <nav class="h5-content">
+            <a onclick="iKnow('.activity-tip')">Linking</a>
+            <a class="hover" href="home.html">首页</a>
+            <a href="we.html">关于</a>
+            <a class="langeTip" onclick="changeLanguage('en','index.html')">EN</a>
+          </nav>
+        </div>
       </div>
     </header>
     <div class="page">
