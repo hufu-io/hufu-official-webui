@@ -1420,6 +1420,7 @@ p.large {
 }
 .h5-content nav{
   background: #fff;
+  padding-bottom: 0;
 }
 
 .wrap {
