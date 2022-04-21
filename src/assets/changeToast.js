@@ -78,7 +78,7 @@ function iKnow(str) {
     document.querySelector(str).style.display = "none";
   }
   document.querySelector(".h5-content").style.display = "none";
-  document.querySelector(".h5-btn").style.backgroundImage = "url('./assets/close-btn.png')";
+  document.querySelector(".h5-btn").style.backgroundImage = "url('./assets/close-btn.svg')";
 }
 
 function isH5(str) {
@@ -87,10 +87,10 @@ function isH5(str) {
   const nodeDisplay = document.querySelector(str).style.display;
   if (nodeDisplay === "none") {
     document.querySelector(str).style.display = "block";
-    document.querySelector(".h5-btn").style.backgroundImage = "url('./assets/open-btn.png')";
+    document.querySelector(".h5-btn").style.backgroundImage = "url('./assets/open-btn.svg')";
     document.body.classList.add("no-roll");
   } else {
     document.querySelector(str).style.display = "none";
-    document.querySelector(".h5-btn").style.backgroundImage = "url('./assets/close-btn.png')";
+    document.querySelector(".h5-btn").style.backgroundImage = "url('./assets/close-btn.svg')";
   }
 }

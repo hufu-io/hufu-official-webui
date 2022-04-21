@@ -445,7 +445,6 @@ p.large {
   position: fixed;
   width: 100%;
   max-width: 100vw;
-  background: #fff;
   z-index: 2;
   display: flex;
   justify-content: space-between;
@@ -1398,7 +1397,7 @@ p.large {
   height: 30px;
   margin-bottom: 5px;
   z-index: 1000;
-  background: url('./close-btn.png') no-repeat;
+  background: url('./close-btn.svg') no-repeat;
  
 }
 .h5-content{
@@ -1408,10 +1407,8 @@ p.large {
   top: 85px;
   display: flex;
   flex-flow: column;
-  background: #fff;
-  min-width: 100vw;
   z-index: 1000;
-  border: 1px solid #8294af;
+  border-top: 0px;
 }
 .h5-content a{
   display: block;
@@ -1421,7 +1418,9 @@ p.large {
   line-height: 23px;
   margin: 10px 0;
 }
-
+.h5-content nav{
+  background: #fff;
+}
 
 .wrap {
   position: fixed;
@@ -1449,4 +1448,14 @@ p.large {
   overflow: hidden;
   width: 100vw;
   height: 100vh;
+}
+.h5-nav{
+  position: relative;
+  top: 10px;
+}
+.nav-mask{
+  min-width: 100vw;
+  height:100vh;
+  background: rgba(0, 0, 0, .3);
+   
 }

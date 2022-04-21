@@ -140,12 +140,15 @@
         </nav>
         <div class="h5-nav">
           <div class="h5-btn" onclick="isH5('.h5-content')"></div>
-          <nav class="h5-content">
-            <a href="home.html">首页</a>
-            <a onclick="iKnow('.activity-tip')">Linking</a>
-            <a class="hover" href="we.html">关于</a>
-            <a class="langeTip" onclick="changeLanguage('en','about.html')">EN</a>
-          </nav>
+          <div class="h5-content">
+            <nav>
+              <a href="home.html">首页</a>
+              <a onclick="iKnow('.activity-tip')">Linking</a>
+              <a class="hover" href="we.html">关于</a>
+              <a class="langeTip" onclick="changeLanguage('en','about.html')">EN</a>
+            </nav>
+            <div class="nav-mask" onclick="isH5('.h5-content')"></div>
+          </div>
         </div>
       </div>
     </header>
