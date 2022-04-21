@@ -70,9 +70,10 @@ function copyUrl(str = "Copy successful") {
 
 function iKnow(str) {
   const nodeDisplay = document.querySelector(str).style.display;
-
+  document.body.classList.remove("no-roll");
   if (nodeDisplay === "none") {
     document.querySelector(str).style.display = "block";
+    document.body.classList.add("no-roll");
   } else {
     document.querySelector(str).style.display = "none";
   }
@@ -81,11 +82,13 @@ function iKnow(str) {
 }
 
 function isH5(str) {
+  document.body.classList.remove("no-roll");
   document.querySelector(".h5-btn").style.backgroundImage = "";
   const nodeDisplay = document.querySelector(str).style.display;
   if (nodeDisplay === "none") {
     document.querySelector(str).style.display = "block";
     document.querySelector(".h5-btn").style.backgroundImage = "url('./assets/open-btn.png')";
+    document.body.classList.add("no-roll");
   } else {
     document.querySelector(str).style.display = "none";
     document.querySelector(".h5-btn").style.backgroundImage = "url('./assets/close-btn.png')";
