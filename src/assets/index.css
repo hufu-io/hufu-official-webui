@@ -139,6 +139,7 @@
   .h5-btn{
     width: 30px;
     height: 30px;
+    background: url('./close-btn.png') no-repeat;
   }
   .header_my nav {
     flex: 1;

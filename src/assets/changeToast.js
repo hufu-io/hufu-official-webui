@@ -77,15 +77,17 @@ function iKnow(str) {
     document.querySelector(str).style.display = "none";
   }
   document.querySelector(".h5-content").style.display = "none";
+  document.querySelector(".h5-btn").style.backgroundImage = "url('./assets/close-btn.png')";
 }
 
 function isH5(str) {
+  document.querySelector(".h5-btn").style.backgroundImage = "";
   const nodeDisplay = document.querySelector(str).style.display;
   if (nodeDisplay === "none") {
     document.querySelector(str).style.display = "block";
-    // document.querySelector(".h5-btn").style.backgroundImage = "url('./assets/open-btn.png')";
+    document.querySelector(".h5-btn").style.backgroundImage = "url('./assets/open-btn.png')";
   } else {
     document.querySelector(str).style.display = "none";
-    // document.querySelector(".h5-btn").style.backgroundImage = "url('./assets/close-btn.png')";
+    document.querySelector(".h5-btn").style.backgroundImage = "url('./assets/close-btn.png')";
   }
 }
