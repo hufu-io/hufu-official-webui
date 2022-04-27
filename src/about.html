@@ -25,10 +25,10 @@
     <script async="" src="./assets/js"></script>
     <script>
       window.dataLayer = window.dataLayer || [];
-      // var APlinkLanguage = window.localStorage.APlinkLanguage || "en";
-      // if (["zh-CN", "zh"].indexOf(APlinkLanguage) !== -1) {
-      //   window.location = "we.html";
-      // }
+      var APlinkLanguage = window.localStorage.APlinkLanguage || "en";
+      if (["zh-CN", "zh"].indexOf(APlinkLanguage) !== -1) {
+        window.location = "we.html";
+      }
       function gtag() {
         dataLayer.push(arguments);
       }
