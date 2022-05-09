@@ -15,7 +15,7 @@ function toast(text, time) {
 
 //调用
 function correct(str) {
-  toast(str, 1300);
+  toast(str, 2000);
 }
 
 function warning() {
