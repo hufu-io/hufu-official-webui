@@ -5,6 +5,7 @@ function toast(text, time) {
   toast.innerHTML = text;
   toast_box.style.animation = "show 1.5s";
   toast_box.style.display = "inline-block";
+  toast_box.style.zIndex = "10000";
   setTimeout(function () {
     toast_box.style.animation = "hide 1.5s";
     setTimeout(function () {
