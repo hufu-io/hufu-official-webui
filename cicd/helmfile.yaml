@@ -23,3 +23,5 @@ releases:
         value: {{ requiredEnv "CI_APPLICATION_REPOSITORY" }}
       - name: image.tag
         value: {{ requiredEnv "CI_APPLICATION_TAG" }}
+      - name: autoscaling.enabled
+        value: true
