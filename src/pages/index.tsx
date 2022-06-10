@@ -1,0 +1,205 @@
+import './index.less';
+import { useState, useEffect } from 'react';
+import { ReactComponent as Logo } from '@/assets/logo.svg';
+import { NavLink } from 'umi';
+import ComModal from '@/components/ComModal';
+import { setLocale, getLocale } from 'umi';
+import { useIntl } from 'umi';
+import {
+  INDEX_DOWN_LINK_LEFT,
+  INDEX_DOWN_LINK_CENTER,
+  INDEX_DOWN_LINK_RIGHT,
+  INDEX_DOWN_LINK_ICONS,
+} from '@/utils/constants';
+export default function IndexPage(props: any) {
+  const intl = useIntl();
+  // 弹框按钮标识 true打开 false关闭
+  const [modalFlag, setModalFlag] = useState(false);
+  // h5按钮标识 true打开按钮列表 false关闭
+  const [H5flag, setH5Flag] = useState(false);
+  // 客户端标识 true为移动端 false为pc端
+  const [clientFlag, setClientFlag] = useState(false);
+  //切换语言
+  const languageChange = () => {
+    const language = getLocale();
+    if (language === 'zh-CN') {
+      setLocale('en-US', true);
+    } else {
+      setLocale('zh-CN', true);
+    }
+  };
+  useEffect(() => {
+    // app进入页面时的语言判断
+    props.location.query.language && setLocale(props.location.query.language);
+    //判断设备
+    navigator.userAgent.indexOf('iPhone') != -1 && setClientFlag(true);
+    navigator.userAgent.indexOf('Android') != -1 && setClientFlag(true);
+  }, []);
+  return (
+    <div className="body_box">
+      {/* 首部导航 */}
+      <header className={`header_my wrapper ${clientFlag ? 'sticky_box' : ''}`}>
+        <div className="inner">
+          <Logo className="logowrapper" />
+          {/* pc端导航按钮 */}
+          <nav
+            className="pc-nav"
+            style={{ display: clientFlag ? 'none' : 'flex' }}
+          >
+            <a
+              className="langeTip"
+              onClick={() => {
+                languageChange();
+              }}
+            >
+              {intl.formatMessage({ id: 'TOP_NAV_LANGUAGE' })}
+            </a>
+            <NavLink
+              to="/home"
+              className={props.location.pathname === '/home' ? 'nav_hover' : ''}
+            >
+              {intl.formatMessage({ id: 'TOP_NAV_HOME' })}
+            </NavLink>
+            <a
+              onClick={() => {
+                setModalFlag(true);
+              }}
+            >
+              Linking
+            </a>
+            <NavLink
+              to="/we"
+              className={props.location.pathname === '/we' ? 'nav_hover' : ''}
+            >
+              {intl.formatMessage({ id: 'TOP_NAV_ABOUT' })}
+            </NavLink>
+          </nav>
+          {/* 移动端导航按钮列表 */}
+          <div
+            className="h5_btn"
+            style={{ display: clientFlag ? 'block' : 'none' }}
+            onClick={() => {
+              setH5Flag(!H5flag);
+            }}
+          >
+            <img
+              src={require(`@/assets/${H5flag ? 'cross.png' : 'list.png'}`)}
+              alt=""
+              style={{ width: '1.3rem' }}
+            />
+          </div>
+        </div>
+        {/* 移动端导航按钮 */}
+        <div
+          className="h5_btns_box"
+          style={{ display: H5flag ? 'block' : 'none' }}
+        >
+          <a
+            className="langeTip"
+            onClick={() => {
+              languageChange();
+            }}
+          >
+            {intl.formatMessage({ id: 'TOP_NAV_LANGUAGE' })}
+          </a>
+          <NavLink
+            to="/home"
+            onClick={() => {
+              setH5Flag(false);
+            }}
+            className={props.location.pathname === '/home' ? 'nav_hover' : ''}
+          >
+            {intl.formatMessage({ id: 'TOP_NAV_HOME' })}
+          </NavLink>
+          <a
+            onClick={() => {
+              setModalFlag(true);
+            }}
+          >
+            Linking
+          </a>
+          <NavLink
+            to="/we"
+            onClick={() => {
+              setH5Flag(false);
+            }}
+            className={props.location.pathname === '/we' ? 'nav_hover' : ''}
+          >
+            {intl.formatMessage({ id: 'TOP_NAV_ABOUT' })}
+          </NavLink>
+        </div>
+      </header>
+      <div className="page">{props.children}</div>
+      {/* 底部导航 */}
+      <footer className="footer">
+        <div className="footer-top">
+          <div className="footer-txt sec-contain clearfix">
+            <div className="p-us about-item fl">
+              <div className="connect-title">Features</div>
+              <ul>
+                {INDEX_DOWN_LINK_LEFT.map((v) => {
+                  return <li key={v}>{v}</li>;
+                })}
+              </ul>
+            </div>
+
+            <div className="c-us about-item fl">
+              <div className="connect-title">Assets</div>
+              <ul>
+                {INDEX_DOWN_LINK_CENTER.map((v) => {
+                  return <li key={v}>{v}</li>;
+                })}
+              </ul>
+            </div>
+
+            <div className="l-us about-item fl">
+              <div className="connect-title">Earn</div>
+              <ul>
+                {INDEX_DOWN_LINK_RIGHT.map((v) => {
+                  return <li key={v}>{v}</li>;
+                })}
+              </ul>
+            </div>
+            <div className="l-us about-item fl">
+              <div className="connect-title">Company</div>
+              <ul>
+                <li>
+                  <NavLink to="/we">About us</NavLink>
+                </li>
+                <li>
+                  <NavLink to="/we">FAQ</NavLink>
+                </li>
+              </ul>
+            </div>
+            {/* 友链图标 首页隐藏 关于显示 */}
+            <div
+              className="of-me-us about-item fr"
+              style={{
+                display: props.location.pathname === '/home' ? 'none' : 'block',
+              }}
+            >
+              <div className="connect-title">Official Media</div>
+              <ul className="icon-list">
+                {INDEX_DOWN_LINK_ICONS.map((v) => {
+                  return (
+                    <li key={v}>
+                      <img src={require(`@/assets/${v}`)} />
+                    </li>
+                  );
+                })}
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div className="footer-bottom">
+          <div className="footer-txt sec-contain">
+            <div className="clearfix">
+              <div className="fl">Copyright © 2022 APLink.</div>
+            </div>
+          </div>
+        </div>
+      </footer>
+      <ComModal flag={modalFlag} setFlag={setModalFlag} />
+    </div>
+  );
+}

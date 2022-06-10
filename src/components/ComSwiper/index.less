@@ -1,0 +1,106 @@
+.swiper-container {
+  max-width: 90rem;
+  margin: auto;
+  padding-bottom: 5rem;
+  //分页器
+  .swiper-pagination {
+    .swiper-pagination-bullet {
+      width: 0.75rem;
+      height: 0.75rem;
+    }
+    .swiper-pagination-bullet-active {
+      background-color: #3d5066;
+    }
+  }
+  // 左右按钮
+
+  //左
+  .swiper-button-prev {
+    left: 10%;
+    width: 60px;
+    height: 60px;
+    color: white;
+    border-radius: 50%;
+    background-color: black;
+    &::after {
+      text-align: center;
+      font-size: 30px;
+    }
+  }
+  .swiper-button-next {
+    right: 10%;
+    width: 60px;
+    height: 60px;
+    color: white;
+    border-radius: 50%;
+    background-color: black;
+    &::after {
+      text-align: center;
+      font-size: 30px;
+    }
+  }
+  //轮播图page
+  .swiper-wrapper {
+    width: 100%;
+
+    .swiper-slide {
+      display: flex;
+      align-items: center;
+      opacity: 0.25;
+      .slide_right_box {
+        h3 {
+          font-weight: 600;
+        }
+        p {
+          color: rgb(61, 80, 102) !important;
+          margin-bottom: 0;
+        }
+      }
+    }
+    .swiper-slide-active {
+      box-shadow: 0 3.75912px 22.5547px rgba(0, 0, 0, 0.08);
+      opacity: 1;
+    }
+  }
+
+  @media (min-width: 768px) {
+    img {
+      max-width: 400px;
+      display: block;
+    }
+    .swiper-slide {
+      width: 85% !important;
+      max-width: 48.75rem;
+    }
+    .slide_right_box {
+      margin: 0 1rem 0 2rem;
+    }
+  }
+  @media (max-width: 768px) {
+    .swiper-slide {
+      flex-direction: column;
+      padding: 0 0.5rem;
+    }
+    .swiper-button-prev,
+    .swiper-button-next {
+      display: none;
+    }
+    img {
+      height: 30rem;
+      padding-bottom: 1rem;
+    }
+    h3 {
+      text-align: center;
+    }
+  }
+  @media (max-width: 1000px) {
+    h3 {
+      font-size: 1.125rem;
+      line-height: 1.3125rem;
+    }
+    p {
+      font-size: 1rem;
+      line-height: 1.4375rem;
+    }
+  }
+}
