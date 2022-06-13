@@ -8,10 +8,10 @@ function ComModal(props: any) {
   return (
     <div className="modal_box">
       <Modal
+        wrapClassName="news_modal"
         visible={flag}
         centered={true}
         closable={false}
-        width={350}
         onOk={() => {
           setFlag(false);
         }}

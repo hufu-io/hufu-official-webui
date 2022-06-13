@@ -1,37 +1,49 @@
-.ant-modal-body {
-  padding: 10px;
-  padding-bottom: 0;
-}
-
-.ant-modal-footer {
-  text-align: center !important;
-  border: 0px;
-  padding-top: 0;
-
-  .ant-btn {
-    border-radius: 10px;
-    font-weight: 400;
-    font-size: 1.125rem;
-    line-height: 2.125rem;
-    box-sizing: content-box;
+.news_modal {
+  .ant-modal {
+    width: 500px !important;
   }
-}
 
-.ant-modal-content {
-  border: 1px solid #8294af !important;
-  border-radius: 15px;
-}
+  .ant-modal-body {
+    padding: 10px;
+    padding-bottom: 0;
+  }
 
-.activity-tip-content {
-  padding: 10px;
-  font-size: 14px;
-}
+  .ant-modal-footer {
+    text-align: center !important;
+    border: 0px;
+    padding-top: 0;
 
-.activity-tip-title {
-  width: 200px;
-  padding: 5px;
-  margin: auto;
-  font-size: 20px;
-  text-align: center;
-  font-weight: 800;
+    .ant-btn {
+      border-radius: 10px;
+      font-weight: 400;
+      font-size: 1.125rem;
+      line-height: 2.125rem;
+      box-sizing: content-box;
+    }
+  }
+
+  .ant-modal-content {
+    border: 1px solid #8294af !important;
+    border-radius: 15px;
+  }
+
+  .activity-tip-content {
+    padding: 10px;
+    font-size: 14px;
+  }
+
+  .activity-tip-title {
+    width: 200px;
+    padding: 5px;
+    margin: auto;
+    font-size: 20px;
+    text-align: center;
+    font-weight: 800;
+  }
+
+  @media (max-width: 960px) {
+    .ant-modal {
+      width: 350px !important;
+    }
+  }
 }
