@@ -106,6 +106,7 @@ export default function IndexPage(props: any) {
           <a
             onClick={() => {
               setModalFlag(true);
+              setH5Flag(false);
             }}
           >
             Linking
