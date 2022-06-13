@@ -102,7 +102,7 @@ function ComAppLink() {
         </a>
         <span
           className="app-store-btn ios-btn"
-          style={{ cursor: 'pointer' }}
+          style={{ cursor: 'pointer', display: androidFlag ? 'none' : '' }}
           onClick={openIosDownMsg}
         >
           <div className="down-btn">
