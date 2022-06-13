@@ -11,6 +11,7 @@ function ComModal(props: any) {
         visible={flag}
         centered={true}
         closable={false}
+        width={350}
         onOk={() => {
           setFlag(false);
         }}
