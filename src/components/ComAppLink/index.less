@@ -3,6 +3,7 @@
     flex-direction: column;
     align-items: center;
     justify-content: center;
+
     a {
       display: inline-block;
       margin: 10px;
@@ -13,17 +14,21 @@
     display: inline-block;
     margin: 10px;
   }
+
   .tip {
     text-align: center;
   }
 }
+
 .Com_app_link {
   .appstore-btns {
     display: flex;
+
     .google-play-btn,
     .app-store-btn {
       display: block;
-      margin-right: 1rem;
+      margin-right: 0.7rem;
+
       .down-btn {
         display: flex;
         background: black;
@@ -35,6 +40,7 @@
         border-radius: 8px;
         text-align: center;
         box-sizing: border-box;
+
         .down-btn-title {
           margin-left: 10px;
           margin-top: -2px;
@@ -42,15 +48,18 @@
           text-align: left;
           line-height: 14px;
         }
+
         .down-btn-one {
           font-size: 10px;
           line-height: 18px;
         }
+
         .down-btn-two {
           font-size: 16px;
           font-weight: bold;
           display: block;
         }
+
         .down-btn-icon {
           width: 30px;
           height: 30px;
@@ -58,12 +67,24 @@
       }
     }
   }
+
   .tip {
     font-size: 10px;
     color: #8294af;
+
     .son-tip {
+      display: none;
+
       .copy-btn-icon {
         width: 15px;
+      }
+    }
+  }
+
+  @media (max-width: 768px) {
+    .tip {
+      .son-tip {
+        display: block;
       }
     }
   }

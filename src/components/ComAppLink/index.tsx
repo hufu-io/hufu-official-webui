@@ -12,6 +12,7 @@ import copy from 'copy-to-clipboard';
 function ComAppLink() {
   //ios端标识
   const [flag, setflag] = useState(false);
+  //安卓标识
   const [androidFlag, setAndroidFlag] = useState(false);
   const intl = useIntl();
   //复制下载链接
@@ -26,8 +27,10 @@ function ComAppLink() {
     });
   };
   useEffect(() => {
+    console.log(navigator.userAgent);
+
     navigator.userAgent.indexOf('iPhone') != -1 && setflag(true);
-    navigator.userAgent.indexOf('iPad') != -1 && setflag(true);
+    // navigator.userAgent.indexOf('iPad') != -1 && setflag(true);
     navigator.userAgent.indexOf('Android') != -1 && setAndroidFlag(true);
   }, []);
   // ios下载提示msg
@@ -114,20 +117,22 @@ function ComAppLink() {
           </div>
         </span>
       </div>
-      <div className="tip">
+      <div className="tip" style={{ display: flag ? 'none' : '' }}>
         <div>{intl.formatMessage({ id: 'COMAPPLINK_BTNS_TIP' })}</div>
         {/* 安卓端时的官网链接 */}
-        <div className="son-tip" style={{ display: androidFlag ? '' : 'none' }}>
-          <div>{intl.formatMessage({ id: 'COMAPPLINK_COPY_TEXT' })}</div>
-          <div>
-            {intl.formatMessage({ id: 'COMAPPLINK_COPY_LINK' })}
-            <Copy
-              onClick={() => {
-                copyLink();
-              }}
-            />
+        {androidFlag && (
+          <div className="son-tip">
+            <div>{intl.formatMessage({ id: 'COMAPPLINK_COPY_TEXT' })}</div>
+            <div>
+              {intl.formatMessage({ id: 'COMAPPLINK_COPY_LINK' })}
+              <Copy
+                onClick={() => {
+                  copyLink();
+                }}
+              />
+            </div>
           </div>
-        </div>
+        )}
       </div>
     </div>
   );
