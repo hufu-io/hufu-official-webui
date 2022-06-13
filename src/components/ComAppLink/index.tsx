@@ -35,7 +35,7 @@ function ComAppLink() {
   }, []);
   // ios下载提示msg
   const openIosDownMsg = () => {
-    message.success({
+    message.info({
       content: intl.formatMessage({ id: 'COMAPPLINK_STAY' }),
       className: 'custom-class',
       style: {

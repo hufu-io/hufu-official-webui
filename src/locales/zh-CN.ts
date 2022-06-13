@@ -110,7 +110,7 @@ export default {
   COMAPPLINK_COPY_TEXT: '如不能下载，请在浏览器中打开',
   COMAPPLINK_COPY_LINK: 'https://www.aplink.app ',
   COMAPPLINK_COPY_SUCCESS: '复制成功',
-  COMAPPLINK_STAY: '敬请期待',
+  COMAPPLINK_STAY: '敬请期待...',
 
   //ComSwiper
   COMSWIPER_SLIDE_TEXTS: [

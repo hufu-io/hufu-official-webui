@@ -4,7 +4,10 @@ import { Row, Col } from 'antd';
 function ComNtfGrid(props: any) {
   const { data, gridNum } = props;
   return (
-    <div className="grid_box" style={{ marginTop: '2.5rem' }}>
+    <div
+      className="grid_box"
+      style={{ margin: '2.5rem auto 0', maxWidth: '70vw' }}
+    >
       {data.map((v: [], i: number) => {
         return (
           <Row justify="space-around" key={i}>

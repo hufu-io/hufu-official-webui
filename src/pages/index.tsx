@@ -1,6 +1,6 @@
 import './index.less';
 import { useState, useEffect } from 'react';
-import { ReactComponent as Logo } from '@/assets/logo.svg';
+import { ReactComponent as Logo } from '@/assets/pc-logo.svg';
 import { NavLink } from 'umi';
 import ComModal from '@/components/ComModal';
 import { setLocale, getLocale } from 'umi';

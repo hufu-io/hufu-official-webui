@@ -112,7 +112,7 @@ export default {
   COMAPPLINK_COPY_TEXT: 'If you can’t download, try in browser.',
   COMAPPLINK_COPY_LINK: 'https://www.aplink.app ',
   COMAPPLINK_COPY_SUCCESS: 'Copy successfully',
-  COMAPPLINK_STAY: 'Stay tuned',
+  COMAPPLINK_STAY: 'Stay tuned...',
 
   //ComSwiper
   COMSWIPER_SLIDE_TEXTS: [
