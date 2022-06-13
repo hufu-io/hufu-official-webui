@@ -6,22 +6,27 @@
   font-size: 1.125rem;
   line-height: 2.125rem;
   color: #3d5066;
+
   a {
     color: #3d5066;
   }
+
   ul {
     padding: 0px;
   }
+
   li {
     list-style: none;
   }
 }
+
 @media (min-width: 768px) {
   .wrapper {
     padding-left: 4rem;
     padding-right: 4rem;
   }
 }
+
 @media (max-width: 960px) {
   .header_my {
     padding: 20px;
@@ -37,37 +42,44 @@
   box-shadow: rgb(255 255 255) 0px -1px 0px 1px;
   border-bottom: 1px solid rgb(236, 239, 241);
   position: relative;
+
   .inner {
     max-width: 1330px;
     margin: 0 auto;
     display: flex;
     justify-content: space-between;
     align-items: center;
+
     .logowrapper {
       height: 45px;
       width: 170px;
     }
   }
+
   nav,
   .h5_btns_box {
     text-align: right;
+
     a {
       margin-left: 50px;
       font-size: 18px;
       width: 3rem;
       box-sizing: border-box;
+
       &:hover {
         color: #2294e2;
         font-weight: 700;
         cursor: pointer;
       }
     }
+
     .nav_hover {
       color: #2294e2;
       font-weight: bold;
       cursor: pointer;
     }
   }
+
   .h5_btns_box {
     background-color: #fff;
     width: 100%;
@@ -76,6 +88,7 @@
     top: 86px;
     z-index: 1;
     text-align: center;
+
     a {
       width: 100%;
       display: block;
@@ -83,13 +96,24 @@
     }
   }
 }
+
 //移动端时的首部导航粘性定位
-.sticky_box {
-  position: sticky;
-  top: 0;
-  z-index: 2;
-  background-color: #fff;
+// .sticky_box {
+//   position: sticky;
+//   top: 0;
+//   z-index: 2;
+//   background-color: #fff;
+// }
+
+@media (max-width: 960px) {
+  .header_my {
+    position: sticky;
+    top: 0;
+    background-color: #fff;
+    z-index: 2;
+  }
 }
+
 //下方友链
 .footer {
   max-width: 100vw;
@@ -103,52 +127,66 @@
     .footer-txt {
       display: flex;
     }
+
     .icon-list {
       display: flex;
       justify-content: left;
+
       img {
         margin-right: 1rem;
       }
     }
+
     li {
       cursor: default;
     }
   }
+
   .about-item {
     flex: 1;
   }
+
   .connect-title {
     font-size: 1.3125rem;
     font-weight: bold;
   }
+
   .footer-bottom {
     margin-top: 40px;
+
     .clearfix {
       display: flex;
       justify-content: space-between;
     }
   }
 }
+
 .footer > div {
   max-width: 1330px;
   margin: 0 auto;
 }
+
 @media (max-width: 768px) {
   .footer {
     padding-left: 1rem;
     padding-right: 1rem;
+
     .footer-txt {
       flex-direction: column;
+
       ul {
         display: flex;
         flex-wrap: wrap;
+
         li {
           width: 50%;
         }
       }
+
       .of-me-us {
         ul {
           display: flex;
+
           li {
             width: 10%;
           }

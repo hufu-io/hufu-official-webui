@@ -94,14 +94,6 @@ export default function IndexPage(props: any) {
           className="h5_btns_box"
           style={{ display: H5flag ? 'block' : 'none' }}
         >
-          <a
-            className="langeTip"
-            onClick={() => {
-              languageChange();
-            }}
-          >
-            {intl.formatMessage({ id: 'TOP_NAV_LANGUAGE' })}
-          </a>
           <NavLink
             to="/home"
             onClick={() => {
@@ -127,6 +119,14 @@ export default function IndexPage(props: any) {
           >
             {intl.formatMessage({ id: 'TOP_NAV_ABOUT' })}
           </NavLink>
+          <a
+            className="langeTip"
+            onClick={() => {
+              languageChange();
+            }}
+          >
+            {intl.formatMessage({ id: 'TOP_NAV_LANGUAGE' })}
+          </a>
         </div>
       </header>
       <div className="page">{props.children}</div>

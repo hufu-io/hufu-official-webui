@@ -35,7 +35,6 @@ function ComAppLink() {
     message.success({
       content: intl.formatMessage({ id: 'COMAPPLINK_STAY' }),
       className: 'custom-class',
-      icon: 'none',
       style: {
         marginTop: '30vh',
       },
