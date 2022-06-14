@@ -12,8 +12,6 @@ import {
   INDEX_DOWN_LINK_ICONS,
 } from '@/utils/constants';
 export default function IndexPage(props: any) {
-  console.log(props);
-
   const intl = useIntl();
   // 弹框按钮标识 true打开 false关闭
   const [modalFlag, setModalFlag] = useState(false);
@@ -32,6 +30,23 @@ export default function IndexPage(props: any) {
       setLocale('zh-CN', true);
     }
   };
+  // 遮罩禁止滚动相关
+  const demo = (event) => {
+    event.preventDefault();
+  };
+  const openMask = () => {
+    setMaskFlag('block');
+    document
+      .getElementsByClassName('mask')[0]
+      .addEventListener('touchmove', demo, { passive: false });
+  };
+
+  const closeMask = () => {
+    setMaskFlag('none');
+    document
+      .getElementsByClassName('mask')[0]
+      .removeEventListener('touchmove', demo);
+  };
   useEffect(() => {
     // app进入页面时的语言判断
     props.location.query.language && setLocale(props.location.query.language);
@@ -49,7 +64,7 @@ export default function IndexPage(props: any) {
           style={{ display: maskFlag }}
           onClick={() => {
             setH5Flag(false);
-            setMaskFlag('none');
+            closeMask();
           }}
         ></div>
       )}
@@ -95,18 +110,23 @@ export default function IndexPage(props: any) {
             style={{ display: clientFlag ? 'block' : 'none' }}
             onClick={() => {
               setH5Flag(!H5flag);
-              setMaskFlag(maskFlag == 'none' ? 'block' : 'none');
             }}
           >
             <img
               src={require(`@/assets/cross.png`)}
               alt=""
               style={{ width: '15px', display: H5flag ? '' : 'none' }}
+              onClick={() => {
+                closeMask();
+              }}
             />
             <img
               src={require(`@/assets/list.png`)}
               alt=""
               style={{ width: '17px', display: H5flag ? 'none' : '' }}
+              onClick={() => {
+                openMask();
+              }}
             />
           </div>
         </div>
@@ -115,7 +135,7 @@ export default function IndexPage(props: any) {
           className="h5_btns_box"
           style={{ display: H5flag ? 'block' : 'none' }}
           onClick={() => {
-            setMaskFlag('none');
+            closeMask();
           }}
         >
           <NavLink
