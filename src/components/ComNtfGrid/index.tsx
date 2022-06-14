@@ -6,7 +6,7 @@ function ComNtfGrid(props: any) {
   return (
     <div
       className="grid_box"
-      style={{ margin: '2.5rem auto 0', maxWidth: '70vw' }}
+      style={{ margin: '2.5rem auto 0', maxWidth: '70vw', minWidth: '500px' }}
     >
       {data.map((v: [], i: number) => {
         return (

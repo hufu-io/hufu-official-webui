@@ -46,14 +46,6 @@ export default function IndexPage(props: any) {
             className="pc-nav"
             style={{ display: clientFlag ? 'none' : 'flex' }}
           >
-            <a
-              className="langeTip"
-              onClick={() => {
-                languageChange();
-              }}
-            >
-              {intl.formatMessage({ id: 'TOP_NAV_LANGUAGE' })}
-            </a>
             <NavLink
               to="/home"
               className={props.location.pathname === '/home' ? 'nav_hover' : ''}
@@ -73,6 +65,14 @@ export default function IndexPage(props: any) {
             >
               {intl.formatMessage({ id: 'TOP_NAV_ABOUT' })}
             </NavLink>
+            <a
+              className="langeTip"
+              onClick={() => {
+                languageChange();
+              }}
+            >
+              {intl.formatMessage({ id: 'TOP_NAV_LANGUAGE' })}
+            </a>
           </nav>
           {/* 移动端导航按钮列表 */}
           <div

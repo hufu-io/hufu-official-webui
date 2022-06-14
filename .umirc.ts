@@ -1,7 +1,7 @@
 import { defineConfig } from 'umi';
 
 export default defineConfig({
-  favicon: 'favicon.png',
+  favicon: '16_q.png',
   title: 'APLink',
 
   nodeModulesTransform: {

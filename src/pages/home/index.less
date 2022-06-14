@@ -28,7 +28,7 @@
 
   @media (max-width: 768px) {
     .app_nav_box {
-      margin-top: 10px;
+      margin-top: 4rem;
 
       h1 {
         text-align: center;
@@ -38,6 +38,7 @@
     .app_nav_box {
       padding-left: 1rem;
       padding-right: 1rem;
+      padding-bottom: 0;
     }
 
     .ant-row-middle {
@@ -64,6 +65,11 @@
   .section-heading {
     padding: 4rem;
     text-align: center;
+
+    .com_nft_grid_box {
+      width: 100%;
+      overflow-x: auto;
+    }
   }
 
   @media (max-width: 1000px) {
@@ -80,6 +86,7 @@
       padding-left: 1rem;
       padding-right: 1rem;
       padding-bottom: 0.5rem;
+      padding-top: 2rem;
     }
 
     .bft_down_texts {
@@ -121,6 +128,7 @@
   @media (max-width: 768px) {
     .section-heading__text {
       max-width: 100%;
+      font-size: 1rem;
     }
   }
 
@@ -245,7 +253,7 @@
   }
 
   .card .copy .username {
-    color: #2294e2;
+    color: #536ef3;
   }
 
   .card .copy .alt-text {
@@ -353,8 +361,8 @@
 
   @media (max-width: 960px) {
     .signup__header {
-      padding-left: 2rem;
-      padding-right: 2rem;
+      padding-left: 0;
+      padding-right: 0;
       font-size: 1.875rem;
       line-height: 2.25rem;
     }
@@ -392,8 +400,8 @@
     background-image: linear-gradient(
       to bottom,
       #fff 0%,
-      #fff 10%,
-      #536ef3 10%,
+      #fff 30%,
+      #536ef3 30%,
       #536ef3 100%
     );
     position: relative;
@@ -464,6 +472,14 @@
   @media (max-width: 960px) {
     .signup-features__features .features__item {
       font-size: 1rem;
+    }
+  }
+
+  @media (min-width: 960px) {
+    .signup-features__features {
+      .features {
+        margin-top: 7rem;
+      }
     }
   }
 }

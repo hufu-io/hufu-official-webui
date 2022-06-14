@@ -14,7 +14,7 @@ function Home() {
       {/* app介绍 */}
       <div className="app_nav_box">
         <Row wrap={true} align="middle">
-          <Col sm={24} md={12}>
+          <Col sm={24} md={13}>
             <h1>{intl.formatMessage({ id: 'HOME_APP_INTRODUCE_TITLE' })}</h1>
             <ul className="features -blue">
               {intl.messages.HOME_APP_INTRODUCE_TEXTS.map((v) => {
@@ -38,7 +38,7 @@ function Home() {
             </ul>
             <ComAppLink />
           </Col>
-          <Col sm={24} md={12} style={{ zIndex: '-1' }}>
+          <Col sm={24} md={11} style={{ zIndex: '-1' }}>
             <img
               src={require('@/assets/wallet-image.png')}
               style={{ width: '100%' }}
@@ -54,7 +54,10 @@ function Home() {
         <p className="section-heading__text">
           {intl.formatMessage({ id: 'HOME_NFT_GRID_SUBTITLE' })}
         </p>
-        <ComNtfGrid data={NTF_GRID_DATA} gridNum={GRID_NUM} />
+        <div className="com_nft_grid_box">
+          <ComNtfGrid data={NTF_GRID_DATA} gridNum={GRID_NUM} />
+        </div>
+
         <Row
           gutter={48}
           justify="center"
