@@ -12,6 +12,8 @@ import {
   INDEX_DOWN_LINK_ICONS,
 } from '@/utils/constants';
 export default function IndexPage(props: any) {
+  console.log(props);
+
   const intl = useIntl();
   // 弹框按钮标识 true打开 false关闭
   const [modalFlag, setModalFlag] = useState(false);
@@ -19,6 +21,8 @@ export default function IndexPage(props: any) {
   const [H5flag, setH5Flag] = useState(false);
   // 客户端标识 true为移动端 false为pc端
   const [clientFlag, setClientFlag] = useState(false);
+  // 遮罩表示
+  const [maskFlag, setMaskFlag] = useState('none');
   //切换语言
   const languageChange = () => {
     const language = getLocale();
@@ -38,6 +42,17 @@ export default function IndexPage(props: any) {
   return (
     <div className="body_box">
       {/* 首部导航 */}
+      {/* 遮罩层 */}
+      {clientFlag && (
+        <div
+          className="mask"
+          style={{ display: maskFlag }}
+          onClick={() => {
+            setH5Flag(false);
+            setMaskFlag('none');
+          }}
+        ></div>
+      )}
       <header className={`header_my wrapper ${clientFlag ? 'sticky_box' : ''}`}>
         <div className="inner">
           <Logo className="logowrapper" />
@@ -80,12 +95,18 @@ export default function IndexPage(props: any) {
             style={{ display: clientFlag ? 'block' : 'none' }}
             onClick={() => {
               setH5Flag(!H5flag);
+              setMaskFlag(maskFlag == 'none' ? 'block' : 'none');
             }}
           >
             <img
-              src={require(`@/assets/${H5flag ? 'cross.png' : 'list.png'}`)}
+              src={require(`@/assets/cross.png`)}
               alt=""
-              style={{ width: '1.3rem' }}
+              style={{ width: '15px', display: H5flag ? '' : 'none' }}
+            />
+            <img
+              src={require(`@/assets/list.png`)}
+              alt=""
+              style={{ width: '17px', display: H5flag ? 'none' : '' }}
             />
           </div>
         </div>
@@ -93,6 +114,9 @@ export default function IndexPage(props: any) {
         <div
           className="h5_btns_box"
           style={{ display: H5flag ? 'block' : 'none' }}
+          onClick={() => {
+            setMaskFlag('none');
+          }}
         >
           <NavLink
             to="/home"

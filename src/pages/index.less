@@ -41,6 +41,18 @@
   }
 }
 
+.mask {
+  width: 100vw;
+  height: 100vh;
+  position: fixed;
+  top: 0;
+  left: 0;
+  background-color: black;
+  opacity: 0.3;
+  z-index: 2;
+  display: none;
+}
+
 //首部nav
 .header_my {
   max-width: 100vw;
@@ -105,6 +117,7 @@
       width: 100%;
       display: block;
       margin: 1rem 0;
+      font-size: 16px;
     }
   }
 }
@@ -130,7 +143,7 @@
 .footer {
   max-width: 100vw;
   margin: 0 auto 0;
-  padding: 60px 4rem;
+  padding: 60px 4rem 20px;
   overflow: hidden;
   font-size: 1rem;
   background-color: #eff2f6;
