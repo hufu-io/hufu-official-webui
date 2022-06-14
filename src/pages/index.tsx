@@ -112,17 +112,17 @@ export default function IndexPage(props: any) {
               setH5Flag(!H5flag);
             }}
           >
+            {/* 关闭icon */}
             <img
               src={require(`@/assets/cross.png`)}
-              alt=""
               style={{ width: '15px', display: H5flag ? '' : 'none' }}
               onClick={() => {
                 closeMask();
               }}
             />
+            {/* 打开icon */}
             <img
               src={require(`@/assets/list.png`)}
-              alt=""
               style={{ width: '17px', display: H5flag ? 'none' : '' }}
               onClick={() => {
                 openMask();
