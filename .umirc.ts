@@ -23,15 +23,6 @@ export default defineConfig({
   routes: [
     { exact: true, path: '/', redirect: '/home' },
     {
-      path: '/',
-      component: '@/pages/index',
-      exact: true,
-      routes: [
-        { path: '/we', component: '@/pages/we/index' },
-        { path: '/home', component: '@/pages/home/index' },
-      ],
-    },
-    {
       path: '/noticeCenter',
       component: '@/pages/noticeCenter/index',
       routes: [
@@ -46,6 +37,14 @@ export default defineConfig({
           path: '/noticeCenter/details',
           component: '@/pages/noticeCenter/details/index',
         },
+      ],
+    },
+    {
+      path: '/',
+      component: '@/pages/index',
+      routes: [
+        { exact: true, path: '/we', component: '@/pages/we/index' },
+        { exact: true, path: '/home', component: '@/pages/home/index' },
       ],
     },
   ],
