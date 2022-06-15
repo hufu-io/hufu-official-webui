@@ -20,7 +20,7 @@ function NoticeList(props: any) {
     });
   };
   useEffect(() => {
-    getLanguage();
+    //getLanguage();
   }, []);
   return <h1>noticeCenter</h1>;
 }

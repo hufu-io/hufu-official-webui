@@ -1,4 +1,4 @@
-import { defineConfig } from 'umi';
+import { defineConfig, Route } from 'umi';
 
 export default defineConfig({
   favicon: '16_q.png',
@@ -21,8 +21,11 @@ export default defineConfig({
     },
   },
   routes: [
+    { exact: true, path: '/', redirect: '/home' },
     {
+      path: '/',
       component: '@/pages/index',
+      exact: true,
       routes: [
         { path: '/we', component: '@/pages/we/index' },
         { path: '/home', component: '@/pages/home/index' },
@@ -30,32 +33,20 @@ export default defineConfig({
     },
     {
       path: '/noticeCenter',
-      // component: '@/pages/noticeCenter/index',
-      redirect: '/noticeCenter/list',
-      exact: true,
-      // routes: [
-      //   { path: '/noticeCenter', redirect: '/noticeCenter/list' },
-      //   { exact: true, path: '/noticeCenter/list', component: '@/pages/noticeCenter/list/index' },
-      //   { exact: true, path: '/noticeCenter/details', component: '@/pages/noticeCenter/details/index' },
-      // ],
-    },
-    {
       component: '@/pages/noticeCenter/index',
       routes: [
+        { path: '/noticeCenter', redirect: '/noticeCenter/list', exact: true },
         {
+          exact: true,
           path: '/noticeCenter/list',
           component: '@/pages/noticeCenter/list/index',
         },
         {
+          exact: true,
           path: '/noticeCenter/details',
           component: '@/pages/noticeCenter/details/index',
         },
       ],
-    },
-    {
-      path: '/',
-      redirect: '/home',
-      exact: true,
     },
   ],
   fastRefresh: {},
