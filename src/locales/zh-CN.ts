@@ -134,4 +134,7 @@ export default {
       img: 'main.png',
     },
   ],
+
+  // 通知中心
+  NOTICE_CENTER_TITLE: '公告中心',
 };
