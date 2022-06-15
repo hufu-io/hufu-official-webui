@@ -14,16 +14,13 @@ export default defineConfig({
     baseSeparator: '-',
   },
   routes: [
+    { exact: true, path: '/', redirect: '/home' },
     {
       path: '/',
-      redirect: '/home',
-      exact: true,
-    },
-    {
       component: '@/pages/index',
       routes: [
-        { path: '/we', component: '@/pages/we/index' },
-        { path: '/home', component: '@/pages/home/index' },
+        { exact: true, path: '/we', component: '@/pages/we/index' },
+        { exact: true, path: '/home', component: '@/pages/home/index' },
       ],
     },
   ],
