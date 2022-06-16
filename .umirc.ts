@@ -34,7 +34,7 @@ export default defineConfig({
         },
         {
           exact: true,
-          path: '/noticeCenter/details',
+          path: '/noticeCenter/details/:id',
           component: '@/pages/noticeCenter/details/index',
         },
       ],

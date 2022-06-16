@@ -1,0 +1,58 @@
+#notice_list_box {
+  font-family: Noto Sans SC;
+  letter-spacing: 0em;
+  height: 100%;
+  overflow: 'auto';
+
+  //空状态样式
+  .empty_state_box {
+    width: 100vw;
+    height: 100vh;
+    background: #eff2f6;
+
+    .content_box {
+      text-align: center;
+      position: fixed;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+
+      p {
+        font-size: 13px;
+        font-weight: 400;
+        line-height: 19px;
+        letter-spacing: 0em;
+        color: #a1a5b8;
+        margin: 10px 0 0 0;
+      }
+    }
+  }
+
+  //列表样式
+  .has_list_box {
+    padding: 1rem 2rem;
+
+    .ant-list-header {
+      font-size: 17px;
+      font-weight: 500;
+      line-height: 25px;
+    }
+
+    .ant-list-item-meta-title {
+      a {
+        font-size: 14px;
+        font-weight: 400;
+        line-height: 20px;
+        color: #0f152f;
+      }
+    }
+
+    .ant-list-item-meta-description {
+      color: #7b7d8c;
+      font-family: Manrope;
+      font-size: 12px;
+      font-weight: 400;
+      line-height: 16px;
+    }
+  }
+}
