@@ -1,8 +1,10 @@
 import { useState, useEffect } from 'react';
 import { request, useIntl } from 'umi';
 import { DetailType } from '../ts/type';
-import { timeFilter } from '../const/fn';
+import { formatUtcString } from '../const/fn';
 import ComEmpty from '@/components/ComEmpty';
+import dayjs from 'dayjs';
+
 import './index.less';
 
 function NoticeDetails(props: any) {
@@ -28,7 +30,11 @@ function NoticeDetails(props: any) {
         <div className="has_detail">
           <p className="datail_title">{detailData.title}</p>
           <p className="datail_created">
-            {detailData.released_at ? timeFilter(detailData.released_at) : ''}
+            {detailData.released_at
+              ? dayjs(formatUtcString(detailData.released_at))
+                  .add(8, 'hour')
+                  .format('YYYY/MM/DD HH:mm:ss')
+              : ''}
           </p>
           <div
             dangerouslySetInnerHTML={{ __html: detailData.content }}

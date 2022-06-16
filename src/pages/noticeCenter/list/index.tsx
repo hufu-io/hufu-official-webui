@@ -4,7 +4,8 @@ import { request, NavLink, useIntl, setLocale } from 'umi';
 import InfiniteScroll from 'react-infinite-scroll-component';
 import './index.less';
 import { DataType } from '../ts/type';
-import { timeFilter } from '../const/fn';
+import dayjs from 'dayjs';
+import { formatUtcString } from '../const/fn';
 import ComEmpty from '@/components/ComEmpty';
 function NoticeList(props: any) {
   const intl = useIntl();
@@ -33,7 +34,6 @@ function NoticeList(props: any) {
     })
       .then((res) => {
         const oldList = noticeList;
-        // res.list[0].title += 'alkdjakldjaslkdnakldnaskdnaknsdnakdnakjjjjjjjjjjj'
         setNoticeList([...oldList, ...res.list]);
         setLoading(false);
         setPageNum(pageNum + 1);
@@ -71,7 +71,9 @@ function NoticeList(props: any) {
                         {item.title}
                       </NavLink>
                     }
-                    description={timeFilter(item.released_at)}
+                    description={dayjs(formatUtcString(item.released_at))
+                      .add(8, 'hour')
+                      .format('YYYY/MM/DD HH:mm:ss')}
                   />
                 </List.Item>
               )}
