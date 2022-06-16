@@ -137,4 +137,10 @@ export default {
       img: 'main.png',
     },
   ],
+
+  //公告中心
+  //标题
+  NOTICE_CENTER_TITLE: 'Important Notice',
+  // 空状态文字
+  NOTICE_EMPTY_TEXT: 'Currently no data',
 };

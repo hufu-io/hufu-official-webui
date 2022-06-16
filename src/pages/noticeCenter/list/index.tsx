@@ -1,13 +1,13 @@
 import { useEffect, useState } from 'react';
 import { List } from 'antd';
-import { request } from 'umi';
-import { NavLink } from 'umi';
+import { request, NavLink, useIntl, setLocale } from 'umi';
 import InfiniteScroll from 'react-infinite-scroll-component';
 import './index.less';
 import { DataType } from '../ts/type';
 import { timeFilter } from '../const/fn';
-import emptyState from '@/assets/noticeCenter/empty_state.svg';
+import ComEmpty from '@/components/ComEmpty';
 function NoticeList(props: any) {
+  const intl = useIntl();
   // 通知列表
   const [noticeList, setNoticeList] = useState<DataType[]>([]);
   // 加载标示
@@ -30,16 +30,21 @@ function NoticeList(props: any) {
         size: 15,
         page: pageNum,
       },
-    }).then((res) => {
-      const oldList = noticeList;
-      setNoticeList([...oldList, ...res.list]);
-      setLoading(false);
-      setPageNum(pageNum + 1);
-      if (res.pagination.hasNext == false) setLoadMoreFlag(false);
-    });
+    })
+      .then((res) => {
+        const oldList = noticeList;
+        // res.list[0].title += 'alkdjakldjaslkdnakldnaskdnaknsdnakdnakjjjjjjjjjjj'
+        setNoticeList([...oldList, ...res.list]);
+        setLoading(false);
+        setPageNum(pageNum + 1);
+        if (res.pagination.hasNext == false) setLoadMoreFlag(false);
+      })
+      .catch((err) => {
+        setLoading(false);
+      });
   };
-
   useEffect(() => {
+    props.location.query.language && setLocale(props.location.query.language);
     getList();
   }, []);
   return (
@@ -54,7 +59,9 @@ function NoticeList(props: any) {
             scrollThreshold={0.9}
           >
             <List
-              header={<div>重要公告</div>}
+              header={
+                <div>{intl.formatMessage({ id: 'NOTICE_CENTER_TITLE' })}</div>
+              }
               dataSource={noticeList}
               renderItem={(item) => (
                 <List.Item key={item.id}>
@@ -64,7 +71,7 @@ function NoticeList(props: any) {
                         {item.title}
                       </NavLink>
                     }
-                    description={timeFilter(item.created_at)}
+                    description={timeFilter(item.released_at)}
                   />
                 </List.Item>
               )}
@@ -72,12 +79,7 @@ function NoticeList(props: any) {
           </InfiniteScroll>
         </div>
       ) : (
-        <div className="empty_state_box">
-          <div className="content_box">
-            <img src={emptyState} />
-            <p>当前暂无数据</p>
-          </div>
-        </div>
+        <ComEmpty msg={intl.formatMessage({ id: 'NOTICE_EMPTY_TEXT' })} />
       )}
     </div>
   );

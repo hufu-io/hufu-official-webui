@@ -134,4 +134,9 @@ export default {
       img: 'main.png',
     },
   ],
+
+  //公告中心
+  NOTICE_CENTER_TITLE: '重要公告',
+  // 空状态文字
+  NOTICE_EMPTY_TEXT: '当前暂无数据',
 };
