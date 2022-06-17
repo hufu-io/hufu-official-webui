@@ -24,7 +24,7 @@ function NoticeList(props: any) {
     }
     setLoading(true);
     try {
-      const res = await request('/api/notice/list', {
+      const res = await request('/api/v1/notice/list', {
         params: {
           first_sort: 1,
           lang: props.location.query.language == 'zh-CN' ? 1 : 2,
