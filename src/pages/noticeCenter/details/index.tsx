@@ -12,7 +12,7 @@ function NoticeDetails(props: any) {
   const { id } = props.match.params;
   const [detailData, setDetailData] = useState<DetailType>({});
   const getDetail = async () => {
-    const res = await request('/api/notice/detail', {
+    const res = await request('/api/api/pptoken/v1/notice/detail', {
       params: {
         id,
       },
