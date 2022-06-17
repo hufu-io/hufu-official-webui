@@ -8,6 +8,8 @@ import dayjs from 'dayjs';
 import { formatUtcString } from '../const/fn';
 import ComEmpty from '@/components/ComEmpty';
 function NoticeList(props: any) {
+  const base =
+    process.env.NODE_ENV == 'development' ? '/api' : 'https://m-ap.ambt.art';
   const intl = useIntl();
   // 通知列表
   const [noticeList, setNoticeList] = useState<DataType[]>([]);
@@ -24,7 +26,7 @@ function NoticeList(props: any) {
     }
     setLoading(true);
     try {
-      const res = await request('/api/api/pptoken/v1/notice/list', {
+      const res = await request(`${base}/api/pptoken/v1/notice/list`, {
         params: {
           first_sort: 1,
           lang: props.location.query.language == 'zh-CN' ? 1 : 2,
@@ -45,8 +47,10 @@ function NoticeList(props: any) {
     }
   };
   useEffect(() => {
-    !props.location.query.language && setLocale('en_US');
+    !props.location.query.language && setLocale('en-US');
     props.location.query.language && setLocale(props.location.query.language);
+    console.log(process.env.NODE_ENV);
+
     getList();
   }, []);
   return (
