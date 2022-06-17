@@ -16,7 +16,7 @@ export default defineConfig({
   },
   proxy: {
     '/api': {
-      target: 'https://m-ap.ambt.art/api/pptoken/v1/',
+      target: 'https://m-ap.ambt.art/',
       changeOrigin: true,
       pathRewrite: { '^/api': '' },
     },
