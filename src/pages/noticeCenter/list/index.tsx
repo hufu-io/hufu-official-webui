@@ -7,9 +7,8 @@ import { DataType } from '../ts/type';
 import dayjs from 'dayjs';
 import { formatUtcString } from '../const/fn';
 import ComEmpty from '@/components/ComEmpty';
+import { base } from '@/utils/env';
 function NoticeList(props: any) {
-  const base =
-    process.env.NODE_ENV == 'development' ? '/api' : 'https://m-ap.ambt.art';
   const intl = useIntl();
   // 通知列表
   const [noticeList, setNoticeList] = useState<DataType[]>([]);
