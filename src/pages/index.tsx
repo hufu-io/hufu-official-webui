@@ -24,6 +24,7 @@ export default function IndexPage(props: any) {
   //切换语言
   const languageChange = () => {
     const language = getLocale();
+
     if (language === 'zh-CN') {
       setLocale('en-US', true);
     } else {
@@ -47,9 +48,16 @@ export default function IndexPage(props: any) {
       .getElementsByClassName('mask')[0]
       .removeEventListener('touchmove', demo);
   };
+  const resetLang = () => {
+    if (props.location.query.language) {
+      setLocale(props.location.query.language, false);
+      props.history.push('/home');
+    }
+  };
   useEffect(() => {
+    console.log(props);
     // app进入页面时的语言判断
-    props.location.query.language && setLocale(props.location.query.language);
+    resetLang();
     //判断设备
     navigator.userAgent.indexOf('iPhone') != -1 && setClientFlag(true);
     navigator.userAgent.indexOf('Android') != -1 && setClientFlag(true);
@@ -136,13 +144,12 @@ export default function IndexPage(props: any) {
           style={{ display: H5flag ? 'block' : 'none' }}
           onClick={() => {
             closeMask();
+            setH5Flag(false);
           }}
         >
           <NavLink
             to="/home"
-            onClick={() => {
-              setH5Flag(false);
-            }}
+            onClick={() => {}}
             className={props.location.pathname === '/home' ? 'nav_hover' : ''}
           >
             {intl.formatMessage({ id: 'TOP_NAV_HOME' })}
@@ -150,16 +157,13 @@ export default function IndexPage(props: any) {
           <a
             onClick={() => {
               setModalFlag(true);
-              setH5Flag(false);
             }}
           >
             Linking
           </a>
           <NavLink
             to="/we"
-            onClick={() => {
-              setH5Flag(false);
-            }}
+            onClick={() => {}}
             className={props.location.pathname === '/we' ? 'nav_hover' : ''}
           >
             {intl.formatMessage({ id: 'TOP_NAV_ABOUT' })}

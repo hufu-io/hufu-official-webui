@@ -25,7 +25,7 @@ $ yarn start
 
 测试环境：
 主页
-        中文：https://w-ap.ambt.art/home?language=zh-CN
+        中文：https://w-ap.ambt.art/#/home?language=zh-CN
         英文：https://w-ap.ambt.art/home?language=en-US
 公告
         中文：https://w-ap.ambt.art/noticeCenter?language=zh-CN
