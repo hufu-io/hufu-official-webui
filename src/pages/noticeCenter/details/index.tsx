@@ -4,7 +4,7 @@ import { DetailType } from '../ts/type';
 import { formatUtcString } from '../const/fn';
 import ComEmpty from '@/components/ComEmpty';
 import dayjs from 'dayjs';
-
+import { base } from '@/utils/env';
 import './index.less';
 
 function NoticeDetails(props: any) {
@@ -12,7 +12,7 @@ function NoticeDetails(props: any) {
   const { id } = props.match.params;
   const [detailData, setDetailData] = useState<DetailType>({});
   const getDetail = async () => {
-    const res = await request('/api/api/pptoken/v1/notice/detail', {
+    const res = await request(`${base}/api/pptoken/v1/notice/detail`, {
       params: {
         id,
       },
