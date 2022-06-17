@@ -2,7 +2,7 @@ import { defineConfig } from 'umi';
 import routes from './src/utils/routes';
 
 let isProduct = process.env.DEPLOY_ENV == 'prod';
-console.log(isProduct);
+console.log(process.env.DEPLOY_ENV);
 
 export default defineConfig({
   favicon: '16_q.png',
@@ -32,4 +32,5 @@ export default defineConfig({
   },
   routes: [...routes],
   fastRefresh: {},
+  history: { type: 'hash' },
 });
