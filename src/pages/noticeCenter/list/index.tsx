@@ -7,7 +7,6 @@ import { DataType } from '../ts/type';
 import dayjs from 'dayjs';
 import { formatUtcString } from '../const/fn';
 import ComEmpty from '@/components/ComEmpty';
-import { base } from '@/utils/env';
 function NoticeList(props: any) {
   const intl = useIntl();
   // 通知列表
@@ -25,15 +24,18 @@ function NoticeList(props: any) {
     }
     setLoading(true);
     try {
-      const res = await request(`${base}/api/pptoken/v1/notice/list`, {
-        params: {
-          first_sort: 1,
-          lang: props.location.query.language == 'zh-CN' ? 1 : 2,
-          status: 1,
-          size: 15,
-          page: pageNum,
+      const res = await request(
+        `${process.env.H5_BASE_URL}/api/pptoken/v1/notice/list`,
+        {
+          params: {
+            first_sort: 1,
+            lang: props.location.query.language == 'zh-CN' ? 1 : 2,
+            status: 1,
+            size: 15,
+            page: pageNum,
+          },
         },
-      });
+      );
       if (res.list) {
         const oldList = noticeList;
         setNoticeList([...oldList, ...res.list]);
@@ -48,8 +50,6 @@ function NoticeList(props: any) {
   useEffect(() => {
     !props.location.query.language && setLocale('en-US');
     props.location.query.language && setLocale(props.location.query.language);
-    console.log(process.env.NODE_ENV);
-
     getList();
   }, []);
   return (

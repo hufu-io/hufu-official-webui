@@ -1,6 +1,9 @@
 import { defineConfig } from 'umi';
 import routes from './src/utils/routes';
 
+let isProduct = process.env.DEPLOY_ENV == 'prod';
+console.log(isProduct);
+
 export default defineConfig({
   favicon: '16_q.png',
   title: 'APLink',
@@ -20,6 +23,12 @@ export default defineConfig({
       changeOrigin: true,
       pathRewrite: { '^/api': '' },
     },
+  },
+
+  define: {
+    'process.env.H5_BASE_URL': isProduct
+      ? 'https://m.aplink.app'
+      : 'https://m-ap.ambt.art',
   },
   routes: [...routes],
   fastRefresh: {},
