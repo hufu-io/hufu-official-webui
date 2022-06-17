@@ -18,32 +18,34 @@ function NoticeList(props: any) {
   // 页码
   const [pageNum, setPageNum] = useState(1);
   //获取列表
-  const getList = () => {
+  const getList = async () => {
     if (loading) {
       return;
     }
     setLoading(true);
-    request('/api/notice/list', {
-      params: {
-        first_sort: 1,
-        lang: props.location.query.language == 'zh-CN' ? 1 : 2,
-        status: 1,
-        size: 15,
-        page: pageNum,
-      },
-    })
-      .then((res) => {
+    try {
+      const res = await request('/api/notice/list', {
+        params: {
+          first_sort: 1,
+          lang: props.location.query.language == 'zh-CN' ? 1 : 2,
+          status: 1,
+          size: 15,
+          page: pageNum,
+        },
+      });
+      if (res.list) {
         const oldList = noticeList;
         setNoticeList([...oldList, ...res.list]);
         setLoading(false);
         setPageNum(pageNum + 1);
         if (res.pagination.hasNext == false) setLoadMoreFlag(false);
-      })
-      .catch((err) => {
-        setLoading(false);
-      });
+      }
+    } catch (error) {
+      setLoading(false);
+    }
   };
   useEffect(() => {
+    !props.location.query.language && setLocale('en_US');
     props.location.query.language && setLocale(props.location.query.language);
     getList();
   }, []);
