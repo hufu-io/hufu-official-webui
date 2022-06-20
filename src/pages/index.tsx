@@ -11,6 +11,8 @@ import {
   INDEX_DOWN_LINK_RIGHT,
   INDEX_DOWN_LINK_ICONS,
 } from '@/utils/constants';
+import VConsole from 'vconsole';
+
 export default function IndexPage(props: any) {
   const intl = useIntl();
   // 弹框按钮标识 true打开 false关闭
@@ -61,6 +63,7 @@ export default function IndexPage(props: any) {
     //判断设备
     navigator.userAgent.indexOf('iPhone') != -1 && setClientFlag(true);
     navigator.userAgent.indexOf('Android') != -1 && setClientFlag(true);
+    const vConsole = new VConsole();
   }, []);
   return (
     <div className="body_box">
