@@ -143,4 +143,8 @@ export default {
   NOTICE_CENTER_TITLE: 'Important Notice',
   // 空状态文字
   NOTICE_EMPTY_TEXT: 'Currently no data',
+
+  //404页面
+  NOT_FIND_TEXT: 'Sorry, the page you visited does not exist',
+  NOT_FIND_BTN_TEXT: 'Back to Home',
 };

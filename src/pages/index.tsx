@@ -32,21 +32,21 @@ export default function IndexPage(props: any) {
     }
   };
   // 遮罩禁止滚动相关
-  const demo = (event) => {
+  const stopScroll = (event) => {
     event.preventDefault();
   };
   const openMask = () => {
     setMaskFlag('block');
     document
       .getElementsByClassName('mask')[0]
-      .addEventListener('touchmove', demo, { passive: false });
+      .addEventListener('touchmove', stopScroll, { passive: false });
   };
 
   const closeMask = () => {
     setMaskFlag('none');
     document
       .getElementsByClassName('mask')[0]
-      .removeEventListener('touchmove', demo);
+      .removeEventListener('touchmove', stopScroll);
   };
   const resetLang = () => {
     if (props.location.query.language) {

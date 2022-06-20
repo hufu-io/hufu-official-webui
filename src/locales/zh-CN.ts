@@ -139,4 +139,8 @@ export default {
   NOTICE_CENTER_TITLE: '重要公告',
   // 空状态文字
   NOTICE_EMPTY_TEXT: '当前暂无数据',
+
+  //404页面
+  NOT_FIND_TEXT: '抱歉，您访问的页面不存在',
+  NOT_FIND_BTN_TEXT: '返回首页',
 };
