@@ -49,7 +49,8 @@ function NoticeList(props: any) {
   };
   useEffect(() => {
     !props.location.query.language && setLocale('en-US');
-    props.location.query.language && setLocale(props.location.query.language);
+    props.location.query.language &&
+      setLocale(props.location.query.language == 'zh_CN' ? 'zh-CN' : 'en-US');
     getList();
   }, []);
   return (
