@@ -29,7 +29,7 @@ function NoticeList(props: any) {
         {
           params: {
             first_sort: 1,
-            lang: props.location.query.language == 'zh-CN' ? 1 : 2,
+            lang: props.location.query.language == 'zh_CN' ? 1 : 2,
             status: 1,
             size: 15,
             page: pageNum,

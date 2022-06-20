@@ -32,5 +32,6 @@ export default defineConfig({
   },
   routes: [...routes],
   fastRefresh: {},
-  history: { type: 'hash' },
+  // history: { type: 'hash' },
+  exportStatic: {},
 });
