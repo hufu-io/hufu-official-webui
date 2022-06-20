@@ -59,7 +59,7 @@ export default function IndexPage(props: any) {
   useEffect(() => {
     console.log(props);
     // app进入页面时的语言判断
-    // resetLang();
+    resetLang();
     //判断设备
     navigator.userAgent.indexOf('iPhone') != -1 && setClientFlag(true);
     navigator.userAgent.indexOf('Android') != -1 && setClientFlag(true);
