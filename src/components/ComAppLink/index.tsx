@@ -27,10 +27,7 @@ function ComAppLink() {
     });
   };
   useEffect(() => {
-    console.log(navigator.userAgent);
-
     navigator.userAgent.indexOf('iPhone') != -1 && setflag(true);
-    // navigator.userAgent.indexOf('iPad') != -1 && setflag(true);
     navigator.userAgent.indexOf('Android') != -1 && setAndroidFlag(true);
   }, []);
   // ios下载提示msg
