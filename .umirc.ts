@@ -12,10 +12,10 @@ export default defineConfig({
     type: 'none',
   },
   locale: {
-    default: 'en-US',
+    default: 'en_US',
     antd: true,
     baseNavigator: false,
-    baseSeparator: '-',
+    baseSeparator: '_',
   },
   proxy: {
     '/api': {

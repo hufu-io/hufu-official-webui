@@ -27,10 +27,10 @@ export default function IndexPage(props: any) {
   const languageChange = () => {
     const language = getLocale();
 
-    if (language === 'zh-CN') {
-      setLocale('en-US', true);
+    if (language === 'zh_CN') {
+      setLocale('en_US', true);
     } else {
-      setLocale('zh-CN', true);
+      setLocale('zh_CN', true);
     }
   };
   // 遮罩禁止滚动相关
@@ -43,13 +43,14 @@ export default function IndexPage(props: any) {
       .getElementsByClassName('mask')[0]
       .addEventListener('touchmove', stopScroll, { passive: false });
   };
-
+  //关闭遮罩
   const closeMask = () => {
     setMaskFlag('none');
     document
       .getElementsByClassName('mask')[0]
       .removeEventListener('touchmove', stopScroll);
   };
+  //app带参数进入官网
   const resetLang = () => {
     if (props.location.query.language) {
       setLocale(props.location.query.language, false);
