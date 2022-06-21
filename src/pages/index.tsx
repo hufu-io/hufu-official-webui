@@ -57,15 +57,15 @@ export default function IndexPage(props: any) {
     }
   };
   useEffect(() => {
+    const vConsole = new VConsole();
     console.log(props);
     console.log('sss', props.location.query.language);
-    alert(window.location.href);
+    console.log('url', window.location.href);
     // app进入页面时的语言判断
     resetLang();
     //判断设备
     navigator.userAgent.indexOf('iPhone') != -1 && setClientFlag(true);
     navigator.userAgent.indexOf('Android') != -1 && setClientFlag(true);
-    const vConsole = new VConsole();
   }, []);
   return (
     <div className="body_box">
