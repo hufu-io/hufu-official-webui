@@ -11,7 +11,6 @@ import {
   INDEX_DOWN_LINK_RIGHT,
   INDEX_DOWN_LINK_ICONS,
 } from '@/utils/constants';
-import VConsole from 'vconsole';
 
 export default function IndexPage(props: any) {
   const intl = useIntl();
@@ -58,7 +57,6 @@ export default function IndexPage(props: any) {
     }
   };
   useEffect(() => {
-    const vConsole = new VConsole();
     console.log(props);
     // app进入页面时的语言判断
     resetLang();
@@ -91,7 +89,7 @@ export default function IndexPage(props: any) {
             <NavLink
               to="/home"
               className={
-                props.location.pathname.indexOf('/home') !== -1
+                props.location.pathname.indexOf('/home') != -1
                   ? 'nav_hover'
                   : ''
               }
@@ -108,7 +106,7 @@ export default function IndexPage(props: any) {
             <NavLink
               to="/we"
               className={
-                props.location.pathname.indexOf('/we') !== -1 ? 'nav_hover' : ''
+                props.location.pathname.indexOf('/we') != -1 ? 'nav_hover' : ''
               }
             >
               {intl.formatMessage({ id: 'TOP_NAV_ABOUT' })}
