@@ -60,7 +60,6 @@ export default function IndexPage(props: any) {
   useEffect(() => {
     const vConsole = new VConsole();
     console.log(props);
-    console.log('sss', props.location.query.language);
     console.log('url', window.location.href);
     // app进入页面时的语言判断
     resetLang();
