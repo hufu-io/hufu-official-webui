@@ -59,7 +59,7 @@ export default function IndexPage(props: any) {
   useEffect(() => {
     console.log(props);
     console.log('sss', props.location.query.language);
-
+    alert(window.location.href);
     // app进入页面时的语言判断
     resetLang();
     //判断设备
