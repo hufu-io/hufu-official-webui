@@ -158,7 +158,9 @@ export default function IndexPage(props: any) {
           <NavLink
             to="/home"
             onClick={() => {}}
-            className={props.location.pathname === '/home' ? 'nav_hover' : ''}
+            className={
+              props.location.pathname.indexOf('/home') != -1 ? 'nav_hover' : ''
+            }
           >
             {intl.formatMessage({ id: 'TOP_NAV_HOME' })}
           </NavLink>
@@ -172,7 +174,9 @@ export default function IndexPage(props: any) {
           <NavLink
             to="/we"
             onClick={() => {}}
-            className={props.location.pathname === '/we' ? 'nav_hover' : ''}
+            className={
+              props.location.pathname.indexOf('/we') != -1 ? 'nav_hover' : ''
+            }
           >
             {intl.formatMessage({ id: 'TOP_NAV_ABOUT' })}
           </NavLink>
