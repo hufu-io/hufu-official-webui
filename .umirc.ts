@@ -21,7 +21,7 @@ const metaArr = isProduct
     ];
 
 export default defineConfig({
-  favicon: '16_q.png',
+  favicon: '/16_q.png',
   title: 'APLink',
 
   nodeModulesTransform: {
