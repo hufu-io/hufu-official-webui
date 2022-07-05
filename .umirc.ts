@@ -33,4 +33,15 @@ export default defineConfig({
   fastRefresh: {},
   // history: { type: 'hash' },
   exportStatic: {},
+  //meta标签
+  metas: [
+    {
+      name: 'keywords',
+      content: 'APLink',
+    },
+    {
+      name: 'og:description',
+      content: 'The most easy-to-use and secure crypto wallet',
+    },
+  ],
 });
