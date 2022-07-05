@@ -103,9 +103,9 @@ export default {
   ],
   //组件
   //ComAppLink
-  COMAPPLINK_APP_DOWN_LINK_ONE: '(链路 1)',
-  COMAPPLINK_APP_DOWN_LINK_TWO: '(链路 2)',
-  COMAPPLINK_APP_DOWN_LINK_THREE: '(链路 3)',
+  COMAPPLINK_APP_DOWN_LINK_ONE: '(CN)',
+  COMAPPLINK_APP_DOWN_LINK_TWO: '(HK)',
+  COMAPPLINK_APP_DOWN_LINK_THREE: '(SG)',
   COMAPPLINK_BTNS_TIP: '注：如下载速度慢，请尝试不同链路',
   COMAPPLINK_COPY_TEXT: '如不能下载，请在浏览器中打开',
   COMAPPLINK_COPY_LINK: 'https://www.aplink.app ',

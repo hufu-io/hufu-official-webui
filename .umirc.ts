@@ -12,19 +12,11 @@ const metaArr = isProduct
         property: 'og:description',
         content: 'The most easy-to-use and secure crypto wallet',
       },
-      {
-        property: 'og:image',
-        content: '16_q.png',
-      },
     ]
   : [
       {
         property: 'og:description',
         content: 'The most easy-to-use and secure crypto wallet',
-      },
-      {
-        property: 'og:image',
-        content: '16_q.png',
       },
     ];
 
