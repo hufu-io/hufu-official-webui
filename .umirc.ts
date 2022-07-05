@@ -2,6 +2,23 @@ import { defineConfig } from 'umi';
 import routes from './src/utils/routes';
 
 let isProduct = process.env.DEPLOY_ENV == 'prod';
+const metaArr = isProduct
+  ? [
+      {
+        name: 'keywords',
+        content: 'APLink',
+      },
+      {
+        property: 'og:description',
+        content: 'The most easy-to-use and secure crypto wallet',
+      },
+    ]
+  : [
+      {
+        property: 'og:description',
+        content: 'The most easy-to-use and secure crypto wallet',
+      },
+    ];
 
 export default defineConfig({
   favicon: '16_q.png',
@@ -34,14 +51,5 @@ export default defineConfig({
   // history: { type: 'hash' },
   exportStatic: {},
   //meta标签
-  metas: [
-    {
-      name: 'keywords',
-      content: 'APLink',
-    },
-    {
-      name: 'og:description',
-      content: 'The most easy-to-use and secure crypto wallet',
-    },
-  ],
+  metas: [...metaArr],
 });
