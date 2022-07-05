@@ -11,7 +11,7 @@ import {
   INDEX_DOWN_LINK_RIGHT,
   INDEX_DOWN_LINK_ICONS,
 } from '@/utils/constants';
-
+import VConsole from 'vconsole';
 export default function IndexPage(props: any) {
   const intl = useIntl();
   // 弹框按钮标识 true打开 false关闭
@@ -25,7 +25,7 @@ export default function IndexPage(props: any) {
   //切换语言
   const languageChange = () => {
     const language = getLocale();
-
+    console.log(language);
     if (language === 'zh_CN') {
       setLocale('en_US', true);
     } else {
@@ -57,7 +57,9 @@ export default function IndexPage(props: any) {
     }
   };
   useEffect(() => {
-    console.log(props);
+    if (process.env.H5_BASE_URL == 'https://m-ap.ambt.art') {
+      const vConsole = new VConsole();
+    }
     // app进入页面时的语言判断
     resetLang();
     //判断设备
