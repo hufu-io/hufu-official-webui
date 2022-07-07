@@ -48,6 +48,7 @@ export default defineConfig({
   },
   routes: [...routes],
   fastRefresh: {},
+  hash: true,
   // history: { type: 'hash' },
   exportStatic: {},
   //meta标签
