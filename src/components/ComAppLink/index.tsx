@@ -31,15 +31,15 @@ function ComAppLink() {
     navigator.userAgent.indexOf('Android') != -1 && setAndroidFlag(true);
   }, []);
   // ios下载提示msg
-  const openIosDownMsg = () => {
-    message.info({
-      content: intl.formatMessage({ id: 'COMAPPLINK_STAY' }),
-      className: 'custom-class',
-      style: {
-        marginTop: '30vh',
-      },
-    });
-  };
+  // const openIosDownMsg = () => {
+  //   message.info({
+  //     content: intl.formatMessage({ id: 'COMAPPLINK_STAY' }),
+  //     className: 'custom-class',
+  //     style: {
+  //       marginTop: '30vh',
+  //     },
+  //   });
+  // };
   return (
     <div className="Com_app_link">
       <div className="appstore-btns">
@@ -100,10 +100,16 @@ function ComAppLink() {
             </div>
           </div>
         </a>
-        <span
+        {/* <span
           className="app-store-btn ios-btn"
           style={{ cursor: 'pointer', display: androidFlag ? 'none' : '' }}
           onClick={openIosDownMsg}
+        > */}
+        <a
+          className="app-store-btn ios-btn"
+          target="_block"
+          href="https://apps.apple.com/app/aplink/id1631775355"
+          style={{ cursor: 'pointer', display: androidFlag ? 'none' : '' }}
         >
           <div className="down-btn">
             <Ios className="down-btn-icon" />
@@ -112,7 +118,8 @@ function ComAppLink() {
               <span className="down-btn-two">App Store</span>
             </div>
           </div>
-        </span>
+        </a>
+        {/*  </span> */}
       </div>
       <div className="tip" style={{ display: flag ? 'none' : '' }}>
         <div>{intl.formatMessage({ id: 'COMAPPLINK_BTNS_TIP' })}</div>
