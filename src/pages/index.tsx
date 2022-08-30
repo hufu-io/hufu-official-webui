@@ -11,6 +11,7 @@ import {
   INDEX_DOWN_LINK_ICONS,
 } from '@/utils/constants';
 import VConsole from 'vconsole';
+import ComModal from '@/components/ComModal';
 export default function IndexPage(props: any) {
   const intl = useIntl();
   // 弹框按钮标识 true打开 false关闭
