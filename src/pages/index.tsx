@@ -24,7 +24,6 @@ export default function IndexPage(props: any) {
   //切换语言
   const languageChange = () => {
     const language = getLocale();
-    console.log(language);
     if (language === 'zh_CN') {
       setLocale('en_US', true);
     } else {
