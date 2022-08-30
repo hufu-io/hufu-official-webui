@@ -2,7 +2,6 @@ import './index.less';
 import { useState, useEffect } from 'react';
 import { ReactComponent as Logo } from '@/assets/pc-logo.svg';
 import { NavLink } from 'umi';
-import ComModal from '@/components/ComModal';
 import { setLocale, getLocale } from 'umi';
 import { useIntl } from 'umi';
 import {
@@ -98,13 +97,6 @@ export default function IndexPage(props: any) {
             >
               {intl.formatMessage({ id: 'TOP_NAV_HOME' })}
             </NavLink>
-            <a
-              onClick={() => {
-                setModalFlag(true);
-              }}
-            >
-              Linking
-            </a>
             <NavLink
               to="/we"
               className={
@@ -166,13 +158,6 @@ export default function IndexPage(props: any) {
           >
             {intl.formatMessage({ id: 'TOP_NAV_HOME' })}
           </NavLink>
-          <a
-            onClick={() => {
-              setModalFlag(true);
-            }}
-          >
-            Linking
-          </a>
           <NavLink
             to="/we"
             onClick={() => {}}
@@ -262,7 +247,6 @@ export default function IndexPage(props: any) {
           </div>
         </div>
       </footer>
-      <ComModal flag={modalFlag} setFlag={setModalFlag} />
     </div>
   );
 }
