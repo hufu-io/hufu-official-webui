@@ -11,7 +11,6 @@ import {
   INDEX_DOWN_LINK_ICONS,
 } from '@/utils/constants';
 import VConsole from 'vconsole';
-import ComModal from '@/components/ComModal';
 export default function IndexPage(props: any) {
   const intl = useIntl();
   // 弹框按钮标识 true打开 false关闭
@@ -24,6 +23,7 @@ export default function IndexPage(props: any) {
   const [maskFlag, setMaskFlag] = useState('none');
   //切换语言
   const languageChange = () => {
+    console.log(2);
     const language = getLocale();
     if (language === 'zh_CN') {
       setLocale('en_US', true);
