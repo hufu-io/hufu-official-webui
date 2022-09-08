@@ -83,6 +83,14 @@
     }
   }
 
+  .h5_btn {
+    display: none;
+  }
+
+  .pc-nav {
+    display: block;
+  }
+
   nav,
   .h5_btns_box {
     text-align: right;
@@ -90,7 +98,6 @@
     a {
       margin-left: 50px;
       font-size: 18px;
-      width: 3rem;
       box-sizing: border-box;
 
       &:hover {
@@ -226,6 +233,16 @@
 }
 
 @media (max-width: 768px) {
+  .header_my {
+    .h5_btn {
+      display: block;
+    }
+
+    .pc-nav {
+      display: none;
+    }
+  }
+
   .footer {
     padding-left: 1rem;
     padding-right: 1rem;

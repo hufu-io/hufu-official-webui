@@ -1,10 +1,8 @@
 import './index.less';
 import { useState, useEffect } from 'react';
 import { ReactComponent as Logo } from '@/assets/pc-logo.svg';
-import { NavLink } from 'umi';
-import ComModal from '@/components/ComModal';
-import { setLocale, getLocale } from 'umi';
-import { useIntl } from 'umi';
+import { NavLink, setLocale, getLocale, useIntl, history } from 'umi';
+
 import {
   INDEX_DOWN_LINK_LEFT,
   INDEX_DOWN_LINK_CENTER,
@@ -86,7 +84,7 @@ export default function IndexPage(props: any) {
           {/* pc端导航按钮 */}
           <nav
             className="pc-nav"
-            style={{ display: clientFlag ? 'none' : 'flex' }}
+            // style={{ display: clientFlag ? 'none' : 'flex' }}
           >
             <NavLink
               to="/home"
@@ -98,13 +96,16 @@ export default function IndexPage(props: any) {
             >
               {intl.formatMessage({ id: 'TOP_NAV_HOME' })}
             </NavLink>
-            <a
-              onClick={() => {
-                setModalFlag(true);
-              }}
+            <NavLink
+              to="/notice"
+              className={
+                props.location.pathname.indexOf('/notice') != -1
+                  ? 'nav_hover'
+                  : ''
+              }
             >
-              Linking
-            </a>
+              {intl.formatMessage({ id: 'TOP_NAV_ANNOUNCEMENT' })}
+            </NavLink>
             <NavLink
               to="/we"
               className={
@@ -125,7 +126,7 @@ export default function IndexPage(props: any) {
           {/* 移动端导航按钮列表 */}
           <div
             className="h5_btn"
-            style={{ display: clientFlag ? 'block' : 'none' }}
+            // style={{ display: clientFlag ? 'block' : 'none' }}
             onClick={() => {
               setH5Flag(!H5flag);
             }}
@@ -168,10 +169,15 @@ export default function IndexPage(props: any) {
           </NavLink>
           <a
             onClick={() => {
-              setModalFlag(true);
+              history.push({
+                pathname: '/noticeCenter/list',
+                query: {
+                  language: localStorage.getItem('umi_locale'),
+                },
+              });
             }}
           >
-            Linking
+            {intl.formatMessage({ id: 'TOP_NAV_ANNOUNCEMENT' })}
           </a>
           <NavLink
             to="/we"
@@ -262,7 +268,6 @@ export default function IndexPage(props: any) {
           </div>
         </div>
       </footer>
-      <ComModal flag={modalFlag} setFlag={setModalFlag} />
     </div>
   );
 }

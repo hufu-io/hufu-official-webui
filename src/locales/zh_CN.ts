@@ -3,7 +3,7 @@ export default {
   TOP_NAV_HOME: '首页',
   TOP_NAV_ABOUT: '关于',
   TOP_NAV_LANGUAGE: 'EN',
-
+  TOP_NAV_ANNOUNCEMENT: '公告',
   //弹框
   MODAL_TITLE: '活动公告',
   MODAL_TESTS: [
@@ -134,7 +134,8 @@ export default {
       img: 'main.png',
     },
   ],
-
+  //公告
+  NOTICE_TITLE: '公告中心',
   //公告中心
   NOTICE_CENTER_TITLE: '重要公告',
   // 空状态文字

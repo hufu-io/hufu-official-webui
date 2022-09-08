@@ -82,3 +82,5 @@ export const INDEX_DOWN_LINK_ICONS = [
   'tg.png',
   'wechat.png',
 ];
+
+export const isMobile = document.body.clientWidth <= 768;

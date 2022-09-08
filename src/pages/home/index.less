@@ -8,6 +8,69 @@
     }
   }
 
+  .alertbox {
+    background-color: rgba(#536ef3, 0.1);
+    padding: 17px 20px;
+    height: 58px;
+
+    .content {
+      max-width: 1330px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin: 0 auto;
+
+      .icons {
+        width: 24px;
+        height: 24px;
+        margin: 0 10px;
+      }
+
+      .icons:last-child {
+        cursor: pointer;
+      }
+
+      .text {
+        flex: 1;
+        overflow: hidden;
+
+        .scrollX {
+          a {
+            margin: 0 30px;
+            color: #000000;
+          }
+
+          a:hover {
+            color: #536ef3;
+          }
+        }
+
+        .swiper-container {
+          width: 100%;
+          padding-bottom: 0;
+
+          .swiper-wrapper {
+            height: 40px;
+            // overflow: hidden;
+          }
+        }
+      }
+    }
+
+    @media (max-width: 768px) {
+      height: 40px;
+      padding: 3px 10px;
+
+      .content {
+        .icons {
+          width: 16px;
+          height: 16px;
+          margin: 0 5px;
+        }
+      }
+    }
+  }
+
   //首部导航
   .app_nav_box {
     padding: 4rem;

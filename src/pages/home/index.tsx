@@ -5,12 +5,105 @@ import ComNtfGrid from '@/components/ComNtfGrid';
 import { NTF_GRID_DATA, GRID_NUM, HOME_MAP_DATA } from '@/utils/constants';
 import ComSwiper from '@/components/ComSwiper';
 import ComAppLink from '@/components/ComAppLink';
-import { useIntl } from 'umi';
+import { useIntl, request, NavLink } from 'umi';
+import Marquee from 'react-fast-marquee';
+import { useState, useEffect } from 'react';
+import { isMobile } from '@/utils/constants';
+import Swiper from 'swiper/js/swiper.js';
+import 'swiper/css/swiper.min.css';
 
 function Home() {
   const intl = useIntl();
+  const [announcements, setAnnouncements] = useState([]);
+  const getList = async () => {
+    const res = await request(
+      `${process.env.H5_BASE_URL}/api/pptoken/v1/notice/list`,
+      {
+        params: {
+          first_sort: 1,
+          lang: localStorage.getItem('umi_locale') == 'zh_CN' ? 1 : 2,
+          status: 1,
+          size: 15,
+          page: 1,
+        },
+      },
+    );
+    if (res) {
+      setAnnouncements(res.list);
+    }
+  };
+
+  const resetSwiper = () => {
+    new Swiper('.swiper-container', {
+      loop: true,
+      loopedSlides: 1,
+      slidesPerView: 1,
+      direction: 'vertical',
+      observer: true,
+      autoplay: {
+        delay: 500,
+        pauseOnMouseEnter: true,
+        disableOnInteraction: false,
+      },
+      // spaceBetween: 30,
+    });
+  };
+
+  useEffect(() => {
+    getList();
+    resetSwiper();
+  }, []);
   return (
     <div className="home_page">
+      <div className="alertbox">
+        <div className="content">
+          <img src={require('@/assets/Frame.png')} alt="" className="icons" />
+          <div className="text">
+            {isMobile ? (
+              <div className="swiper-container">
+                <div className="swiper-wrapper" style={{ color: '#fff' }}>
+                  {announcements.map((v, i) => {
+                    return (
+                      <div
+                        className={`swiper-slide swiper-slide${i + 1}`}
+                        key={v.id}
+                      >
+                        <NavLink
+                          to={`/noticeCenter/details/${v.id}`}
+                          key={v.id}
+                        >
+                          {v.title}
+                        </NavLink>
+                      </div>
+                    );
+                  })}
+                </div>
+              </div>
+            ) : (
+              <Marquee
+                gradient={false}
+                speed={30}
+                pauseOnHover={true}
+                style={{ width: '100%' }}
+                className="scrollX"
+              >
+                {announcements.map((v) => {
+                  return (
+                    <NavLink to={`/noticeDetail/${v.id}`} key={v.id}>
+                      {v.title}
+                    </NavLink>
+                  );
+                })}
+              </Marquee>
+            )}
+          </div>
+          <img
+            src={require('@/assets/alert-close.png')}
+            alt=""
+            className="icons"
+          />
+        </div>
+      </div>
       {/* app介绍 */}
       <div className="app_nav_box">
         <Row wrap={true} align="middle">
