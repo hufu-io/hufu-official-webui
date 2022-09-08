@@ -15,6 +15,7 @@ import 'swiper/css/swiper.min.css';
 function Home() {
   const intl = useIntl();
   const [announcements, setAnnouncements] = useState([]);
+  const [alertFlag, setAlertFlag] = useState(true);
   const getList = async () => {
     const res = await request(
       `${process.env.H5_BASE_URL}/api/pptoken/v1/notice/list`,
@@ -34,18 +35,17 @@ function Home() {
   };
 
   const resetSwiper = () => {
-    new Swiper('.swiper-container', {
+    new Swiper('.scrollY', {
       loop: true,
-      loopedSlides: 1,
+      loopAdditionalSlides: 1,
       slidesPerView: 1,
       direction: 'vertical',
       observer: true,
       autoplay: {
-        delay: 500,
+        delay: 2000,
         pauseOnMouseEnter: true,
         disableOnInteraction: false,
       },
-      // spaceBetween: 30,
     });
   };
 
@@ -55,55 +55,59 @@ function Home() {
   }, []);
   return (
     <div className="home_page">
-      <div className="alertbox">
-        <div className="content">
-          <img src={require('@/assets/Frame.png')} alt="" className="icons" />
-          <div className="text">
-            {isMobile ? (
-              <div className="swiper-container">
-                <div className="swiper-wrapper" style={{ color: '#fff' }}>
-                  {announcements.map((v, i) => {
-                    return (
-                      <div
-                        className={`swiper-slide swiper-slide${i + 1}`}
-                        key={v.id}
-                      >
-                        <NavLink
-                          to={`/noticeCenter/details/${v.id}`}
+      {alertFlag ? (
+        <div className="alertbox">
+          <div className="content">
+            <img src={require('@/assets/Frame.png')} alt="" className="icons" />
+            <div className="text">
+              {isMobile ? (
+                <div className="swiper-container scrollY">
+                  <div className="swiper-wrapper" style={{ color: '#fff' }}>
+                    {announcements.map((v, i) => {
+                      return (
+                        <div
+                          className={`swiper-slide swiper-slide${i + 1}`}
                           key={v.id}
                         >
-                          {v.title}
-                        </NavLink>
-                      </div>
+                          <NavLink
+                            to={`/noticeCenter/details/${v.id}`}
+                            key={v.id}
+                          >
+                            {v.title}
+                          </NavLink>
+                        </div>
+                      );
+                    })}
+                  </div>
+                </div>
+              ) : (
+                <Marquee
+                  gradient={false}
+                  speed={30}
+                  pauseOnHover={true}
+                  style={{ width: '100%' }}
+                  className="scrollX"
+                >
+                  {announcements.map((v) => {
+                    return (
+                      <NavLink to={`/noticeDetail/${v.id}`} key={v.id}>
+                        {v.title}
+                      </NavLink>
                     );
                   })}
-                </div>
-              </div>
-            ) : (
-              <Marquee
-                gradient={false}
-                speed={30}
-                pauseOnHover={true}
-                style={{ width: '100%' }}
-                className="scrollX"
-              >
-                {announcements.map((v) => {
-                  return (
-                    <NavLink to={`/noticeDetail/${v.id}`} key={v.id}>
-                      {v.title}
-                    </NavLink>
-                  );
-                })}
-              </Marquee>
-            )}
+                </Marquee>
+              )}
+            </div>
+            <img
+              src={require('@/assets/alert-close.png')}
+              className="icons"
+              onClick={(e) => {
+                setAlertFlag(false);
+              }}
+            />
           </div>
-          <img
-            src={require('@/assets/alert-close.png')}
-            alt=""
-            className="icons"
-          />
         </div>
-      </div>
+      ) : null}
       {/* app介绍 */}
       <div className="app_nav_box">
         <Row wrap={true} align="middle">
