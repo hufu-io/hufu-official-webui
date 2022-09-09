@@ -10,17 +10,58 @@
       margin-top: 50px;
 
       li {
-        margin: 20px 0;
+        margin: 40px 0;
 
         a {
           font-weight: 400;
           font-size: 18px;
           line-height: 26px;
-          color: #000;
+          color: #0f152f;
         }
 
         a:hover {
           color: #536ef3;
+          font-weight: 600;
+        }
+      }
+    }
+
+    .ant-pagination {
+      .ant-pagination-prev,
+      .ant-pagination-next {
+        .ant-pagination-item-link {
+          border: none;
+          border-radius: 2px;
+          background: #f6f6f8;
+
+          .anticon {
+            color: #070847;
+          }
+        }
+      }
+
+      .ant-pagination-disabled {
+        .ant-pagination-item-link {
+          .anticon {
+            color: #e4e5ee;
+          }
+        }
+      }
+
+      .ant-pagination-item {
+        border-color: #e1e5ef;
+        border-radius: 2px;
+
+        a {
+          color: #a1a5b8;
+        }
+      }
+
+      .ant-pagination-item-active {
+        background: #eff2f6;
+
+        a {
+          color: #0f152f;
         }
       }
     }

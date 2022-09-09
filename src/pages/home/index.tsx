@@ -31,22 +31,25 @@ function Home() {
     );
     if (res) {
       setAnnouncements(res.list);
-      resetSwiper();
+      resetSwiper(res.list.length);
     }
   };
 
-  const resetSwiper = () => {
+  const resetSwiper = (length: number) => {
     new Swiper('.scrollY', {
       loop: true,
       loopAdditionalSlides: 1,
       slidesPerView: 1,
       direction: 'vertical',
       observer: true,
-      autoplay: {
-        delay: 2000,
-        pauseOnMouseEnter: true,
-        disableOnInteraction: false,
-      },
+      autoplay:
+        length > 1
+          ? {
+              delay: 2000,
+              pauseOnMouseEnter: true,
+              disableOnInteraction: false,
+            }
+          : false,
     });
   };
 
@@ -87,6 +90,7 @@ function Home() {
                   pauseOnHover={true}
                   style={{ width: '100%' }}
                   className="scrollX"
+                  play={announcements.length > 1 ? true : false}
                 >
                   {announcements.map((v) => {
                     return (
