@@ -44,11 +44,14 @@ function Notice() {
               <li key={v.id}>
                 <NavLink to={`/noticeDetail/${v.id}`}>
                   {v.title}
-                  &nbsp; &nbsp; (
-                  {dayjs(v.released_at)
-                    .add(8, 'hour')
-                    .format('YYYY/MM/DD HH:mm:ss')}
-                  )
+                  &nbsp; &nbsp;
+                  <span className="date">
+                    (
+                    {dayjs(v.released_at)
+                      .add(8, 'hour')
+                      .format('YYYY/MM/DD HH:mm:ss')}
+                    )
+                  </span>
                 </NavLink>
               </li>
             );

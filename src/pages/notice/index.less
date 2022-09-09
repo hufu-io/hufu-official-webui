@@ -1,27 +1,42 @@
 .noticeBox {
-  margin: 50px auto;
-  padding: 0 4rem;
+  margin: 0 auto;
+  padding: 50px 4rem;
+  min-height: calc(~'100vh' - 86px - 374px);
+  display: flex;
 
   .content {
     max-width: 1330px;
     margin: 0 auto;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
 
     .notice-box {
       margin-top: 50px;
+      flex: 1;
 
       li {
-        margin: 40px 0;
+        margin-bottom: 40px;
 
         a {
           font-weight: 400;
           font-size: 18px;
           line-height: 26px;
           color: #0f152f;
+
+          span {
+            font-size: 14px;
+            color: #7b7d8c;
+          }
         }
 
         a:hover {
           color: #536ef3;
           font-weight: 600;
+
+          span {
+            color: #536ef3;
+          }
         }
       }
     }
