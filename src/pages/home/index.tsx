@@ -31,6 +31,7 @@ function Home() {
     );
     if (res) {
       setAnnouncements(res.list);
+      resetSwiper();
     }
   };
 
@@ -51,7 +52,6 @@ function Home() {
 
   useEffect(() => {
     getList();
-    resetSwiper();
   }, []);
   return (
     <div className="home_page">

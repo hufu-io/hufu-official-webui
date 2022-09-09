@@ -41,7 +41,7 @@ function Notice() {
         <ul className="notice-box">
           {announcements.map((v) => {
             return (
-              <li>
+              <li key={v.id}>
                 <NavLink to={`/noticeDetail/${v.id}`}>
                   {v.title}
                   &nbsp; &nbsp; (
