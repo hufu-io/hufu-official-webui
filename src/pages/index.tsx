@@ -87,7 +87,6 @@ export default function IndexPage(props: any) {
           {isMobile ? (
             <div
               className="h5_btn"
-              // style={{ display: clientFlag ? 'block' : 'none' }}
               onClick={() => {
                 setH5Flag(!H5flag);
               }}
