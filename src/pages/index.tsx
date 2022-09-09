@@ -81,7 +81,12 @@ export default function IndexPage(props: any) {
       )}
       <header className={`header_my wrapper ${clientFlag ? 'sticky_box' : ''}`}>
         <div className="inner">
-          <Logo className="logowrapper" />
+          <Logo
+            className="logowrapper"
+            onClick={() => {
+              history.push('/home');
+            }}
+          />
 
           {/* 移动端导航按钮列表 */}
           {isMobile ? (
