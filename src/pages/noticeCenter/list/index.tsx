@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { List } from 'antd';
-import { request, NavLink, useIntl, setLocale } from 'umi';
+import { request, history, useIntl, setLocale } from 'umi';
 import InfiniteScroll from 'react-infinite-scroll-component';
 import './index.less';
 import { DataType } from '../ts/type';
@@ -69,13 +69,14 @@ function NoticeList(props: any) {
               }
               dataSource={noticeList}
               renderItem={(item) => (
-                <List.Item key={item.id}>
+                <List.Item
+                  key={item.id}
+                  onClick={() => {
+                    history.push(`/noticeCenter/details/${item.id}`);
+                  }}
+                >
                   <List.Item.Meta
-                    title={
-                      <NavLink to={`/noticeCenter/details/${item.id}`}>
-                        {item.title}
-                      </NavLink>
-                    }
+                    title={<a>{item.title}</a>}
                     description={dayjs(formatUtcString(item.released_at))
                       .add(8, 'hour')
                       .format('YYYY/MM/DD HH:mm:ss')}

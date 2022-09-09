@@ -8,6 +8,7 @@ import {
   INDEX_DOWN_LINK_CENTER,
   INDEX_DOWN_LINK_RIGHT,
   INDEX_DOWN_LINK_ICONS,
+  isMobile,
 } from '@/utils/constants';
 import VConsole from 'vconsole';
 export default function IndexPage(props: any) {
@@ -68,7 +69,7 @@ export default function IndexPage(props: any) {
     <div className="body_box">
       {/* 首部导航 */}
       {/* 遮罩层 */}
-      {clientFlag && (
+      {isMobile && (
         <div
           className="mask"
           style={{ display: maskFlag }}
