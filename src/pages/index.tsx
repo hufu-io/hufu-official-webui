@@ -13,8 +13,6 @@ import {
 import VConsole from 'vconsole';
 export default function IndexPage(props: any) {
   const intl = useIntl();
-  // 弹框按钮标识 true打开 false关闭
-  const [modalFlag, setModalFlag] = useState(false);
   // h5按钮标识 true打开按钮列表 false关闭
   const [H5flag, setH5Flag] = useState(false);
   // 客户端标识 true为移动端 false为pc端
