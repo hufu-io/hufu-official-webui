@@ -18,14 +18,10 @@ function Home() {
   const [alertFlag, setAlertFlag] = useState(true);
   const getList = async () => {
     const res = await request(
-      `${process.env.H5_BASE_URL}/api/pptoken/v1/notice/list`,
+      `${process.env.H5_BASE_URL}/api/pptoken/v1/notice/roll_list`,
       {
         params: {
-          first_sort: 1,
           lang: localStorage.getItem('umi_locale') == 'zh_CN' ? 1 : 2,
-          status: 1,
-          size: 15,
-          page: 1,
         },
       },
     );
@@ -58,7 +54,7 @@ function Home() {
   }, []);
   return (
     <div className="home_page">
-      {alertFlag ? (
+      {announcements.length > 0 && alertFlag ? (
         <div className="alertbox">
           <div className="content">
             <img src={require('@/assets/Frame.png')} alt="" className="icons" />
@@ -86,7 +82,7 @@ function Home() {
               ) : (
                 <Marquee
                   gradient={false}
-                  speed={30}
+                  speed={10}
                   pauseOnHover={true}
                   style={{ width: '100%' }}
                   className="scrollX"
