@@ -4,7 +4,8 @@ WORKDIR /data
 
 COPY ./ ./
 RUN yarn config set registry https://registry.npm.taobao.org/ && yarn install
-RUN npm run ${BUILD_ENV}-build
+# RUN npm run ${BUILD_ENV}-build
+RUN npm run kuruijj
 
 FROM nginx:stable-alpine
 COPY --from=builder /data/dist /usr/share/nginx/html/
