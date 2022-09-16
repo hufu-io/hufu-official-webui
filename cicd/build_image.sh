@@ -7,9 +7,9 @@ envsubst < Dockerfile_tmp > Dockerfile
 docker pull $CI_APPLICATION_REPOSITORY:builder ||  (docker build -t $CI_APPLICATION_REPOSITORY:builder -f ./Dockerfile_base ..; docker push $CI_APPLICATION_REPOSITORY:builder)
 
 docker build -t $CI_APPLICATION_REPOSITORY:$CI_APPLICATION_TAG \
-  --build-arg BUILD_ENV=${BUILD_ENV} \
   -t $CI_APPLICATION_REPOSITORY:$LATEST_TAG \
-  -f Dockerfile ..
+  -f Dockerfile .. || exit 1
+  # --build-arg BUILD_ENV=${BUILD_ENV} \
 
 docker push "$CI_APPLICATION_REPOSITORY:$CI_APPLICATION_TAG"
 docker push "$CI_APPLICATION_REPOSITORY:$LATEST_TAG"
