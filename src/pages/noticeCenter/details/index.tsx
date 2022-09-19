@@ -41,6 +41,12 @@ function NoticeDetails(props: any) {
           <div
             dangerouslySetInnerHTML={{ __html: detailData.content }}
             className="detail_content"
+            style={{
+              wordBreak:
+                localStorage.getItem('umi_locale') == 'zh_CN'
+                  ? 'break-all'
+                  : 'normal',
+            }}
           ></div>
         </div>
       ) : (

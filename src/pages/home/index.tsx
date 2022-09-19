@@ -90,7 +90,11 @@ function Home() {
                 >
                   {announcements.map((v) => {
                     return (
-                      <NavLink to={`/noticeDetail/${v.id}`} key={v.id}>
+                      <NavLink
+                        to={`/noticeDetail/${v.id}`}
+                        key={v.id}
+                        className={announcements.length == 1 ? 'only_one' : ''}
+                      >
                         {v.title}
                       </NavLink>
                     );
