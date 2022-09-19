@@ -7,7 +7,7 @@ import './index.less';
 function ComSwiper(props) {
   const { dataSource } = props;
   const resetSwiper = () => {
-    new Swiper('.swiper-container', {
+    new Swiper('.comSwiper', {
       loop: true,
       slidesPerView: 1,
       centeredSlides: true,
@@ -35,7 +35,7 @@ function ComSwiper(props) {
     resetSwiper();
   }, []);
   return (
-    <div className="swiper-container">
+    <div className="swiper-container comSwiper">
       <div className="swiper-wrapper" style={{ color: '#fff' }}>
         {dataSource.map((v, i) => {
           return (

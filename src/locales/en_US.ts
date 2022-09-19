@@ -3,6 +3,7 @@ export default {
   TOP_NAV_HOME: 'Home',
   TOP_NAV_ABOUT: 'About',
   TOP_NAV_LANGUAGE: '中',
+  TOP_NAV_ANNOUNCEMENT: 'Announcement',
 
   //弹框
   MODAL_TITLE: 'Notice',
@@ -137,7 +138,8 @@ export default {
       img: 'main.png',
     },
   ],
-
+  //公告
+  NOTICE_TITLE: 'Important Notice',
   //公告中心
   //标题
   NOTICE_CENTER_TITLE: 'Important Notice',

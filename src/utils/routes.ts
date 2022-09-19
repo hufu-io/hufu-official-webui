@@ -25,6 +25,12 @@ export default [
       { exact: true, path: '/', redirect: '/home' },
       { exact: true, path: '/we', component: '@/pages/we/index' },
       { exact: true, path: '/home', component: '@/pages/home/index' },
+      { exact: true, path: '/notice', component: '@/pages/notice/index' },
+      {
+        exact: true,
+        path: '/noticeDetail/:id',
+        component: '@/pages/noticeDetail/index',
+      },
       //如果想启用404页面把下面的重定向路径变更为 /404
       { path: '*', redirect: '/home' },
     ],

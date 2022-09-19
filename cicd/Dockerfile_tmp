@@ -1,8 +1,5 @@
 FROM $CI_APPLICATION_REPOSITORY:builder AS builder
-# RUN apk --no-cache add ca-certificates git tzdata && cp /usr/share/zoneinfo/Asia/Shanghai /etc/localtime && echo "Asia/Shanghai" > /etc/timezone && apk del tzdata
-# RUN wget -P /bin/ http://gosspublic.alicdn.com/ossutil/1.6.13/ossutil64 && chmod 755 /bin/ossutil64
-ARG BUILD_ENV
-ENV BUILD_ENV=$BUILD_ENV
+
 WORKDIR /data
 
 COPY ./ ./
