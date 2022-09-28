@@ -16,16 +16,16 @@ export default {
   MODAL_OK: 'I Know',
   // home
   //上方app介绍文本
-  HOME_APP_INTRODUCE_TITLE: 'The most secure APP to store crypto',
+  HOME_APP_INTRODUCE_TITLE: 'The most secure APP to store digital assets',
   HOME_APP_INTRODUCE_TEXTS: [
-    'Manage all your crypto and NFTs',
+    'Manage all your digital assets and NFTs',
     'Support 700+ assets on blockchain and DeFi finance',
     'No APLink account required',
   ],
   //nft栅格部分文本
   HOME_NFT_GRID_TITLE: 'Multi-chain assets and NFTs in one wallet',
   HOME_NFT_GRID_SUBTITLE:
-    'Take full control of your crypto and digital art by storing all the information privately and securely on your own device.',
+    'Take full control of your digital assets and digital art by storing all the information privately and securely on your own device.',
   HOME_NFT_GRID_DOWN_TEXTS: [
     {
       title: 'Support for 700+ tokens',
