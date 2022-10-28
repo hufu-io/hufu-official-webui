@@ -46,7 +46,7 @@ function ComAppLink() {
         <a
           className="google-play-btn android-btn"
           target="_block"
-          href="https://cdn.acsiwang.com/download/aplink_v1.3.1.apk"
+          href="https://cdn.acsiwang.com/download/aplink_v1.3.2.apk"
           style={{ display: flag ? 'none' : '' }}
         >
           <div className="down-btn">
@@ -65,7 +65,7 @@ function ComAppLink() {
         <a
           className="google-play-btn android-btn"
           target="_block"
-          href="https://cdn2.aplink.app/download/aplink_v1.3.1.apk"
+          href="https://cdn2.aplink.app/download/aplink_v1.3.2.apk"
           style={{ display: flag ? 'none' : '' }}
         >
           <div className="down-btn">
@@ -84,7 +84,7 @@ function ComAppLink() {
         <a
           className="google-play-btn android-btn"
           target="_block"
-          href="https://cdn.aplink.app/download/aplink_v1.3.1.apk"
+          href="https://cdn.aplink.app/download/aplink_v1.3.2.apk"
           style={{ display: flag ? 'none' : '' }}
         >
           <div className="down-btn">
