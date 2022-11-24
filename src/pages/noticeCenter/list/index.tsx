@@ -28,7 +28,7 @@ function HelpList(props: any) {
         `${process.env.H5_BASE_URL}/api/pptoken/v1/notice/list`,
         {
           params: {
-            first_sort: 3,
+            first_sort: 1,
             lang: props.location.query.language == 'zh_CN' ? 1 : 2,
             status: 1,
             size: 15,
