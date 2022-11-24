@@ -16,11 +16,10 @@ export default [
       },
     ],
   },
-  //404页面未启用
-  //{ path: '/404', component: '@/pages/404/index' },
+
   {
     path: '/',
-    component: '@/pages/index',
+    component: '@/layouts/index',
     routes: [
       { exact: true, path: '/', redirect: '/home' },
       { exact: true, path: '/we', component: '@/pages/we/index' },
