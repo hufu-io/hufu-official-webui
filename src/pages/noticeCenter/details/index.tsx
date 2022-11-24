@@ -1,7 +1,7 @@
 import { useState, useEffect } from 'react';
 import { request, useIntl } from 'umi';
-import { DetailType } from '../ts/type';
-import { formatUtcString } from '../const/fn';
+import { DetailType } from '@/utils/type';
+import { formatUtcString } from '@/utils/fn';
 import ComEmpty from '@/components/ComEmpty';
 import dayjs from 'dayjs';
 import './index.less';

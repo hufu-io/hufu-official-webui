@@ -16,7 +16,23 @@ export default [
       },
     ],
   },
-
+  {
+    path: '/helpCenter',
+    component: '@/pages/helpCenter/index',
+    routes: [
+      { path: '/helpCenter', redirect: '/helpCenter/list', exact: true },
+      {
+        exact: true,
+        path: '/helpCenter/list',
+        component: '@/pages/helpCenter/list/index',
+      },
+      {
+        exact: true,
+        path: '/helpCenter/detail/:id',
+        component: '@/pages/helpCenter/detail/index',
+      },
+    ],
+  },
   {
     path: '/',
     component: '@/layouts/index',

@@ -3,13 +3,13 @@ import { List } from 'antd';
 import { request, history, useIntl, setLocale } from 'umi';
 import InfiniteScroll from 'react-infinite-scroll-component';
 import './index.less';
-import { DataType } from '../ts/type';
+import { DataType } from '@/utils/type';
 import dayjs from 'dayjs';
-import { formatUtcString } from '../const/fn';
+import { formatUtcString } from '@/utils/fn';
 import ComEmpty from '@/components/ComEmpty';
-function NoticeList(props: any) {
+function HelpList(props: any) {
   const intl = useIntl();
-  // 通知列表
+  // 列表
   const [noticeList, setNoticeList] = useState<DataType[]>([]);
   // 加载标示
   const [loading, setLoading] = useState(false);
@@ -28,7 +28,7 @@ function NoticeList(props: any) {
         `${process.env.H5_BASE_URL}/api/pptoken/v1/notice/list`,
         {
           params: {
-            first_sort: 1,
+            first_sort: 3,
             lang: props.location.query.language == 'zh_CN' ? 1 : 2,
             status: 1,
             size: 15,
@@ -93,4 +93,4 @@ function NoticeList(props: any) {
   );
 }
 
-export default NoticeList;
+export default HelpList;
