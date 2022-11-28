@@ -3,10 +3,12 @@ import { useIntl, connect } from 'umi';
 import { formatUtcString } from '@/utils/fn';
 import ComEmpty from '@/components/ComEmpty';
 import dayjs from 'dayjs';
+import ComLoading from '@/components/ComLoading';
+
 import './index.less';
 
 function HelpDetails(props: any) {
-  const { getNoticeDetail, noticeDetail } = props;
+  const { getNoticeDetail, noticeDetail, loading } = props;
   const intl = useIntl();
   const { id } = props.match.params;
   const getDetail = async () => {
@@ -17,18 +19,20 @@ function HelpDetails(props: any) {
   }, []);
   return (
     <div className="detail_box">
-      {noticeDetail.status == 1 ? (
+      {loading ? (
+        <ComLoading />
+      ) : noticeDetail?.status == 1 ? (
         <div className="has_detail">
-          <p className="datail_title">{noticeDetail.title}</p>
+          <p className="datail_title">{noticeDetail?.title}</p>
           <p className="datail_created">
-            {noticeDetail.released_at
-              ? dayjs(formatUtcString(noticeDetail.released_at))
+            {noticeDetail?.released_at
+              ? dayjs(formatUtcString(noticeDetail?.released_at))
                   .add(8, 'hour')
                   .format('YYYY/MM/DD HH:mm:ss')
               : ''}
           </p>
           <div
-            dangerouslySetInnerHTML={{ __html: noticeDetail.content }}
+            dangerouslySetInnerHTML={{ __html: noticeDetail?.content }}
             className="detail_content"
           ></div>
         </div>
@@ -41,9 +45,11 @@ function HelpDetails(props: any) {
 const mapStateToProps = (state: any) => {
   const {
     global: { noticeDetail },
+    loading: { effects },
   } = state;
   return {
     noticeDetail,
+    loading: effects['global/getNoticeDetail'],
   };
 };
 const mapDispatchProps = (dispatch: any) => {
