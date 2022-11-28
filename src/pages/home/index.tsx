@@ -5,32 +5,25 @@ import ComNtfGrid from '@/components/ComNtfGrid';
 import { NTF_GRID_DATA, GRID_NUM, HOME_MAP_DATA } from '@/utils/constants';
 import ComSwiper from '@/components/ComSwiper';
 import ComAppLink from '@/components/ComAppLink';
-import { useIntl, request, NavLink } from 'umi';
+import { useIntl, request, NavLink, connect } from 'umi';
 import Marquee from 'react-fast-marquee';
 import { useState, useEffect } from 'react';
 import { isMobile } from '@/utils/constants';
 import Swiper from 'swiper/js/swiper.js';
 import 'swiper/css/swiper.min.css';
 
-function Home() {
+function Home(props: any) {
+  const { homeNoticeList } = props;
   const intl = useIntl();
-  const [announcements, setAnnouncements] = useState([]);
   const [alertFlag, setAlertFlag] = useState(true);
-  const getList = async () => {
-    const res = await request(
-      `${process.env.H5_BASE_URL}/api/pptoken/v1/notice/roll_list`,
-      {
-        params: {
-          lang: localStorage.getItem('umi_locale') == 'zh_CN' ? 1 : 2,
-        },
+  const getList = () => {
+    props.dispatch({
+      type: 'global/getHomeNoticeList',
+      params: {
+        lang: localStorage.getItem('umi_locale') == 'zh_CN' ? 1 : 2,
       },
-    );
-    if (res) {
-      setAnnouncements(res.list);
-      resetSwiper(res.list.length);
-    }
+    });
   };
-
   const resetSwiper = (length: number) => {
     new Swiper('.scrollY', {
       loop: true,
@@ -48,13 +41,15 @@ function Home() {
           : false,
     });
   };
-
+  useEffect(() => {
+    resetSwiper(homeNoticeList.length);
+  }, [homeNoticeList]);
   useEffect(() => {
     getList();
   }, []);
   return (
     <div className="home_page">
-      {announcements.length > 0 && alertFlag ? (
+      {homeNoticeList.length > 0 && alertFlag ? (
         <div className="alertbox">
           <div className="content">
             <img src={require('@/assets/Frame.png')} alt="" className="icons" />
@@ -62,7 +57,7 @@ function Home() {
               {isMobile ? (
                 <div className="swiper-container scrollY">
                   <div className="swiper-wrapper" style={{ color: '#fff' }}>
-                    {announcements.map((v, i) => {
+                    {homeNoticeList.map((v, i) => {
                       return (
                         <div
                           className={`swiper-slide swiper-slide${i + 1}`}
@@ -86,14 +81,14 @@ function Home() {
                   pauseOnHover={true}
                   style={{ width: '100%' }}
                   className="scrollX"
-                  play={announcements.length > 1 ? true : false}
+                  play={homeNoticeList.length > 1 ? true : false}
                 >
-                  {announcements.map((v) => {
+                  {homeNoticeList.map((v) => {
                     return (
                       <NavLink
                         to={`/noticeDetail/${v.id}`}
                         key={v.id}
-                        className={announcements.length == 1 ? 'only_one' : ''}
+                        className={homeNoticeList.length == 1 ? 'only_one' : ''}
                       >
                         {v.title}
                       </NavLink>
@@ -263,5 +258,12 @@ function Home() {
     </div>
   );
 }
-
-export default Home;
+const mapStateToProps = (state: any) => {
+  const {
+    global: { homeNoticeList },
+  } = state;
+  return {
+    homeNoticeList,
+  };
+};
+export default connect(mapStateToProps)(Home);

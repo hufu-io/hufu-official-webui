@@ -1,16 +1,16 @@
 import { useEffect, useState } from 'react';
 import { List } from 'antd';
-import { request, history, useIntl, setLocale } from 'umi';
+import { history, useIntl, setLocale, connect } from 'umi';
 import InfiniteScroll from 'react-infinite-scroll-component';
 import './index.less';
-import { DataType } from '@/utils/type';
 import dayjs from 'dayjs';
 import { formatUtcString } from '@/utils/fn';
 import ComEmpty from '@/components/ComEmpty';
-function NoticeList(props: any) {
+function HelpList(props: any) {
   const intl = useIntl();
+  const { noticeList } = props;
   // 通知列表
-  const [noticeList, setNoticeList] = useState<DataType[]>([]);
+  // const [noticeList, setNoticeList] = useState<DataType[]>([]);
   // 加载标示
   const [loading, setLoading] = useState(false);
   //是否开启上拉加载标示
@@ -24,25 +24,23 @@ function NoticeList(props: any) {
     }
     setLoading(true);
     try {
-      const res = await request(
-        `${process.env.H5_BASE_URL}/api/pptoken/v1/notice/list`,
-        {
-          params: {
-            first_sort: 3,
-            lang: props.location.query.language == 'zh_CN' ? 1 : 2,
-            status: 1,
-            size: 15,
-            page: pageNum,
-          },
+      props.dispatch({
+        type: 'global/getNoticeList',
+        params: {
+          first_sort: 3,
+          lang: props.location.query.language == 'zh_CN' ? 1 : 2,
+          status: 1,
+          size: 15,
+          page: pageNum,
+          type: 2,
         },
-      );
-      if (res.list) {
-        const oldList = noticeList;
-        setNoticeList([...oldList, ...res.list]);
-        setLoading(false);
-        setPageNum(pageNum + 1);
-        if (res.pagination.hasNext == false) setLoadMoreFlag(false);
-      }
+        callback: (res: any) => {
+          setLoading(false);
+          setPageNum(pageNum + 1);
+          if (!res.pagination || res.pagination.hasNext == false)
+            setLoadMoreFlag(false);
+        },
+      });
     } catch (error) {
       setLoading(false);
     }
@@ -54,10 +52,10 @@ function NoticeList(props: any) {
   }, []);
   return (
     <div id="notice_list_box">
-      {noticeList.length > 0 ? (
+      {noticeList.list.length > 0 ? (
         <div className="has_list_box">
           <InfiniteScroll
-            dataLength={noticeList.length}
+            dataLength={noticeList.list.length}
             next={getList}
             hasMore={loadMoreFlag}
             loader={false}
@@ -65,7 +63,7 @@ function NoticeList(props: any) {
           >
             <List
               header={<div>{intl.formatMessage({ id: 'HELP_TITLE' })}</div>}
-              dataSource={noticeList}
+              dataSource={noticeList.list}
               renderItem={(item) => (
                 <List.Item
                   key={item.id}
@@ -90,5 +88,12 @@ function NoticeList(props: any) {
     </div>
   );
 }
-
-export default NoticeList;
+const mapStateToProps = (state: any) => {
+  const {
+    global: { noticeList },
+  } = state;
+  return {
+    noticeList,
+  };
+};
+export default connect(mapStateToProps)(HelpList);

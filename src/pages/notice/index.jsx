@@ -1,32 +1,29 @@
 import './index.less';
-import { request, useIntl, NavLink } from 'umi';
+import { useIntl, NavLink, connect } from 'umi';
 import { useState, useEffect } from 'react';
 import { Pagination } from 'antd';
 import dayjs from 'dayjs';
 
-function Notice() {
+function Notice(props) {
+  const { noticeList } = props;
   const intl = useIntl();
-
-  const [announcements, setAnnouncements] = useState([]);
   const [pagination, setPagination] = useState({});
   const getList = async (params) => {
-    const res = await request(
-      `${process.env.H5_BASE_URL}/api/pptoken/v1/notice/list`,
-      {
-        params: {
-          first_sort: 1,
-          lang: localStorage.getItem('umi_locale') == 'zh_CN' ? 1 : 2,
-          status: 1,
-          size: 15,
-          page: 1,
-          ...params,
-        },
+    props.dispatch({
+      type: 'global/getNoticeList',
+      params: {
+        first_sort: 1,
+        lang: localStorage.getItem('umi_locale') == 'zh_CN' ? 1 : 2,
+        status: 1,
+        size: 15,
+        page: 1,
+        type: 1,
+        ...params,
       },
-    );
-    if (res) {
-      setAnnouncements(res.list);
-      setPagination(res.pagination);
-    }
+      callback: (res) => {
+        setPagination(res.pagination);
+      },
+    });
   };
   const handlePage = (page) => {
     getList({ page });
@@ -39,7 +36,7 @@ function Notice() {
       <div className="content">
         <h1 className="title">{intl.formatMessage({ id: 'NOTICE_TITLE' })}</h1>
         <ul className="notice-box">
-          {announcements.map((v) => {
+          {noticeList.list.map((v) => {
             return (
               <li key={v.id}>
                 <NavLink to={`/noticeDetail/${v.id}`}>
@@ -67,5 +64,13 @@ function Notice() {
     </div>
   );
 }
+const mapStateToProps = (state) => {
+  const {
+    global: { noticeList },
+  } = state;
+  return {
+    noticeList,
+  };
+};
 
-export default Notice;
+export default connect(mapStateToProps)(Notice);
