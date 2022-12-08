@@ -23,14 +23,14 @@ function HelpDetails(props: any) {
         <ComLoading />
       ) : noticeDetail?.status == 1 ? (
         <div className="has_detail">
-          <p className="datail_title">{noticeDetail?.title}</p>
-          <p className="datail_created">
+          {/* <p className="datail_title">{noticeDetail?.title}</p> */}
+          {/* <p className="datail_created">
             {noticeDetail?.released_at
               ? dayjs(formatUtcString(noticeDetail?.released_at))
-                  .add(8, 'hour')
-                  .format('YYYY/MM/DD HH:mm:ss')
+                .add(8, 'hour')
+                .format('YYYY/MM/DD HH:mm:ss')
               : ''}
-          </p>
+          </p> */}
           <div
             dangerouslySetInnerHTML={{ __html: noticeDetail?.content }}
             className="detail_content"

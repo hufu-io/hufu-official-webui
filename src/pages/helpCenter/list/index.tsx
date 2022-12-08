@@ -68,7 +68,7 @@ function HelpList(props: any) {
                 <List.Item
                   key={item.id}
                   onClick={() => {
-                    history.push(`/noticeCenter/details/${item.id}`);
+                    history.push(`/helpCenter/detail/${item.id}`);
                   }}
                 >
                   <List.Item.Meta
