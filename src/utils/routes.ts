@@ -6,12 +6,12 @@ export default [
       { path: '/noticeCenter', redirect: '/noticeCenter/list', exact: true },
       {
         exact: true,
-        path: '/noticeCenter/list',
+        path: 'list',
         component: '@/pages/noticeCenter/list/index',
       },
       {
         exact: true,
-        path: '/noticeCenter/details/:id',
+        path: 'details/:id',
         component: '@/pages/noticeCenter/details/index',
       },
     ],
@@ -23,13 +23,18 @@ export default [
       { path: '/helpCenter', redirect: '/helpCenter/list', exact: true },
       {
         exact: true,
-        path: '/helpCenter/list',
+        path: 'list',
         component: '@/pages/helpCenter/list/index',
       },
       {
         exact: true,
-        path: '/helpCenter/detail/:id',
+        path: 'detail/:id',
         component: '@/pages/helpCenter/detail/index',
+      },
+      {
+        exact: true,
+        path: 'phoneIntroduce',
+        component: '@/pages/helpCenter/phoneIntroduce',
       },
     ],
   },
@@ -38,9 +43,9 @@ export default [
     component: '@/layouts/index',
     routes: [
       { exact: true, path: '/', redirect: '/home' },
-      { exact: true, path: '/we', component: '@/pages/we/index' },
-      { exact: true, path: '/home', component: '@/pages/home/index' },
-      { exact: true, path: '/notice', component: '@/pages/notice/index' },
+      { exact: true, path: 'we', component: '@/pages/we/index' },
+      { exact: true, path: 'home', component: '@/pages/home/index' },
+      { exact: true, path: 'notice', component: '@/pages/notice/index' },
       {
         exact: true,
         path: '/noticeDetail/:id',

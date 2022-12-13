@@ -1,10 +1,7 @@
 import { useState, useEffect } from 'react';
 import { useIntl, connect } from 'umi';
-import { formatUtcString } from '@/utils/fn';
 import ComEmpty from '@/components/ComEmpty';
-import dayjs from 'dayjs';
 import ComLoading from '@/components/ComLoading';
-
 import './index.less';
 
 function HelpDetails(props: any) {
@@ -23,7 +20,7 @@ function HelpDetails(props: any) {
         <ComLoading />
       ) : noticeDetail?.status == 1 ? (
         <div className="has_detail">
-          {/* <p className="datail_title">{noticeDetail?.title}</p> */}
+          <p className="datail_title">{noticeDetail?.title}</p>
           {/* <p className="datail_created">
             {noticeDetail?.released_at
               ? dayjs(formatUtcString(noticeDetail?.released_at))

@@ -64,7 +64,7 @@ function HelpList(props: any) {
             <List
               header={<div>{intl.formatMessage({ id: 'HELP_TITLE' })}</div>}
               dataSource={noticeList.list}
-              renderItem={(item) => (
+              renderItem={(item: any) => (
                 <List.Item
                   key={item.id}
                   onClick={() => {
