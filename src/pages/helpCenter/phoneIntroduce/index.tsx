@@ -8,7 +8,9 @@ function PhoneIntroduce(props: any) {
   const { getNoticeDetail, noticeDetail, loading } = props;
   const intl = useIntl();
   const location: any = useLocation();
-  const { language = 'en' } = location.query;
+  const { language = 'en_US' } = location.query;
+  console.log(language);
+
   const getDetail = async () => {
     getNoticeDetail({ id: language == 'en_US' ? 106 : 105 });
   };
