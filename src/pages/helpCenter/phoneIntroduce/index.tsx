@@ -10,7 +10,7 @@ function PhoneIntroduce(props: any) {
   const location: any = useLocation();
   const { language = 'en' } = location.query;
   const getDetail = async () => {
-    getNoticeDetail({ id: language == 'en' ? 106 : 105 });
+    getNoticeDetail({ id: language == 'en_US' ? 106 : 105 });
   };
   useEffect(() => {
     getDetail();
