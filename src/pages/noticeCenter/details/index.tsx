@@ -1,52 +1,38 @@
-import { useState, useEffect } from 'react';
-import { request, useIntl } from 'umi';
-import { DetailType } from '../ts/type';
-import { formatUtcString } from '../const/fn';
+import { useEffect } from 'react';
+import { useIntl, connect } from 'umi';
+import { formatUtcString } from '@/utils/fn';
 import ComEmpty from '@/components/ComEmpty';
 import dayjs from 'dayjs';
+import ComLoading from '@/components/ComLoading';
 import './index.less';
 
 function NoticeDetails(props: any) {
+  const { getNoticeDetail, noticeDetail, loading } = props;
   const intl = useIntl();
   const { id } = props.match.params;
-  const [detailData, setDetailData] = useState<DetailType>({});
   const getDetail = async () => {
-    const res = await request(
-      `${process.env.H5_BASE_URL}/api/pptoken/v1/notice/detail`,
-      {
-        params: {
-          id,
-        },
-      },
-    );
-    if (res.code == 200) {
-      setDetailData(res.data);
-    }
+    getNoticeDetail({ id });
   };
   useEffect(() => {
     getDetail();
   }, []);
   return (
     <div className="detail_box">
-      {detailData.status == 1 ? (
+      {loading ? (
+        <ComLoading />
+      ) : noticeDetail?.status == 1 ? (
         <div className="has_detail">
-          <p className="datail_title">{detailData.title}</p>
+          <p className="datail_title">{noticeDetail?.title}</p>
           <p className="datail_created">
-            {detailData.released_at
-              ? dayjs(formatUtcString(detailData.released_at))
+            {noticeDetail?.released_at
+              ? dayjs(formatUtcString(noticeDetail?.released_at))
                   .add(8, 'hour')
                   .format('YYYY/MM/DD HH:mm:ss')
               : ''}
           </p>
           <div
-            dangerouslySetInnerHTML={{ __html: detailData.content }}
+            dangerouslySetInnerHTML={{ __html: noticeDetail?.content }}
             className="detail_content"
-            // style={{
-            //   wordBreak:
-            //     localStorage.getItem('umi_locale') == 'zh_CN'
-            //       ? 'break-all'
-            //       : 'normal',
-            // }}
           ></div>
         </div>
       ) : (
@@ -55,5 +41,21 @@ function NoticeDetails(props: any) {
     </div>
   );
 }
-
-export default NoticeDetails;
+const mapStateToProps = (state: any) => {
+  const {
+    global: { noticeDetail },
+    loading: { effects },
+  } = state;
+  return {
+    noticeDetail,
+    loading: effects['global/getNoticeDetail'],
+  };
+};
+const mapDispatchProps = (dispatch: any) => {
+  return {
+    getNoticeDetail(params: any) {
+      dispatch({ type: 'global/getNoticeDetail', params });
+    },
+  };
+};
+export default connect(mapStateToProps, mapDispatchProps)(NoticeDetails);

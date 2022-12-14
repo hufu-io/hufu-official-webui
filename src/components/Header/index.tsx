@@ -1,18 +1,19 @@
-import './index.less';
 import { useState, useEffect } from 'react';
 import { ReactComponent as Logo } from '@/assets/pc-logo.svg';
-import { NavLink, setLocale, getLocale, useIntl, history } from 'umi';
-
 import {
-  INDEX_DOWN_LINK_LEFT,
-  INDEX_DOWN_LINK_CENTER,
-  INDEX_DOWN_LINK_RIGHT,
-  INDEX_DOWN_LINK_ICONS,
-  isMobile,
-} from '@/utils/constants';
-import VConsole from 'vconsole';
-export default function IndexPage(props: any) {
+  NavLink,
+  setLocale,
+  getLocale,
+  useIntl,
+  history,
+  withRouter,
+} from 'umi';
+import { isMobile } from '@/utils/constants';
+import './index.less';
+
+function Header(props: any) {
   const intl = useIntl();
+
   // h5按钮标识 true打开按钮列表 false关闭
   const [H5flag, setH5Flag] = useState(false);
   // 客户端标识 true为移动端 false为pc端
@@ -30,7 +31,7 @@ export default function IndexPage(props: any) {
     }
   };
   // 遮罩禁止滚动相关
-  const stopScroll = (event) => {
+  const stopScroll = (event: any) => {
     event.preventDefault();
   };
   const openMask = () => {
@@ -54,9 +55,6 @@ export default function IndexPage(props: any) {
     }
   };
   useEffect(() => {
-    if (process.env.H5_BASE_URL == 'https://m-ap.ambt.art') {
-      const vConsole = new VConsole();
-    }
     // app进入页面时的语言判断
     resetLang();
     //判断设备
@@ -64,8 +62,7 @@ export default function IndexPage(props: any) {
     navigator.userAgent.indexOf('Android') != -1 && setClientFlag(true);
   }, []);
   return (
-    <div className="body_box">
-      {/* 首部导航 */}
+    <div className="headerBox">
       {/* 遮罩层 */}
       {isMobile && (
         <div
@@ -204,76 +201,8 @@ export default function IndexPage(props: any) {
           </a>
         </div>
       </header>
-      <div className="page">{props.children}</div>
-      {/* 底部导航 */}
-      <footer className="footer">
-        <div className="footer-top">
-          <div className="footer-txt sec-contain clearfix">
-            <div className="p-us about-item fl">
-              <div className="connect-title">Features</div>
-              <ul>
-                {INDEX_DOWN_LINK_LEFT.map((v) => {
-                  return <li key={v}>{v}</li>;
-                })}
-              </ul>
-            </div>
-
-            <div className="c-us about-item fl">
-              <div className="connect-title">Assets</div>
-              <ul>
-                {INDEX_DOWN_LINK_CENTER.map((v) => {
-                  return <li key={v}>{v}</li>;
-                })}
-              </ul>
-            </div>
-
-            <div className="l-us about-item fl">
-              <div className="connect-title">Earn</div>
-              <ul>
-                {INDEX_DOWN_LINK_RIGHT.map((v) => {
-                  return <li key={v}>{v}</li>;
-                })}
-              </ul>
-            </div>
-            <div className="l-us about-item fl">
-              <div className="connect-title">Company</div>
-              <ul>
-                <li>
-                  <NavLink to="/we">About us</NavLink>
-                </li>
-                <li>
-                  <NavLink to="/we">FAQ</NavLink>
-                </li>
-              </ul>
-            </div>
-            {/* 友链图标 首页隐藏 关于显示 */}
-            <div
-              className="of-me-us about-item fr"
-              style={{
-                display: props.location.pathname === '/home' ? 'none' : 'block',
-              }}
-            >
-              <div className="connect-title">Official Media</div>
-              <ul className="icon-list">
-                {INDEX_DOWN_LINK_ICONS.map((v) => {
-                  return (
-                    <li key={v}>
-                      <img src={require(`@/assets/${v}`)} />
-                    </li>
-                  );
-                })}
-              </ul>
-            </div>
-          </div>
-        </div>
-        <div className="footer-bottom">
-          <div className="footer-txt sec-contain">
-            <div className="clearfix">
-              <div className="fl">Copyright © 2022 APLink.</div>
-            </div>
-          </div>
-        </div>
-      </footer>
     </div>
   );
 }
+
+export default withRouter(Header);

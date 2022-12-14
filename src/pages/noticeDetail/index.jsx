@@ -1,45 +1,57 @@
 import { useState, useEffect } from 'react';
-import { request } from 'umi';
+import { connect } from 'umi';
 import dayjs from 'dayjs';
+import ComLoading from '@/components/ComLoading';
 import './index.less';
 
 function NoticeDetail(props) {
-  const [detailData, setDetailData] = useState({});
+  const { getNoticeDetail, noticeDetail, loading } = props;
   const { id } = props.match.params;
   const getDetail = async () => {
-    const res = await request(
-      `${process.env.H5_BASE_URL}/api/pptoken/v1/notice/detail`,
-      {
-        params: {
-          id,
-        },
-      },
-    );
-    if (res.code == 200) {
-      setDetailData(res.data);
-    }
+    getNoticeDetail({ id });
   };
   useEffect(() => {
     getDetail();
   }, []);
   return (
     <div className="detail-box">
-      <div className="content">
-        <h1 className="datail_title">{detailData.title}</h1>
-        <p className="datail_created">
-          {detailData.released_at
-            ? dayjs(detailData.released_at)
-                .add(8, 'hour')
-                .format('YYYY/MM/DD HH:mm:ss')
-            : ''}
-        </p>
-        <div
-          dangerouslySetInnerHTML={{ __html: detailData.content }}
-          className="detail_content"
-        ></div>
-      </div>
+      {loading ? (
+        <ComLoading />
+      ) : (
+        <div className="content">
+          <h1 className="datail_title">{noticeDetail.title}</h1>
+          <p className="datail_created">
+            {noticeDetail.released_at
+              ? dayjs(noticeDetail.released_at)
+                  .add(8, 'hour')
+                  .format('YYYY/MM/DD HH:mm:ss')
+              : ''}
+          </p>
+          <div
+            dangerouslySetInnerHTML={{ __html: noticeDetail.content }}
+            className="detail_content"
+          ></div>
+        </div>
+      )}
     </div>
   );
 }
 
-export default NoticeDetail;
+const mapStateToProps = (state) => {
+  const {
+    global: { noticeDetail },
+    loading: { effects },
+  } = state;
+  return {
+    noticeDetail,
+    loading: effects['global/getNoticeDetail'],
+  };
+};
+const mapDispatchProps = (dispatch) => {
+  return {
+    getNoticeDetail(params) {
+      dispatch({ type: 'global/getNoticeDetail', params });
+    },
+  };
+};
+export default connect(mapStateToProps, mapDispatchProps)(NoticeDetail);

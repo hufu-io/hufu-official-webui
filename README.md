@@ -39,7 +39,10 @@ $ yarn start
         英文：https://www.aplink.app/home?language=en_US
 公告    
         中文：https://www.aplink.app/noticeCenter/list?language=zh_CN
-        英文：https://www.aplink.app/noticeCenter/list?language=en_US    
+        英文：https://www.aplink.app/noticeCenter/list?language=en_US  
+帮助
+        中文：https://www.aplink.app/helpCenter/list?language=zh_CN
+        英文：https://www.aplink.app/helpCenter/list?language=en_US 
 ```
 ```
 测试环境:
@@ -49,6 +52,9 @@ $ yarn start
 公告
         中文：https://w-ap.ambt.art/noticeCenter/list?language=zh_CN
         英文：https://w-ap.ambt.art/noticeCenter/list?language=en_US
+帮助
+        中文：https://w-ap.ambt.art/helpCenter/list?language=zh_CN
+        英文：https://w-ap.ambt.art/helpCenter/list?language=en_US      
 ```
 
 ## 安装
