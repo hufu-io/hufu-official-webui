@@ -45,6 +45,7 @@ export default defineConfig({
     'process.env.H5_BASE_URL': isProduct
       ? 'https://m.aplink.app'
       : 'https://m-ap.ambt.art',
+    'process.env.isProd': isProduct,
   },
   routes: [...routes],
   fastRefresh: {},
