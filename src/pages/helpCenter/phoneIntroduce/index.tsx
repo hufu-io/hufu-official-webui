@@ -9,7 +9,8 @@ function PhoneIntroduce(props: any) {
   const intl = useIntl();
   const location: any = useLocation();
   const { language = 'en_US' } = location.query;
-  const idArr = process.env.DEPLOY_ENV == 'prod' ? [38, 37] : [106, 105];
+  const idArr = process.env.isProd ? [38, 37] : [106, 105];
+
   const getDetail = async () => {
     getNoticeDetail({ id: language == 'en_US' ? idArr[0] : idArr[1] });
   };
