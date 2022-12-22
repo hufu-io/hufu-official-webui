@@ -1,0 +1,113 @@
+@media (max-width: 960px) {
+  .header_my {
+    padding: 20px;
+  }
+}
+
+//遮罩层
+.mask {
+  width: 100vw;
+  height: 100vh;
+  position: fixed;
+  top: 0;
+  left: 0;
+  background-color: black;
+  opacity: 0.5;
+  z-index: 2;
+  display: none;
+}
+
+//首部nav
+.header_my {
+  max-width: 100vw;
+  margin: 0 auto;
+  padding-top: 20px;
+  padding-bottom: 20px;
+  box-shadow: rgb(255 255 255) 0px -1px 0px 1px;
+  border-bottom: 1px solid rgb(236, 239, 241);
+  position: relative;
+  z-index: 2;
+  background-color: #fff;
+
+  .logowrapper {
+    min-width: 7rem;
+    cursor: pointer;
+  }
+
+  .inner {
+    max-width: 1330px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    .logowrapper {
+      height: 45px;
+      width: 170px;
+    }
+  }
+
+  // .h5_btn {
+  //   display: none;
+  // }
+
+  // .pc-nav {
+  //   display: block;
+  // }
+
+  nav,
+  .h5_btns_box {
+    text-align: right;
+
+    a {
+      margin-left: 50px;
+      font-size: 18px;
+      box-sizing: border-box;
+
+      &:hover {
+        color: #536ef3;
+        font-weight: 700;
+        cursor: pointer;
+      }
+    }
+
+    .nav_hover {
+      color: #536ef3;
+      font-weight: bold;
+      cursor: pointer;
+    }
+  }
+
+  .h5_btns_box {
+    background-color: #fff;
+    width: 100%;
+    position: absolute;
+    left: 0;
+    top: 86px;
+    z-index: 1;
+    text-align: center;
+
+    a {
+      width: 100%;
+      display: block;
+      margin: 1rem 0;
+      font-size: 16px;
+    }
+  }
+}
+
+//移动端时的首部导航粘性定位
+// .sticky_box {
+//   position: sticky;
+//   top: 0;
+//   z-index: 2;
+//   background-color: #fff;
+// }
+
+@media (max-width: 960px) {
+  .header_my {
+    position: sticky;
+    top: 0;
+    background-color: #fff;
+  }
+}
