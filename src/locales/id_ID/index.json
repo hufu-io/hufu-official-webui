@@ -1,0 +1,127 @@
+{
+  "COMAPPLINK_APP_DOWN_LINK_ONE": "(CN)",
+  "COMAPPLINK_APP_DOWN_LINK_THREE": "(SG)",
+  "COMAPPLINK_APP_DOWN_LINK_TWO": "(HK)",
+  "COMAPPLINK_BTNS_TIP": "Tip: jika kecepatan unduh lambat, silakan coba tautan lain.",
+  "COMAPPLINK_COPY_LINK": "https://www.aplink.app",
+  "COMAPPLINK_COPY_SUCCESS": "Salin berhasil",
+  "COMAPPLINK_COPY_TEXT": "Jika Anda tidak dapat mengunduh, coba di browser.",
+  "COMAPPLINK_STAY": "Tetap disini...",
+  "COMSWIPER_SLIDE_TEXTS": [
+    {
+      "content": "Setor untuk menghasilkan bunga, pinjaman keuangan, penambangan daya komputasi… semua produk Defi yang terdiversifikasi ini, berbagai cara untuk menghasilkan keuntungan, pilih sesuka Anda.",
+      "img": "main2.png",
+      "subtitle": "Aset tidak pernah tidur",
+      "title": "Manajemen keuangan terdesentralisasi"
+    },
+    {
+      "content": "Kumpulkan kucing, robot, dan seni rupa lainnya. Perdagangkan dan gunakan koleksi favorit Anda di game dan pasar.",
+      "img": "main1.png",
+      "title": "Kumpulkan barang digital unik"
+    },
+    {
+      "content": "Akses pertukaran terdesentralisasi dalam aplikasi untuk mengonversi token secara instan tanpa perantara terpusat.",
+      "img": "main.png",
+      "title": "Perdagangkan ratusan token di DEX"
+    }
+  ],
+  "HELP_TITLE": "Pusat Bantuan",
+  "HOME_APP_INTRODUCE_TEXTS": [
+    "Kelola semua aset digital dan NFT Anda",
+    "Mendukung 700+ aset di blockchain dan keuangan DeFi",
+    "Tidak diperlukan akun APLink"
+  ],
+  "HOME_APP_INTRODUCE_TITLE": "APP paling aman untuk menyimpan aset digital",
+  "HOME_NFT_GRID_DOWN_TEXTS": [
+    {
+      "text": "AMAX, BTC, ETH, USDT, EOS, LINK, BCH, USDC, LTC, dan ratusan lainnya",
+      "title": "Dukungan untuk 700+ token"
+    },
+    {
+      "text": "Punks, kucing, apa saja. Beli, jual, dan kelola NFT Anda sesuai keinginan",
+      "title": "Koleksi digital"
+    },
+    {
+      "text": "Kunci pribadi tidak dapat digunakan tanpa perangkat. Kunci Anda dilindungi dengan autentikasi biometrik.",
+      "title": "Aman, lebih dari aman"
+    }
+  ],
+  "HOME_NFT_GRID_SUBTITLE": "Kendalikan sepenuhnya aset digital dan seni digital Anda dengan menyimpan semua informasi secara pribadi dan aman di perangkat Anda sendiri.",
+  "HOME_NFT_GRID_TITLE": "Aset multi-rantai dan NFT dalam satu dompet",
+  "HOME_SWIPER_SUBTITLE": "Mendukung berbagai protokol DeFi, barang koleksi, dan Dapp menarik! Rasakan sistem keuangan terbuka yang terbaik.",
+  "HOME_SWIPER_TITLE": "Jelajahi dunia DeFi & DAPP yang menarik",
+  "MODAL_OK": "Aku tahu",
+  "MODAL_TESTS": [
+    "1. DApp APLinking APLink akan diluncurkan pada 8 Mei 2022.",
+    "2. APLinking adalah pusat aktivitas APL PoS. Itu akan terus merilis aktivitas yang lebih populer bagi pengguna untuk memenangkan dan membelanjakan APL. Pengguna juga dapat berpartisipasi dalam kumpulan penambangan untuk berbagi AMAX terbatas.",
+    "3. Acara peluncuran adalah hadiah aktivasi yang dapat diklaim langsung oleh semua pengguna.",
+    "Untuk informasi terbaru lainnya, silakan terus ikuti kami."
+  ],
+  "MODAL_TITLE": "Memperhatikan",
+  "NOTICE_CENTER_TITLE": "Pemberitahuan Penting",
+  "NOTICE_EMPTY_TEXT": "Saat ini tidak ada data",
+  "NOTICE_TITLE": "Pemberitahuan Penting",
+  "NOT_FIND_BTN_TEXT": "Kembali ke rumah",
+  "NOT_FIND_TEXT": "Maaf, halaman yang Anda kunjungi tidak ada",
+  "TOP_NAV_ABOUT": "Tentang",
+  "TOP_NAV_ANNOUNCEMENT": "Pengumuman",
+  "TOP_NAV_HOME": "Rumah",
+  "TOP_NAV_LANGUAGE": "中",
+  "WE_ABOT_WE_TESTS": {
+    "textes": [
+      "Di APLink, kami berkomitmen untuk menjaga dengan hati-hati setiap aset Anda.",
+      "Filosofi kami adalah kembali ke esensi dompet, untuk membantu Anda mengatur dan meringkas setiap mata uang digital,",
+      "yang akan membuat aset Anda lebih jelas, lebih mudah digunakan, dan lebih aman."
+    ],
+    "title": "Tentang kami"
+  },
+  "WE_QUESTION_QUESTIONS": [
+    {
+      "texts": [
+        "Dompet terpusat: Pengguna tidak memegang kunci pribadi dompet, dan kunci pribadi disimpan oleh pihak ketiga atau penyedia layanan. Dompet Terdesentralisasi: Pengguna memegang kunci pribadi dompet, dan pihak ketiga atau penyedia layanan tidak mengetahui kunci pribadi pengguna.",
+        "APLink adalah dompet terdesentralisasi yang memungkinkan pengguna membuat kunci pribadi mereka dan menyimpannya secara lokal. Dompet tidak menyimpan kunci pribadi dan informasi mnemonik pengguna, yang aman dan pribadi."
+      ],
+      "title": "Apa itu dompet terdesentralisasi?"
+    },
+    {
+      "texts": [
+        "Dompet mata uang tunggal: Dompet blockchain yang hanya melayani satu aset digital blockchain. Dompet yang biasanya hanya mendukung satu platform tulang punggung blockchain juga disebut dompet mainchain. Dompet multi-mata uang: Mendukung banyak aset digital blockchain dalam satu dompet. Aset digital multi-blockchain dapat berupa tulang punggung blockchain dan token yang diatur di sekitar protokol tulang punggung, atau aset digital berbeda pada beberapa rantai belakang blockchain. APLink adalah dompet multi-mata uang, yang mendukung multi-mata uang dan multi-rantai.",
+        "Dompet multi-blockchain: Satu dompet mendukung aset digital di banyak rantai. Aset digital multi-blockchain dapat berupa tulang punggung blockchain dan token yang diatur di sekitar protokol tulang punggung, atau aset digital yang berbeda di beberapa blockchain. APLink adalah dompet multi-mata uang, yang mendukung multi-mata uang dan multi-rantai."
+      ],
+      "title": "Apa itu dompet multi-mata uang?"
+    },
+    {
+      "texts": [
+        "Jika Anda lupa kata sandi pada saat membuat atau mengimpor, Anda dapat menghapus dan menginstal ulang kunci pribadi. Karena APP kami tidak menyimpan kata sandi kunci pribadi Anda, Anda dapat mengimpor kembali kunci pribadi dan menetapkan kata sandi pembayaran baru."
+      ],
+      "title": "Bagaimana jika saya lupa password pembayaran saya?"
+    },
+    {
+      "texts": [
+        "1. Unduh APLink, klik [Buat Dompet], atur nama dan kata sandi dompet Anda, desentralisasikan dompet. Jangan simpan kata sandi Anda untuk menjaganya tetap aman;",
+        "2. Rekam mnemonik. Kunci mnemonik pribadi adalah aset Anda, dan kata yang berguna adalah milik Anda atas aset tersebut.",
+        "3. Dompet telah dibuat, mendukung multi-mata uang dan multi-rantai, nyaman dan aman."
+      ],
+      "title": "Bagaimana Cara Membuat Dompet?"
+    },
+    {
+      "texts": [
+        "Baru-baru ini, ada tangkapan layar kode QR dari transfer APLink palsu. Setelah memindai kode, ia memasuki antarmuka untuk antarmuka transfer.",
+        "Saat pengguna melakukan transfer, ia melakukan operasi persetujuan. Setelah pengguna mengotorisasinya, pelaku dapat mentransfer Token tersebut. Metode identifikasi muncul di sudut kanan atas halaman setelah memindai kode. Halaman tersebut adalah halaman web dan tidak cocok dengan halaman aslinya. Harap segera keluar dari halaman dan jangan melakukan operasi apa pun. Selain itu, transfer normal hanya membutuhkan satu konfirmasi dompet, sedangkan transfer phishing membutuhkan dua otorisasi. Jika Anda mengesahkan informasi Anda, meskipun transfernya satu yuan, Token Anda akan ditransfer.",
+        "Keluar segera setelah Anda mengenalinya."
+      ],
+      "title": "Waspadai jebakan kode QR akun phishing."
+    },
+    {
+      "texts": [
+        "Di beberapa komunitas, seperti grup WeChat, ada beberapa penipu yang menyamar sebagai dompet atau pejabat pertukaran, dengan jahat menipu kunci pribadi pengguna, waktu mnemonik, biaya layanan, dan bahkan mendorong pengunduhan APP palsu. Para penipu dapat diidentifikasi dengan fitur-fitur serupa ini:",
+        "1. Terutama berbicara dengan Anda secara pribadi dan menawarkan saran;",
+        "2. Meminta kata-kata mnemonik, kunci pribadi, penyimpanan kunci, dan informasi lainnya;",
+        "3. Menawarkan untuk membantu Anda memecahkan masalah, tetapi membebankan biaya;",
+        "4. Mengirim tautan URL phishing, tautan pembayaran, tautan otorisasi, dll."
+      ],
+      "title": "Bagaimana Anda menemukan penipu?"
+    }
+  ],
+  "WE_QUESTION_TITLE": "FAQ"
+}

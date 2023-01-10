@@ -1,0 +1,82 @@
+.alertbox {
+  background-color: rgba(#536ef3, 0.1);
+  padding: 0 20px;
+  height: 58px;
+
+  .content {
+    max-width: 700px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+
+    .icons {
+      width: 24px;
+      height: 24px;
+      margin: 0 10px;
+    }
+
+    .icons:last-child {
+      cursor: pointer;
+    }
+
+    .text {
+      flex: 1;
+      overflow: hidden;
+
+      .scrollX {
+        line-height: 58px;
+
+        a {
+          padding: 0 20px;
+          //  margin: 0 auto;
+          color: #000000;
+        }
+
+        a:hover {
+          color: #536ef3;
+        }
+
+        .only_one {
+          margin: 0 auto;
+        }
+      }
+
+      .scrollY {
+        width: 100%;
+        padding-bottom: 0;
+
+        :global {
+          .swiper-wrapper {
+            height: 40px;
+
+            // overflow: hidden;
+            a {
+              font-size: 14px;
+              line-height: 40px;
+              color: #000;
+              text-align: center;
+              display: block;
+              text-overflow: ellipsis;
+              overflow: hidden;
+              white-space: nowrap;
+            }
+          }
+        }
+      }
+    }
+  }
+
+  @media (max-width: 768px) {
+    height: 40px;
+    padding: 0 10px;
+
+    .content {
+      .icons {
+        width: 16px;
+        height: 16px;
+        margin: 0 5px;
+      }
+    }
+  }
+}

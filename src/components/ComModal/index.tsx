@@ -1,50 +1,74 @@
 import 'antd/dist/antd.css';
-import './index.less';
+import styles from './index.m.less';
 import { Modal, Button } from 'antd';
-import { useIntl } from 'umi';
+
 function ComModal(props: any) {
-  const { flag, setFlag } = props;
-  const intl = useIntl();
-  return (
-    <div className="modal_box">
-      <Modal
-        wrapClassName="news_modal"
-        visible={flag}
-        centered={true}
-        closable={false}
-        onOk={() => {
-          setFlag(false);
-        }}
-        onCancel={() => {
-          setFlag(false);
-        }}
-        footer={[
-          <Button
-            key="submit"
-            type="primary"
-            shape="round"
-            style={{ width: '200px' }}
-            onClick={() => {
-              setFlag(false);
-            }}
-          >
-            {intl.formatMessage({ id: 'MODAL_OK' })}
-          </Button>,
-        ]}
-        bodyStyle={{ borderRadius: '15px' }}
+  const {
+    children,
+    visible,
+    okText,
+    cancelText,
+    cancelDisabled = false,
+    onOk,
+    onCancel,
+    okDisabled = false,
+    title,
+    loading,
+    cancelBtnClassName = '',
+    okBtnClassName = '',
+    closeIcon,
+    closable = true,
+    maskClosable = false,
+    ...res
+  } = props;
+
+  const footer: any = [];
+
+  if (cancelText) {
+    footer.push(
+      <Button
+        disabled={cancelDisabled}
+        onClick={onCancel && onCancel.bind(null, 'button')}
+        className={`${styles.button} ${styles.cancelButton} ${cancelBtnClassName}`}
+        loading={loading}
+        key="cancel"
       >
-        <div className="activity-tip">
-          <div className="activity-tip-title">
-            {intl.formatMessage({ id: 'MODAL_TITLE' })}
-          </div>
-          <div className="activity-tip-content">
-            {intl.messages.MODAL_TESTS.map((v) => {
-              return <p key={v}>{v}</p>;
-            })}
-          </div>
-        </div>
-      </Modal>
-    </div>
+        {cancelText}
+      </Button>,
+    );
+  }
+
+  if (okText) {
+    footer.push(
+      <Button
+        disabled={okDisabled}
+        loading={loading}
+        onClick={onOk}
+        className={`${styles.button} ${okBtnClassName}`}
+        type="primary"
+        key="ok"
+      >
+        {okText}
+      </Button>,
+    );
+  }
+
+  return (
+    <Modal
+      {...res}
+      centered={true}
+      wrapClassName={styles.modal}
+      visible={visible}
+      footer={footer}
+      title={null}
+      closable={closable}
+      onCancel={onCancel && onCancel.bind(null, 'mask')}
+      getContainer={false}
+      maskClosable={maskClosable}
+    >
+      {title ? <div className={styles.title}>{title}</div> : null}
+      {children}
+    </Modal>
   );
 }
 
