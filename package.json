@@ -22,7 +22,7 @@
     "i18n-upload-id": "lokalise2 --config config.yml file upload --file ./src/locales/id_ID/index.json  --lang-iso id_ID --convert-placeholders=false --replace-modified ",
     "i18n-list": "lokalise2 --config config.yml file list",
     "i18n-clean": "rm -rf ./src/locales/en_US  ./src/locales/zh_CN  ./src/locales/vi_VN  ./src/locales/id_ID",
-    "i18n-upload": "yarn i18n-upload-en && yarn i18n-upload-zh && i18n-upload-id && i18n-upload-vi"
+    "i18n-upload": "yarn i18n-upload-en && yarn i18n-upload-zh  && yarn i18n-upload-vi  &&  yarn i18n-upload-id"
   },
   "gitHooks": {
     "pre-commit": "lint-staged"

@@ -7,6 +7,11 @@ import ComSwiper from '@/components/ComSwiper';
 import ComAppLink from '@/components/ComAppLink';
 import { useIntl, connect } from 'umi';
 import { useState, useEffect } from 'react';
+import {
+  COMSWIPER_SLIDE_TEXTS,
+  HOME_APP_INTRODUCE_TEXTS,
+  HOME_NFT_GRID_DOWN_TEXTS,
+} from '@/utils/constants';
 import NoticeSwiper from './components/NoticeSwiper';
 
 function Home(props: any) {
@@ -41,7 +46,7 @@ function Home(props: any) {
           <Col sm={24} md={13}>
             <h1>{intl.formatMessage({ id: 'HOME_APP_INTRODUCE_TITLE' })}</h1>
             <ul className="features -blue">
-              {intl.messages.HOME_APP_INTRODUCE_TEXTS.map((v) => {
+              {HOME_APP_INTRODUCE_TEXTS.map((v) => {
                 return (
                   <li className="features__item" key={v}>
                     <Row gutter={10} justify="center">
@@ -88,7 +93,7 @@ function Home(props: any) {
           style={{ marginTop: '4rem' }}
           className="bft_down_texts"
         >
-          {intl.messages.HOME_NFT_GRID_DOWN_TEXTS.map((v) => {
+          {HOME_NFT_GRID_DOWN_TEXTS.map((v) => {
             return (
               <Col
                 sm={24}
@@ -114,7 +119,7 @@ function Home(props: any) {
             {intl.formatMessage({ id: 'HOME_SWIPER_SUBTITLE' })}
           </p>
         </header>
-        <ComSwiper dataSource={intl.messages.COMSWIPER_SLIDE_TEXTS} />
+        <ComSwiper dataSource={COMSWIPER_SLIDE_TEXTS} />
       </div>
       {/* 地图 */}
       <div className="map">
@@ -164,7 +169,7 @@ function Home(props: any) {
           </div>
           <div className="signup-features__features">
             <ul className="features -white">
-              {intl.messages.HOME_APP_INTRODUCE_TEXTS.map((v) => {
+              {HOME_APP_INTRODUCE_TEXTS.map((v) => {
                 return (
                   <li className="features__item" key={v}>
                     <span>

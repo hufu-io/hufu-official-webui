@@ -7,56 +7,29 @@
   "COMAPPLINK_COPY_SUCCESS": "Copy successfully",
   "COMAPPLINK_COPY_TEXT": "If you can’t download, try in browser.",
   "COMAPPLINK_STAY": "Stay tuned...",
-  "COMSWIPER_SLIDE_TEXTS": [
-    {
-      "content": "Deposit to generate interest, financial lending, computing power mining… all these diversified Defi products, various ways to make profit, choose as you will.",
-      "img": "main2.png",
-      "subtitle": "Assets never sleep",
-      "title": "Decentralized financial management"
-    },
-    {
-      "content": "Collect cats, robots and other fine arts. Trade and use your favorite collectibles in games and marketplaces.",
-      "img": "main1.png",
-      "title": "Collect unique digital items"
-    },
-    {
-      "content": "Access decentralized exchanges in-app to instantly convert tokens without any centralized intermediaries.",
-      "img": "main.png",
-      "title": "Trade hundreds of tokens on DEXes"
-    }
-  ],
+  "COMSWIPER_SLIDE_TEXTS_CONTENT_0": "Deposit to generate interest, financial lending, computing power mining… all these diversified Defi products, various ways to make profit, choose as you will.",
+  "COMSWIPER_SLIDE_TEXTS_CONTENT_1": "Collect cats, robots and other fine arts. Trade and use your favorite collectibles in games and marketplaces.",
+  "COMSWIPER_SLIDE_TEXTS_CONTENT_2": "Access decentralized exchanges in-app to instantly convert tokens without any centralized intermediaries.",
+  "COMSWIPER_SLIDE_TEXTS_TITLE_0": "Decentralized financial management",
+  "COMSWIPER_SLIDE_TEXTS_TITLE_1": "Collect unique digital items",
+  "COMSWIPER_SLIDE_TEXTS_TITLE_2": "Trade hundreds of tokens on DEXes",
+  "COMSWIPER_SLIDE_TEXTS_SUBTITLE_0": "Assets never sleep",
   "HELP_TITLE": "Help Center",
-  "HOME_APP_INTRODUCE_TEXTS": [
-    "Manage all your digital assets and NFTs",
-    "Support 700+ assets on blockchain and DeFi finance",
-    "No APLink account required"
-  ],
+  "HOME_APP_INTRODUCE_TEXTS_0": "Manage all your digital assets and NFTs",
+  "HOME_APP_INTRODUCE_TEXTS_1": "Support 700+ assets on blockchain and DeFi finance",
+  "HOME_APP_INTRODUCE_TEXTS_2": "No APLink account required",
   "HOME_APP_INTRODUCE_TITLE": "The most secure APP to store digital assets",
-  "HOME_NFT_GRID_DOWN_TEXTS": [
-    {
-      "text": "AMAX, BTC, ETH, USDT, EOS, LINK, BCH, USDC, LTC, and hundreds more",
-      "title": "Support for 700+ tokens"
-    },
-    {
-      "text": "Punks, kitties, you name it. Buy, sell, and manage your NFTs as you wish",
-      "title": "Digital collectibles"
-    },
-    {
-      "text": "The private key can’t be used without the device. Your keys are protected with biometric authentication.",
-      "title": "Secure, more than secure"
-    }
-  ],
+  "HOME_NFT_GRID_DOWN_TEXTS_TITLE_0": "Support for 700+ tokens",
+  "HOME_NFT_GRID_DOWN_TEXTS_TITLE_1": "Digital collectibles",
+  "HOME_NFT_GRID_DOWN_TEXTS_TITLE_2": "Secure, more than secure",
+  "HOME_NFT_GRID_DOWN_TEXTS_TEXT_0": "AMAX, BTC, ETH, USDT, EOS, LINK, BCH, USDC, LTC, and hundreds more",
+  "HOME_NFT_GRID_DOWN_TEXTS_TEXT_1": "Punks, kitties, you name it. Buy, sell, and manage your NFTs as you wish",
+  "HOME_NFT_GRID_DOWN_TEXTS_TEXT_2": "The private key can’t be used without the device. Your keys are protected with biometric authentication.",
   "HOME_NFT_GRID_SUBTITLE": "Take full control of your digital assets and digital art by storing all the information privately and securely on your own device.",
   "HOME_NFT_GRID_TITLE": "Multi-chain assets and NFTs in one wallet",
   "HOME_SWIPER_SUBTITLE": "Support various DeFi protocols, collectibles and interesting Dapps! Experience the open financial system at its best.",
   "HOME_SWIPER_TITLE": "Explore the universe of DeFi & the interesting DAPPs",
   "MODAL_OK": "I Know",
-  "MODAL_TESTS": [
-    "1. APLink's DApp APLinking will be launched on May 8, 2022.",
-    "2. APLinking is the APL PoS activity center. It will continue to release more popular activities for users to win and spend APL. Users can also participate in the mining pool to share limited AMAX.",
-    "3. The launch event is an activation gift that all users can directly claim.",
-    "For more latest information, please continue to follow us."
-  ],
   "MODAL_TITLE": "Notice",
   "NOTICE_CENTER_TITLE": "Important Notice",
   "NOTICE_EMPTY_TEXT": "Currently no data",
@@ -67,61 +40,31 @@
   "TOP_NAV_ANNOUNCEMENT": "Announcement",
   "TOP_NAV_HOME": "Home",
   "TOP_NAV_LANGUAGE": "中",
-  "WE_ABOT_WE_TESTS": {
-    "textes": [
-      "At APLink, we are committed to carefully guarding every piece of your assets.",
-      "Our philosophy is to return to the essence of wallet, to help you organize and summarize each digital currency,",
-      "which will make your assets clearer, easier to use, and more secure."
-    ],
-    "title": "About Us"
-  },
-  "WE_QUESTION_QUESTIONS": [
-    {
-      "texts": [
-        "Centralized wallet: The user does not hold the private key of the wallet, and the private key is kept by a third party or service provider. Decentralized Wallet: The user holds the private key of the wallet, and the third party or service provider does not know the private key of the user.",
-        "APLink is a decentralized wallet that allows users to generate their private keys and store them locally. The wallet does not store any private keys and mnemonic information of users, which is safe and private."
-      ],
-      "title": "What is decentralized wallet?"
-    },
-    {
-      "texts": [
-        "Single currency wallet: A blockchain wallet that only serves a single blockchain digital asset. Wallets that typically support only a single blockchain backbone platform are also called mainchain wallets. Multi-currency wallets: Support multiple blockchain digital assets in a single wallet. A multi-blockchain digital asset can be either a blockchain backbone and tokens set around the backbone protocol, or different digital assets on multiple blockchain backchains. APLink is a multi-currency wallet, which supports multi-currency and multi-chain.",
-        "Multi-blockchain wallet: One wallet supports digital assets on multiple chains. A multi-blockchain digital asset can be either a blockchain backbone and tokens set around the backbone protocol, or different digital assets on multiple blockchains. APLink is a multi-currency wallet, which supports multi-currency and multi-chain."
-      ],
-      "title": "What is multi-currency wallet?"
-    },
-    {
-      "texts": [
-        "If you forget the password at the time of creation or import, you can uninstall and reinstall the private key. Since our APP does not save any of your private key passwords, you can import the private key again and set a new payment password."
-      ],
-      "title": "What if I forget my payment password?"
-    },
-    {
-      "texts": [
-        "1. Download APLink, click [Create Wallet], set your wallet name and password, decentralize the wallet. Do not store your password to keep it safe;",
-        "2. Record the mnemonic. The private mnemonic key is your asset, and the helpful word is your possession of the asset.",
-        "3. The wallet has been created, supporting multi-currency and multi-chain, convenient and safe."
-      ],
-      "title": "How to Create a Wallet?"
-    },
-    {
-      "texts": [
-        "Recently, there has been a screenshot of the QR code of counterfeit APLink transfer. After scanning the code, it enters the interface for transfer interface.",
-        "When a user makes a transfer, it performs an approve operation. After the user authorizes it, the offender can transfer the Token away. Identification method appears in the upper right corner of the page after scanning the code. The page is a webpage and does not match the original page. Please exit the page immediately and do not carry out any operation. In addition, normal transfer only requires one wallet confirmation, while phishing transfer requires two authorizations. If you authorize your information, even if the transfer is one yuan, your Token will be transferred.",
-        "Exit as soon as you recognize them."
-      ],
-      "title": "Beware of phishing account QR code trap."
-    },
-    {
-      "texts": [
-        "In some communities, such as WeChat groups, there are some fraudsters posing as wallets or exchange officials, maliciously defrauding users’ private keys, mnemonic times, service fee, and even inducing the download of fake APP. The cheaters can be identified with these similar features:",
-        "1. Mainly talking to you privately and offering you suggestions;",
-        "2. Asking for mnemonic words, private keys, keystores and other information;",
-        "3. Offering to help you solve problems, but charging fees;",
-        "4. Sending phishing URL links, payment links, authorization links, etc."
-      ],
-      "title": "How do you spot a cheater?"
-    }
-  ],
+  "WE_ABOT_WE_TESTS_TITLE": "About Us",
+  "WE_ABOT_WE_TESTS_TEXTES_0": "At APLink, we are committed to carefully guarding every piece of your assets.",
+  "WE_ABOT_WE_TESTS_TEXTES_1": "Our philosophy is to return to the essence of wallet, to help you organize and summarize each digital currency,",
+  "WE_ABOT_WE_TESTS_TEXTES_2": "which will make your assets clearer, easier to use, and more secure.",
+  "WE_QUESTION_QUESTIONS_TITLE_0": "What is decentralized wallet?",
+  "WE_QUESTION_QUESTIONS_TITLE_1": "What is multi-currency wallet?",
+  "WE_QUESTION_QUESTIONS_TITLE_2": "What if I forget my payment password?",
+  "WE_QUESTION_QUESTIONS_TITLE_3": "How to Create a Wallet?",
+  "WE_QUESTION_QUESTIONS_TITLE_4": "Beware of phishing account QR code trap.",
+  "WE_QUESTION_QUESTIONS_TITLE_5": "How do you spot a cheater?",
+  "WE_QUESTION_QUESTIONS_TEST_0_0": "Centralized wallet: The user does not hold the private key of the wallet, and the private key is kept by a third party or service provider. Decentralized Wallet: The user holds the private key of the wallet, and the third party or service provider does not know the private key of the user.",
+  "WE_QUESTION_QUESTIONS_TEST_0_1": "APLink is a decentralized wallet that allows users to generate their private keys and store them locally. The wallet does not store any private keys and mnemonic information of users, which is safe and private.",
+  "WE_QUESTION_QUESTIONS_TEST_1_0": "Single currency wallet: A blockchain wallet that only serves a single blockchain digital asset. Wallets that typically support only a single blockchain backbone platform are also called mainchain wallets. Multi-currency wallets: Support multiple blockchain digital assets in a single wallet. A multi-blockchain digital asset can be either a blockchain backbone and tokens set around the backbone protocol, or different digital assets on multiple blockchain backchains. APLink is a multi-currency wallet, which supports multi-currency and multi-chain.",
+  "WE_QUESTION_QUESTIONS_TEST_1_1": "Multi-blockchain wallet: One wallet supports digital assets on multiple chains. A multi-blockchain digital asset can be either a blockchain backbone and tokens set around the backbone protocol, or different digital assets on multiple blockchains. APLink is a multi-currency wallet, which supports multi-currency and multi-chain.",
+  "WE_QUESTION_QUESTIONS_TEST_2_0": "If you forget the password at the time of creation or import, you can uninstall and reinstall the private key. Since our APP does not save any of your private key passwords, you can import the private key again and set a new payment password.",
+  "WE_QUESTION_QUESTIONS_TEST_3_0": "1. Download APLink, click [Create Wallet], set your wallet name and password, decentralize the wallet. Do not store your password to keep it safe;",
+  "WE_QUESTION_QUESTIONS_TEST_3_1": "2. Record the mnemonic. The private mnemonic key is your asset, and the helpful word is your possession of the asset.",
+  "WE_QUESTION_QUESTIONS_TEST_3_2": "3. The wallet has been created, supporting multi-currency and multi-chain, convenient and safe.",
+  "WE_QUESTION_QUESTIONS_TEST_4_0": "Recently, there has been a screenshot of the QR code of counterfeit APLink transfer. After scanning the code, it enters the interface for transfer interface.",
+  "WE_QUESTION_QUESTIONS_TEST_4_1": "When a user makes a transfer, it performs an approve operation. After the user authorizes it, the offender can transfer the Token away. Identification method appears in the upper right corner of the page after scanning the code. The page is a webpage and does not match the original page. Please exit the page immediately and do not carry out any operation. In addition, normal transfer only requires one wallet confirmation, while phishing transfer requires two authorizations. If you authorize your information, even if the transfer is one yuan, your Token will be transferred.",
+  "WE_QUESTION_QUESTIONS_TEST_4_2": "Exit as soon as you recognize them.",
+  "WE_QUESTION_QUESTIONS_TEST_5_0": "In some communities, such as WeChat groups, there are some fraudsters posing as wallets or exchange officials, maliciously defrauding users’ private keys, mnemonic times, service fee, and even inducing the download of fake APP. The cheaters can be identified with these similar features:",
+  "WE_QUESTION_QUESTIONS_TEST_5_1": "1. Mainly talking to you privately and offering you suggestions;",
+  "WE_QUESTION_QUESTIONS_TEST_5_2": "2. Asking for mnemonic words, private keys, keystores and other information;",
+  "WE_QUESTION_QUESTIONS_TEST_5_3": "3. Offering to help you solve problems, but charging fees;",
+  "WE_QUESTION_QUESTIONS_TEST_5_4": "4. Sending phishing URL links, payment links, authorization links, etc.",
   "WE_QUESTION_TITLE": "FAQ"
 }
