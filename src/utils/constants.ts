@@ -182,4 +182,23 @@ export const WE_QUESTION_QUESTIONS = [
   },
 ];
 
+export const langMap = [
+  {
+    label: 'English',
+    key: 'en_US',
+  },
+  {
+    label: '简体中文',
+    key: 'zh_CN',
+  },
+  {
+    label: 'indonesia',
+    key: 'id_ID',
+  },
+  {
+    label: 'Việt nam',
+    key: 'vi_VN',
+  },
+];
+
 export const isMobile = document.body.clientWidth <= 960;
