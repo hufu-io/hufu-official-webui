@@ -3,7 +3,7 @@ import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import VConsole from 'vconsole';
 
-import './index.less';
+import styles from './index.m.less';
 
 function MainLaoyt(props: any) {
   useEffect(() => {
@@ -12,9 +12,9 @@ function MainLaoyt(props: any) {
     }
   }, []);
   return (
-    <div className="body_box">
+    <div className={styles.body_box}>
       <Header />
-      <div>{props.children}</div>
+      <div className={styles.body_content}>{props.children}</div>
       <Footer />
     </div>
   );
