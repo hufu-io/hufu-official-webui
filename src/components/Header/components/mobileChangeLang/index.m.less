@@ -1,13 +1,19 @@
 .lang_box {
   padding: 22px 0;
-  // background-color: #F8F8FC;
-
-  .icon {
-    transform: translateX(15px);
-  }
 
   p {
     margin-bottom: 0;
+    position: relative;
+
+    .icon {
+      position: absolute;
+      top: 9px;
+      right: calc(~'50vw' - 55px);
+    }
+  }
+
+  .weight_text {
+    font-weight: 500;
   }
 
   .lang_menu {

@@ -201,4 +201,19 @@ export const langMap = [
   },
 ];
 
+export const navs = [
+  {
+    href: '/home',
+    label: intl.formatMessage({ id: 'TOP_NAV_HOME' }),
+  },
+  {
+    href: '/notice',
+    label: intl.formatMessage({ id: 'TOP_NAV_ANNOUNCEMENT' }),
+  },
+  {
+    href: '/we',
+    label: intl.formatMessage({ id: 'TOP_NAV_ABOUT' }),
+  },
+];
+
 export const isMobile = document.body.clientWidth <= 960;

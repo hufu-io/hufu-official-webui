@@ -1,26 +1,14 @@
 import { useState, useEffect, useCallback } from 'react';
 import { ReactComponent as Logo } from '@/assets/pc-logo.svg';
-import ChangeLangSvg from '@/assets/changeLang.svg';
-import {
-  NavLink,
-  setLocale,
-  getLocale,
-  useIntl,
-  history,
-  withRouter,
-} from 'umi';
-import { langMap } from '@/utils/constants';
-import Dropdown from '../ComDropdown';
+import { NavLink, setLocale, getLocale, history, withRouter } from 'umi';
+import { langMap, navs } from '@/utils/constants';
 import MobileMenu from './components/mobileMenu';
+import ChangeLang from './components/changeLang';
 import './index.less';
 
 function Header(props: any) {
-  const intl = useIntl();
-
-  // h5按钮标识 true打开按钮列表 false关闭
   const [isShow, setIsShow] = useState(false);
-  // 客户端标识 true为移动端 false为pc端
-  const [clientFlag, setClientFlag] = useState(true);
+
   //切换语言
   const languageChange = (item: any) => {
     const { key } = item;
@@ -52,9 +40,6 @@ function Header(props: any) {
   useEffect(() => {
     // app进入页面时的语言判断
     resetLang();
-    //判断设备
-    navigator.userAgent.indexOf('iPhone') != -1 && setClientFlag(true);
-    navigator.userAgent.indexOf('Android') != -1 && setClientFlag(true);
   }, []);
   useEffect(() => {
     handleScroll(isShow);
@@ -77,52 +62,30 @@ function Header(props: any) {
             onClick={() => {
               setIsShow(!isShow), handleScroll(!isShow);
             }}
-            // onClick={() => { setIsShow(!isShow), handleScroll(!isShow) }}
           />
 
           <nav className="pc_nav">
             {/* pc端导航按钮 */}
-            <NavLink
-              to="/home"
-              className={
-                props.location.pathname.indexOf('/home') != -1
-                  ? 'nav_hover'
-                  : ''
-              }
-            >
-              {intl.formatMessage({ id: 'TOP_NAV_HOME' })}
-            </NavLink>
-            <NavLink
-              to="/notice"
-              className={
-                props.location.pathname.indexOf('/notice') != -1
-                  ? 'nav_hover'
-                  : ''
-              }
-            >
-              {intl.formatMessage({ id: 'TOP_NAV_ANNOUNCEMENT' })}
-            </NavLink>
-            <NavLink
-              to="/we"
-              className={
-                props.location.pathname.indexOf('/we') != -1 ? 'nav_hover' : ''
-              }
-            >
-              {intl.formatMessage({ id: 'TOP_NAV_ABOUT' })}
-            </NavLink>
-            <Dropdown
-              items={langMap}
-              placement="bottom"
-              className={`langsMenu`}
-              onClick={(item: any) => {
-                languageChange(item);
-              }}
-            >
-              <p className="lang_box">
-                <img src={ChangeLangSvg} alt="" />
-                <span>{nowLang()}</span>
-              </p>
-            </Dropdown>
+            {navs.map((v) => {
+              return (
+                <NavLink
+                  to={v.href}
+                  className={
+                    props.location.pathname.indexOf(v.href) != -1
+                      ? 'nav_hover'
+                      : ''
+                  }
+                  key={v.href}
+                >
+                  {v.label}
+                </NavLink>
+              );
+            })}
+            <ChangeLang
+              langs={langMap}
+              nowLang={nowLang()}
+              languageChange={languageChange}
+            />
           </nav>
         </div>
         {/* 移动端导航按钮 */}

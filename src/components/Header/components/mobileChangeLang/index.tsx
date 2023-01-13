@@ -12,7 +12,7 @@ function MobileChangeLang(props: any) {
         handleShow(!open);
       }}
     >
-      <p>
+      <p className={open ? styles.weight_text : ''}>
         {children}
         <img src={open ? select_close : select_open} className={styles.icon} />
       </p>

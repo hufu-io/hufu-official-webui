@@ -1,7 +1,7 @@
 import React from 'react';
 import { Dropdown } from 'antd';
 
-function DropdownCom(props: any) {
+function ComDropdown(props: any) {
   const {
     children,
     items = [],
@@ -25,4 +25,4 @@ function DropdownCom(props: any) {
   );
 }
 
-export default React.memo(DropdownCom);
+export default React.memo(ComDropdown);
