@@ -66,5 +66,16 @@
   "WE_QUESTION_QUESTIONS_TITLE_3": "How to Create a Wallet?",
   "WE_QUESTION_QUESTIONS_TITLE_4": "Beware of phishing account QR code trap.",
   "WE_QUESTION_QUESTIONS_TITLE_5": "How do you spot a cheater?",
-  "WE_QUESTION_TITLE": "FAQ"
+  "WE_QUESTION_TITLE": "FAQ",
+  "FOOTER_NAV_TITLE_0": "Features",
+  "FOOTER_NAV_TITLE_1": "Assets",
+  "FOOTER_NAV_TITLE_2": "Earn",
+  "FOOTER_NAV_TITLE_3": "Company",
+  "FOOTER_NAV_TITLE_4": "Official Media",
+  "FOOTER_FEATURES_ITEM_0": "Multi-chain Wallets",
+  "FOOTER_FEATURES_ITEM_1": "Instant Exchange",
+  "FOOTER_EARN_ITEM_0": "Flow of mining",
+  "FOOTER_EARN_ITEM_1": "Staking",
+  "FOOTER_EARN_ITEM_2": "Stablecoins",
+  "FOOTER_EARN_COMPANY_0": "About Us"
 }

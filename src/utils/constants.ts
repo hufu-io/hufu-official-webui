@@ -64,26 +64,73 @@ export const HOME_MAP_DATA = [
   },
 ];
 
-//footer
-export const INDEX_DOWN_LINK_LEFT = [
-  'Multi-chain Wallets',
-  'Instant Exchange',
-  'DAPP',
-];
+export const INDEX_DOWN_LINK_ICONS = {
+  label: intl.formatMessage({ id: 'FOOTER_NAV_TITLE_4' }),
+  item: ['git.png', 'twitter.png', 'tg.png', 'wechat.png'],
+};
 
-export const INDEX_DOWN_LINK_CENTER = ['BTC', 'ETH', 'LTC', 'DOT', 'EOS'];
-
-export const INDEX_DOWN_LINK_RIGHT = [
-  'Flow of mining',
-  'staking',
-  'Stablecoins',
-];
-
-export const INDEX_DOWN_LINK_ICONS = [
-  'git.png',
-  'twitter.png',
-  'tg.png',
-  'wechat.png',
+export const FOOTER_LIST = [
+  {
+    label: intl.formatMessage({ id: 'FOOTER_NAV_TITLE_0' }),
+    children: [
+      {
+        label: intl.formatMessage({ id: 'FOOTER_FEATURES_ITEM_0' }),
+      },
+      {
+        label: intl.formatMessage({ id: 'FOOTER_FEATURES_ITEM_1' }),
+      },
+      {
+        label: 'DAPP',
+      },
+    ],
+  },
+  {
+    label: intl.formatMessage({ id: 'FOOTER_NAV_TITLE_1' }),
+    children: [
+      {
+        label: 'BTC',
+      },
+      {
+        label: 'ETH',
+      },
+      {
+        label: 'LTC',
+      },
+      {
+        label: 'DOT',
+      },
+      {
+        label: 'EOS',
+      },
+    ],
+  },
+  {
+    label: intl.formatMessage({ id: 'FOOTER_NAV_TITLE_2' }),
+    children: [
+      {
+        label: intl.formatMessage({ id: 'FOOTER_EARN_ITEM_0' }),
+      },
+      {
+        label: intl.formatMessage({ id: 'FOOTER_EARN_ITEM_1' }),
+      },
+      {
+        label: intl.formatMessage({ id: 'FOOTER_EARN_ITEM_2' }),
+      },
+    ],
+  },
+  {
+    label: intl.formatMessage({ id: 'FOOTER_NAV_TITLE_3' }),
+    children: [
+      {
+        label: intl.formatMessage({ id: 'FOOTER_EARN_COMPANY_0' }),
+        href: '/we',
+      },
+      {
+        label: 'FAQ',
+        href: '/we',
+      },
+    ],
+  },
 ];
 
 export const COMSWIPER_SLIDE_TEXTS = [
@@ -192,11 +239,11 @@ export const langMap = [
     key: 'zh_CN',
   },
   {
-    label: 'indonesia',
+    label: 'Indonesia',
     key: 'id_ID',
   },
   {
-    label: 'Việt nam',
+    label: 'Tiếng việt',
     key: 'vi_VN',
   },
 ];

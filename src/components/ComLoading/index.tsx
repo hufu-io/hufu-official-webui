@@ -1,4 +1,4 @@
-import styles from './index.less';
+import styles from './index.m.less';
 
 type propsType = {
   text?: string;
