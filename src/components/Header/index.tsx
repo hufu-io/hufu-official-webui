@@ -4,7 +4,7 @@ import { NavLink, setLocale, getLocale, history, withRouter } from 'umi';
 import { langMap, navs } from '@/utils/constants';
 import MobileMenu from './components/mobileMenu';
 import ChangeLang from './components/changeLang';
-import './index.less';
+import styles from './index.m.less';
 
 function Header(props: any) {
   const [isShow, setIsShow] = useState(false);
@@ -45,11 +45,11 @@ function Header(props: any) {
     handleScroll(isShow);
   }, [isShow]);
   return (
-    <div className="headerBox">
-      <header className={`header_my wrapper`}>
-        <div className="inner">
+    <div className={styles.headerBox}>
+      <header className={`${styles.header_my} ${styles.wrapper}`}>
+        <div className={styles.inner}>
           <Logo
-            className="logowrapper"
+            className={styles.logowrapper}
             onClick={() => {
               history.push('/home');
             }}
@@ -58,13 +58,13 @@ function Header(props: any) {
           <img
             src={require(`@/assets/${isShow ? 'cross.png' : 'list.png'}`)}
             style={{ width: isShow ? '15px' : '17px' }}
-            className="h5_menu_btn"
+            className={styles.h5_menu_btn}
             onClick={() => {
               setIsShow(!isShow), handleScroll(!isShow);
             }}
           />
 
-          <nav className="pc_nav">
+          <nav className={styles.pc_nav}>
             {/* pc端导航按钮 */}
             {navs.map((v) => {
               return (
@@ -72,7 +72,7 @@ function Header(props: any) {
                   to={v.href}
                   className={
                     props.location.pathname.indexOf(v.href) != -1
-                      ? 'nav_hover'
+                      ? styles.nav_hover
                       : ''
                   }
                   key={v.href}
