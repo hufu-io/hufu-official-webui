@@ -51,6 +51,7 @@ export default [
         path: '/noticeDetail/:id',
         component: '@/pages/noticeDetail/index',
       },
+      { exact: true, path: 'metaverse', component: '@/pages/metaverse/index' },
       //如果想启用404页面把下面的重定向路径变更为 /404
       { path: '*', redirect: '/home' },
     ],
