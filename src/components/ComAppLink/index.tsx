@@ -10,6 +10,7 @@ import { useState, useEffect } from 'react';
 import copy from 'copy-to-clipboard';
 
 function ComAppLink() {
+  console.log(location.href.indexOf('metaverse'));
   //ios端标识
   const [flag, setflag] = useState(false);
   //安卓标识
@@ -30,16 +31,6 @@ function ComAppLink() {
     navigator.userAgent.indexOf('iPhone') != -1 && setflag(true);
     navigator.userAgent.indexOf('Android') != -1 && setAndroidFlag(true);
   }, []);
-  // ios下载提示msg
-  // const openIosDownMsg = () => {
-  //   message.info({
-  //     content: intl.formatMessage({ id: 'COMAPPLINK_STAY' }),
-  //     className: 'custom-class',
-  //     style: {
-  //       marginTop: '30vh',
-  //     },
-  //   });
-  // };
   return (
     <div className="Com_app_link">
       <div className="appstore-btns">
@@ -100,11 +91,6 @@ function ComAppLink() {
             </div>
           </div>
         </a>
-        {/* <span
-          className="app-store-btn ios-btn"
-          style={{ cursor: 'pointer', display: androidFlag ? 'none' : '' }}
-          onClick={openIosDownMsg}
-        > */}
         <a
           className="app-store-btn ios-btn"
           target="_block"
