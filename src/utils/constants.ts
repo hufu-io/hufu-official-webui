@@ -263,4 +263,27 @@ export const navs = [
   },
 ];
 
-export const isMobile = document.body.clientWidth <= 960;
+export const downBtnMap = [
+  {
+    isAndroid: true,
+    area: intl.formatMessage({ id: 'COMAPPLINK_APP_DOWN_LINK_ONE' }),
+    href: 'https://cdn.acsiwang.com/download/aplink_v1.4.0.apk',
+  },
+  {
+    isAndroid: true,
+    area: intl.formatMessage({ id: 'COMAPPLINK_APP_DOWN_LINK_TWO' }),
+    href: 'https://cdn2.aplink.app/download/aplink_v1.4.0.apk',
+  },
+  {
+    isAndroid: true,
+    area: intl.formatMessage({ id: 'COMAPPLINK_APP_DOWN_LINK_THREE' }),
+    href: 'https://cdn.aplink.app/download/aplink_v1.4.0.apk',
+  },
+  {
+    isAndroid: false,
+    area: null,
+    href: 'https://apps.apple.com/app/aplink/id1631775355',
+  },
+];
+
+export const isMobile = document.body.clientWidth <= 768;

@@ -3,7 +3,7 @@ import './index.less';
 import { Row, Col } from 'antd';
 import ComNtfGrid from '@/components/ComNtfGrid';
 import ComSwiper from '@/components/ComSwiper';
-import ComAppLink from '@/components/ComAppLink';
+import ComAppLink from '@/components/business/ComAppLink';
 import { useIntl, connect, NavLink } from 'umi';
 import { useState, useEffect } from 'react';
 import {

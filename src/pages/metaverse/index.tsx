@@ -2,7 +2,7 @@ import styles from './index.m.less';
 import { useState, useEffect } from 'react';
 import { Row, Col } from 'antd';
 import { useIntl, NavLink, connect, getLocale } from 'umi';
-import ComAppLink from '@/components/ComAppLink';
+import ComAppLink from '@/components/business/ComAppLink';
 import { HOME_APP_INTRODUCE_TEXTS } from '@/utils/constants';
 import NoticeSwiper from '@/components/business/NoticeSwiper';
 import rightArrow from '@/assets/right-arrow.svg';
