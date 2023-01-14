@@ -2,17 +2,20 @@ import 'antd/dist/antd.css';
 import './index.less';
 import { Row, Col } from 'antd';
 import ComNtfGrid from '@/components/ComNtfGrid';
-import { NTF_GRID_DATA, GRID_NUM, HOME_MAP_DATA } from '@/utils/constants';
 import ComSwiper from '@/components/ComSwiper';
 import ComAppLink from '@/components/ComAppLink';
-import { useIntl, connect } from 'umi';
+import { useIntl, connect, NavLink } from 'umi';
 import { useState, useEffect } from 'react';
 import {
   COMSWIPER_SLIDE_TEXTS,
   HOME_APP_INTRODUCE_TEXTS,
   HOME_NFT_GRID_DOWN_TEXTS,
+  NTF_GRID_DATA,
+  GRID_NUM,
+  HOME_MAP_DATA,
 } from '@/utils/constants';
-import NoticeSwiper from './components/NoticeSwiper';
+import rightArrow from '@/assets/right-arrow.svg';
+import NoticeSwiper from '@/components/business/NoticeSwiper';
 
 function Home(props: any) {
   const { homeNoticeList } = props;
@@ -66,6 +69,12 @@ function Home(props: any) {
               })}
             </ul>
             <ComAppLink />
+            <div className="go_normal">
+              <NavLink to={'/metaverse'}>
+                {intl.formatMessage({ id: 'GO_METAVERSE_DOWN' })}
+              </NavLink>
+              <img src={rightArrow} alt="" />
+            </div>
           </Col>
           <Col sm={24} md={11} style={{ zIndex: '-1' }}>
             <img

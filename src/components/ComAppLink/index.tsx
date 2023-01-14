@@ -10,6 +10,7 @@ import { useState, useEffect } from 'react';
 import copy from 'copy-to-clipboard';
 
 function ComAppLink() {
+  console.log(location.href.indexOf('metaverse'));
   //ios端标识
   const [flag, setflag] = useState(false);
   //安卓标识
@@ -36,7 +37,7 @@ function ComAppLink() {
         <a
           className="google-play-btn android-btn"
           target="_block"
-          href="https://cdn.acsiwang.com/download/aplinkv1.apk"
+          href="https://cdn.acsiwang.com/download/aplink_v1.4.0.apk"
           style={{ display: flag ? 'none' : '' }}
         >
           <div className="down-btn">
@@ -55,7 +56,7 @@ function ComAppLink() {
         <a
           className="google-play-btn android-btn"
           target="_block"
-          href="https://cdn2.aplink.app/download/aplinkv1.apk"
+          href="https://cdn2.aplink.app/download/aplink_v1.4.0.apk"
           style={{ display: flag ? 'none' : '' }}
         >
           <div className="down-btn">
@@ -74,7 +75,7 @@ function ComAppLink() {
         <a
           className="google-play-btn android-btn"
           target="_block"
-          href="https://cdn.aplink.app/download/aplinkv1.apk"
+          href="https://cdn.aplink.app/download/aplink_v1.4.0.apk"
           style={{ display: flag ? 'none' : '' }}
         >
           <div className="down-btn">
@@ -90,11 +91,6 @@ function ComAppLink() {
             </div>
           </div>
         </a>
-        {/* <span
-          className="app-store-btn ios-btn"
-          style={{ cursor: 'pointer', display: androidFlag ? 'none' : '' }}
-          onClick={openIosDownMsg}
-        > */}
         <a
           className="app-store-btn ios-btn"
           target="_block"

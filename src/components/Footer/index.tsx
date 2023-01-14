@@ -13,10 +13,8 @@ function Footer() {
               <div className={styles.children_box}>
                 {v.children.map((c: any) => {
                   return c.href ? (
-                    <p className={styles.item}>
-                      <NavLink to={c.href} key={c.href}>
-                        {c.label}
-                      </NavLink>
+                    <p className={styles.item} key={c.label}>
+                      <NavLink to={c.href}>{c.label}</NavLink>
                     </p>
                   ) : (
                     <p className={styles.item} key={c.label}>

@@ -24,6 +24,20 @@
     .features_icon {
       width: 1.3rem;
     }
+
+    .go_normal {
+      display: flex;
+      align-items: center;
+
+      a {
+        line-height: normal;
+        color: #536ef3;
+      }
+
+      img {
+        transform: translateX(10px);
+      }
+    }
   }
 
   @media (max-width: 768px) {
@@ -49,6 +63,11 @@
   @media (max-width: 960px) {
     .app_nav_box {
       padding-top: 0;
+
+      .go_normal {
+        justify-content: center;
+        margin-bottom: 40px;
+      }
     }
   }
 
