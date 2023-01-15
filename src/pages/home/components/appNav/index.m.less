@@ -1,0 +1,77 @@
+//首部导航
+.app_nav_box {
+  padding: 4rem;
+  margin: 100px auto 0;
+  max-width: 1330px;
+
+  h1 {
+    font-size: 2.25rem;
+    margin-bottom: 3rem;
+    line-height: 3.0625rem;
+    font-weight: 600;
+  }
+
+  .features_icon {
+    width: 1.3rem;
+  }
+
+  .go_normal {
+    display: flex;
+    align-items: center;
+    margin-top: 10px;
+
+    a {
+      line-height: normal;
+      color: #536ef3;
+    }
+
+    img {
+      transform: translateX(10px);
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .app_nav_box {
+    margin-top: 4rem;
+
+    h1 {
+      text-align: center;
+    }
+
+    .go_normal {
+      justify-content: center;
+      margin-bottom: 40px;
+
+      a {
+        word-break: break-all;
+        font-size: 14px;
+      }
+    }
+  }
+
+  .app_nav_box {
+    padding-left: 1rem;
+    padding-right: 1rem;
+    padding-bottom: 0;
+  }
+
+  .ant-row-middle {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 960px) {
+  .app_nav_box {
+    padding-top: 0;
+  }
+}
+
+@media (max-width: 1000px) {
+  .app_nav_box {
+    h1 {
+      font-size: 1.875rem;
+      line-height: 2.1875rem;
+    }
+  }
+}
