@@ -1,5 +1,5 @@
 import 'antd/dist/antd.css';
-import './index.less';
+import styles from './index.m.less';
 import { Row, Col } from 'antd';
 import { useIntl } from 'umi';
 import { WE_ABOT_WE_TESTS, WE_QUESTION_QUESTIONS } from '@/utils/constants';
@@ -7,8 +7,8 @@ import { WE_ABOT_WE_TESTS, WE_QUESTION_QUESTIONS } from '@/utils/constants';
 function We() {
   const intl = useIntl();
   return (
-    <div className="abot_we_box">
-      <div className="padding_box">
+    <div className={styles.abot_we_box}>
+      <div className={styles.padding_box}>
         <header>
           <Row>
             <Col sm={24} md={12}>
