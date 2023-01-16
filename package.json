@@ -37,7 +37,7 @@
   },
   "dependencies": {
     "@ant-design/pro-layout": "^6.5.0",
-    "antd": "^4.24.0",
+    "antd": "^5.1.5",
     "axios": "^1.2.0",
     "copy-to-clipboard": "^3.3.1",
     "cross-env": "^7.0.3",

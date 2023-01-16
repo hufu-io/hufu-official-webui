@@ -3,7 +3,7 @@ import { useState, useEffect } from 'react';
 import { Pagination } from 'antd';
 import dayjs from 'dayjs';
 import ComEmpty from '@/components/ComEmpty';
-import './index.less';
+import styles from './index.m.less';
 
 function Notice(props) {
   const { noticeList } = props;
@@ -33,18 +33,20 @@ function Notice(props) {
     getList();
   }, []);
   return (
-    <div className="noticeBox">
-      <div className="content">
-        <h1 className="title">{intl.formatMessage({ id: 'NOTICE_TITLE' })}</h1>
+    <div className={styles.noticeBox}>
+      <div className={styles.content}>
+        <h1 className={styles.title}>
+          {intl.formatMessage({ id: 'NOTICE_TITLE' })}
+        </h1>
         {noticeList.list.length > 0 ? (
-          <ul className="notice-box">
+          <ul className={styles.notice_box}>
             {noticeList.list.map((v) => {
               return (
                 <li key={v.id}>
                   <NavLink to={`/noticeDetail/${v.id}`}>
                     {v.title}
                     &nbsp; &nbsp;
-                    <span className="date">
+                    <span className={styles.date}>
                       (
                       {dayjs(v.released_at)
                         .add(8, 'hour')
@@ -58,7 +60,7 @@ function Notice(props) {
           </ul>
         ) : (
           <ComEmpty
-            className="empty"
+            className={styles.empty}
             msg={intl.formatMessage({ id: 'NOTICE_EMPTY_TEXT' })}
           />
         )}

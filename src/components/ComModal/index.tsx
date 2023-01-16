@@ -58,7 +58,7 @@ function ComModal(props: any) {
       {...res}
       centered={true}
       wrapClassName={styles.modal}
-      visible={visible}
+      open={visible}
       footer={footer}
       title={null}
       closable={closable}

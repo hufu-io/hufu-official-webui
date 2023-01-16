@@ -2,15 +2,13 @@ import { useEffect, useState } from 'react';
 import { List } from 'antd';
 import { history, useIntl, setLocale, connect } from 'umi';
 import InfiniteScroll from 'react-infinite-scroll-component';
-import './index.less';
+import styles from './index.m.less';
 import dayjs from 'dayjs';
 import { formatUtcString } from '@/utils/fn';
 import ComEmpty from '@/components/ComEmpty';
 function NoticeList(props: any) {
   const intl = useIntl();
   const { noticeList } = props;
-  // // 列表
-  // const [noticeList, setNoticeList] = useState<DataType[]>([]);
   // 加载标示
   const [loading, setLoading] = useState(false);
   //是否开启上拉加载标示
@@ -51,9 +49,9 @@ function NoticeList(props: any) {
     getList();
   }, []);
   return (
-    <div id="notice_list_box">
+    <div className={styles.notice_list_box}>
       {noticeList.list.length > 0 ? (
-        <div className="has_list_box">
+        <div className={styles.has_list_box}>
           <InfiniteScroll
             dataLength={noticeList.list.length}
             next={getList}
@@ -66,7 +64,7 @@ function NoticeList(props: any) {
                 <div>{intl.formatMessage({ id: 'NOTICE_CENTER_TITLE' })}</div>
               }
               dataSource={noticeList.list}
-              renderItem={(item) => (
+              renderItem={(item: any) => (
                 <List.Item
                   key={item.id}
                   onClick={() => {

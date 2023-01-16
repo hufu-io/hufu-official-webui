@@ -11,7 +11,7 @@
     display: flex;
     flex-direction: column;
 
-    .notice-box {
+    .notice_box {
       margin-top: 50px;
       flex: 1;
 
@@ -49,42 +49,44 @@
       background-color: #ffffff;
     }
 
-    .ant-pagination {
-      .ant-pagination-prev,
-      .ant-pagination-next {
-        .ant-pagination-item-link {
-          border: none;
+    :global {
+      .ant-pagination {
+        .ant-pagination-prev,
+        .ant-pagination-next {
+          .ant-pagination-item-link {
+            border: none;
+            border-radius: 2px;
+            background: #f6f6f8;
+
+            .anticon {
+              color: #070847;
+            }
+          }
+        }
+
+        .ant-pagination-disabled {
+          .ant-pagination-item-link {
+            .anticon {
+              color: #e4e5ee;
+            }
+          }
+        }
+
+        .ant-pagination-item {
+          border-color: #e1e5ef;
           border-radius: 2px;
-          background: #f6f6f8;
 
-          .anticon {
-            color: #070847;
+          a {
+            color: #a1a5b8;
           }
         }
-      }
 
-      .ant-pagination-disabled {
-        .ant-pagination-item-link {
-          .anticon {
-            color: #e4e5ee;
+        .ant-pagination-item-active {
+          background: #eff2f6;
+
+          a {
+            color: #0f152f;
           }
-        }
-      }
-
-      .ant-pagination-item {
-        border-color: #e1e5ef;
-        border-radius: 2px;
-
-        a {
-          color: #a1a5b8;
-        }
-      }
-
-      .ant-pagination-item-active {
-        background: #eff2f6;
-
-        a {
-          color: #0f152f;
         }
       }
     }
