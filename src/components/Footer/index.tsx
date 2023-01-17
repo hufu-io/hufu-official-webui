@@ -39,7 +39,7 @@ function Footer() {
           </div>
         </div>
       </div>
-      <div className={styles.footer_bottom}>Copyright © 2022 APLink.</div>
+      <div className={styles.footer_bottom}>Copyright © 2023 APLink.</div>
     </div>
   );
 }

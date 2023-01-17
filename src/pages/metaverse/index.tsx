@@ -62,10 +62,10 @@ function Metaverse(props: any) {
               <img src={rightArrow} alt="" />
             </div>
           </Col>
-          <Col sm={24} md={11} style={{ zIndex: '-1' }}>
+          <Col sm={24} md={11} style={{ width: '100%' }}>
             <img
               src={require('@/assets/metaverse_logo.png')}
-              style={{ width: '100%' }}
+              className={styles.logo}
             />
           </Col>
         </Row>
