@@ -54,7 +54,7 @@ function Metaverse(props: any) {
                 );
               })}
             </ul>
-            <ComAppLink btns={metaverseBtnMap} />
+            <ComAppLink btns={metaverseBtnMap} isMeta={true} />
             <div className={styles.go_normal}>
               <NavLink to={'/home'}>
                 {intl.formatMessage({ id: 'GO_NORMAL_DOWN' })}

@@ -8,7 +8,7 @@ import copy from 'copy-to-clipboard';
 import { isMobile } from '@/utils/constants';
 import Item from './components/item';
 function ComAppLink(props: any) {
-  const { btns } = props;
+  const { btns, isMeta } = props;
   const [androidFlag, setAndroidFlag] = useState(false);
   const intl = useIntl();
   //复制下载链接
@@ -37,6 +37,7 @@ function ComAppLink(props: any) {
               androidFlag={androidFlag}
               isMobile={isMobile}
               key={v.href}
+              isMeta={isMeta}
             />
           );
         })}
