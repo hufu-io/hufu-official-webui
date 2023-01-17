@@ -1,7 +1,7 @@
 import { Row, Col } from 'antd';
 import { useIntl, NavLink } from 'umi';
 import rightArrow from '@/assets/right-arrow.svg';
-import { HOME_APP_INTRODUCE_TEXTS } from '@/utils/constants';
+import { HOME_APP_INTRODUCE_TEXTS, downBtnMap } from '@/utils/constants';
 import ComAppLink from '@/components/business/ComAppLink';
 import styles from './index.m.less';
 function AppNav() {
@@ -31,7 +31,7 @@ function AppNav() {
               );
             })}
           </ul>
-          <ComAppLink />
+          <ComAppLink btns={downBtnMap} />
           <div className={styles.go_normal}>
             <NavLink to={'/metaverse'}>
               {intl.formatMessage({ id: 'GO_METAVERSE_DOWN' })}

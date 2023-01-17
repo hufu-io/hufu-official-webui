@@ -1,5 +1,5 @@
 import ComAppLink from '@/components/business/ComAppLink';
-import { HOME_APP_INTRODUCE_TEXTS } from '@/utils/constants';
+import { HOME_APP_INTRODUCE_TEXTS, downBtnMap } from '@/utils/constants';
 import { useIntl } from 'umi';
 import styles from './index.m.less';
 
@@ -15,7 +15,7 @@ function DownLink() {
           </p>
         </div>
         <div className={styles.signup_buttonContainer}>
-          <ComAppLink />
+          <ComAppLink btns={downBtnMap} />
         </div>
       </div>
       <div className={styles.signup_features}>

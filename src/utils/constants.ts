@@ -286,4 +286,22 @@ export const downBtnMap = [
   },
 ];
 
+export const metaverseBtnMap = [
+  {
+    isAndroid: true,
+    area: intl.formatMessage({ id: 'COMAPPLINK_APP_DOWN_LINK_ONE' }),
+    href: 'https://aplink-prod.oss-ap-southeast-1.aliyuncs.com/metaverse/aplink_v1.4.0.apk',
+  },
+  {
+    isAndroid: true,
+    area: intl.formatMessage({ id: 'COMAPPLINK_APP_DOWN_LINK_TWO' }),
+    href: 'https://aplink-hk.oss-cn-hongkong.aliyuncs.com/metaverse/aplink_v1.4.0.apk',
+  },
+  {
+    isAndroid: true,
+    area: intl.formatMessage({ id: 'COMAPPLINK_APP_DOWN_LINK_THREE' }),
+    href: 'https://aplink-sh.oss-cn-shanghai.aliyuncs.com/metaverse/aplink_v1.4.0.apk',
+  },
+];
+
 export const isMobile = document.body.clientWidth <= 768;

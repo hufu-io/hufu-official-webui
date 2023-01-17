@@ -5,9 +5,10 @@ import { message } from 'antd';
 import { useIntl } from 'umi';
 import { useState, useEffect } from 'react';
 import copy from 'copy-to-clipboard';
-import { downBtnMap, isMobile } from '@/utils/constants';
+import { isMobile } from '@/utils/constants';
 import Item from './components/item';
-function ComAppLink() {
+function ComAppLink(props: any) {
+  const { btns } = props;
   const [androidFlag, setAndroidFlag] = useState(false);
   const intl = useIntl();
   //复制下载链接
@@ -27,7 +28,7 @@ function ComAppLink() {
   return (
     <div className={styles.Com_app_link}>
       <div className={styles.appstore_btns}>
-        {downBtnMap.map((v) => {
+        {btns.map((v: any) => {
           return (
             <Item
               href={v.href}
