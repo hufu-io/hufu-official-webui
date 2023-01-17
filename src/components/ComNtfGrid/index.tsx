@@ -1,4 +1,3 @@
-import 'antd/dist/antd.css';
 import styles from './index.m.less';
 import { Row, Col } from 'antd';
 

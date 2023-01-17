@@ -1,4 +1,3 @@
-import 'antd/dist/antd.css';
 import './index.less';
 import DappSwiper from './components/dappSwiper';
 import AppNav from './components/appNav';

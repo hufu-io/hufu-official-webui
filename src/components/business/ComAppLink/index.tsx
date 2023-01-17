@@ -1,5 +1,5 @@
 import { ReactComponent as Copy } from '@/assets/copy.svg';
-import 'antd/dist/antd.css';
+
 import styles from './index.m.less';
 import { message } from 'antd';
 import { useIntl } from 'umi';
