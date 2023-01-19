@@ -1,26 +1,26 @@
-import { useState, useEffect } from 'react';
+import { useEffect } from 'react';
 import { connect } from 'umi';
 import dayjs from 'dayjs';
 import ComLoading from '@/components/ComLoading';
-import './index.less';
+import styles from './index.m.less';
 
 function NoticeDetail(props) {
   const { getNoticeDetail, noticeDetail, loading } = props;
   const { id } = props.match.params;
-  const getDetail = async () => {
+  const getDetail = () => {
     getNoticeDetail({ id });
   };
   useEffect(() => {
     getDetail();
   }, []);
   return (
-    <div className="detail-box">
+    <div className={styles.detail_box}>
       {loading ? (
         <ComLoading />
       ) : (
-        <div className="content">
-          <h1 className="datail_title">{noticeDetail.title}</h1>
-          <p className="datail_created">
+        <div className={styles.content}>
+          <h1 className={styles.datail_title}>{noticeDetail.title}</h1>
+          <p className={styles.datail_created}>
             {noticeDetail.released_at
               ? dayjs(noticeDetail.released_at)
                   .add(8, 'hour')
@@ -29,7 +29,7 @@ function NoticeDetail(props) {
           </p>
           <div
             dangerouslySetInnerHTML={{ __html: noticeDetail.content }}
-            className="detail_content"
+            className={styles.detail_content}
           ></div>
         </div>
       )}

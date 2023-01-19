@@ -1,0 +1,51 @@
+.Com_app_link {
+  .appstore_btns {
+    display: flex;
+    flex-wrap: wrap;
+  }
+
+  .tip {
+    font-size: 10px;
+    color: #8294af;
+
+    .son_tip {
+      display: none;
+
+      .copy_btn_icon {
+        width: 15px;
+      }
+    }
+  }
+
+  @media (max-width: 768px) {
+    .tip {
+      text-align: center;
+      margin-top: 20px;
+
+      div {
+        line-height: 16px;
+      }
+
+      .son_tip {
+        display: block;
+        margin-bottom: 2rem;
+
+        svg {
+          margin-left: 0.5rem;
+        }
+
+        div {
+          line-height: 1rem;
+          display: flex;
+          justify-content: center;
+        }
+      }
+    }
+
+    .appstore_btns {
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+  }
+}

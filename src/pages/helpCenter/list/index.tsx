@@ -2,15 +2,13 @@ import { useEffect, useState } from 'react';
 import { List } from 'antd';
 import { history, useIntl, setLocale, connect } from 'umi';
 import InfiniteScroll from 'react-infinite-scroll-component';
-import './index.less';
+import styles from './index.m.less';
 import dayjs from 'dayjs';
 import { formatUtcString } from '@/utils/fn';
 import ComEmpty from '@/components/ComEmpty';
 function HelpList(props: any) {
   const intl = useIntl();
   const { noticeList } = props;
-  // 通知列表
-  // const [noticeList, setNoticeList] = useState<DataType[]>([]);
   // 加载标示
   const [loading, setLoading] = useState(false);
   //是否开启上拉加载标示
@@ -51,9 +49,9 @@ function HelpList(props: any) {
     getList();
   }, []);
   return (
-    <div id="notice_list_box">
+    <div className={styles.help_list_box}>
       {noticeList.list.length > 0 ? (
-        <div className="has_list_box">
+        <div className={styles.has_list_box}>
           <InfiniteScroll
             dataLength={noticeList.list.length}
             next={getList}

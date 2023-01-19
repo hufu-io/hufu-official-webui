@@ -4,7 +4,7 @@ import 'swiper/css/swiper.min.css'; // 引入样式
 
 import './index.less';
 
-function ComSwiper(props) {
+function ComSwiper(props: any) {
   const { dataSource } = props;
   const resetSwiper = () => {
     new Swiper('.comSwiper', {
@@ -37,7 +37,7 @@ function ComSwiper(props) {
   return (
     <div className="swiper-container comSwiper">
       <div className="swiper-wrapper" style={{ color: '#fff' }}>
-        {dataSource.map((v, i) => {
+        {dataSource.map((v: any, i: any) => {
           return (
             <div className={`swiper-slide swiper-slide${i + 1}`} key={v.img}>
               <div>

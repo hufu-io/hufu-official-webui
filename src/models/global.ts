@@ -36,7 +36,6 @@ export default {
         if (callback) {
           callback(res);
         }
-        console.log(res);
 
         yield put({
           type: 'updateState',

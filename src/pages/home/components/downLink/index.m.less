@@ -1,0 +1,165 @@
+.signup {
+  overflow: hidden;
+
+  .signup_header {
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+    text-align: center;
+    padding-bottom: 2.625rem;
+
+    .signup_heading {
+      font-size: 1.875rem;
+      line-height: 2.5625rem;
+      font-weight: 700;
+      color: #1f2533;
+      margin-bottom: 0;
+    }
+
+    .large {
+      font-size: 1.3125rem;
+    }
+
+    .signup_buttonContainer {
+      display: flex;
+      justify-content: center;
+      padding-right: 24px;
+    }
+  }
+
+  .signup_features {
+    color: #fff;
+    background-image: linear-gradient(
+      to bottom,
+      #fff 0%,
+      #fff 30%,
+      #536ef3 30%,
+      #536ef3 100%
+    );
+    position: relative;
+
+    div {
+      padding-top: 0.625rem;
+    }
+
+    .signup_features_image {
+      display: flex;
+
+      img {
+        align-self: flex-end;
+        margin: auto;
+        max-width: 360px;
+        position: relative;
+        top: 1px;
+      }
+    }
+
+    .signup_features_features {
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+
+      .features {
+        margin-bottom: 0;
+
+        .features_item {
+          margin-bottom: 0.85rem;
+          display: flex;
+
+          div {
+            width: 100%;
+            padding: 0;
+          }
+
+          .features_icon {
+            width: 1.3rem;
+          }
+        }
+      }
+    }
+  }
+
+  @media (max-width: 416px) {
+    .signup_features_image img {
+      max-width: 100%;
+    }
+  }
+
+  @media (max-width: 768px) {
+    .features {
+      padding: 1rem 0 0 4%;
+    }
+  }
+
+  @media (min-width: 960px) {
+    padding-bottom: 0;
+    border-radius: 4px;
+    box-shadow: 0 12px 32px rgba(13, 24, 51, 0.14);
+    max-width: 1330px;
+    margin: 0 auto;
+
+    .signup_header {
+      display: flex;
+      flex-wrap: wrap;
+      padding: 5.25rem 0 3.75rem;
+      justify-content: space-between;
+      text-align: left;
+
+      p {
+        padding-right: 1rem;
+      }
+
+      .signup_copyContainer {
+        padding-left: 3.4375rem;
+      }
+    }
+
+    .signup_features {
+      display: flex;
+      flex-wrap: wrap;
+
+      div {
+        width: 50%;
+      }
+
+      .signup_features_features {
+        .features {
+          margin-top: 7rem;
+        }
+      }
+    }
+  }
+
+  @media (max-width: 960px) {
+    .signup_header {
+      padding-left: 0;
+      padding-right: 0;
+      font-size: 1.875rem;
+      line-height: 2.25rem;
+
+      .signup_buttonContainer {
+        margin-top: 2.5rem;
+        padding-right: 0;
+      }
+    }
+
+    .signup_features {
+      border-radius: 8px;
+
+      .signup_features_features {
+        padding-bottom: 2.5rem;
+
+        .features_item {
+          font-size: 1rem;
+        }
+      }
+    }
+  }
+
+  @media (max-width: 1210px) {
+    .signup_header {
+      flex-direction: column;
+      align-items: center;
+    }
+  }
+}

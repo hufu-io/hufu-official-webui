@@ -1,4 +1,4 @@
-import './index.less';
+import styles from './index.m.less';
 import VConsole from 'vconsole';
 import { useEffect } from 'react';
 function NoticeCenter(props: any) {

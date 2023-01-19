@@ -2,7 +2,7 @@ import { useState, useEffect } from 'react';
 import { useIntl, connect, useLocation } from 'umi';
 import ComEmpty from '@/components/ComEmpty';
 import ComLoading from '@/components/ComLoading';
-import './index.less';
+import styles from './index.m.less';
 
 function PhoneIntroduce(props: any) {
   const { getNoticeDetail, noticeDetail, loading } = props;
@@ -19,14 +19,14 @@ function PhoneIntroduce(props: any) {
   }, []);
 
   return (
-    <div className="detail_box">
+    <div className={styles.detail_box}>
       {loading ? (
         <ComLoading />
       ) : noticeDetail?.status == 1 ? (
-        <div className="has_detail">
+        <div className={styles.has_detail}>
           <div
             dangerouslySetInnerHTML={{ __html: noticeDetail?.content }}
-            className="detail_content"
+            className={styles.detail_content}
           ></div>
         </div>
       ) : (

@@ -1,13 +1,10 @@
-import 'antd/dist/antd.css';
+import styles from './index.m.less';
 import { Row, Col } from 'antd';
 
 function ComNtfGrid(props: any) {
   const { data, gridNum } = props;
   return (
-    <div
-      className="grid_box"
-      style={{ margin: '2.5rem auto 0', maxWidth: '70vw', minWidth: '500px' }}
-    >
+    <div className={styles.grid_box}>
       {data.map((v: [], i: number) => {
         return (
           <Row justify="space-around" key={i}>
@@ -21,11 +18,7 @@ function ComNtfGrid(props: any) {
                     c
                   ) : (
                     <img
-                      style={{
-                        width: '100%',
-                        boxShadow: '0 4px 16px rgba(0, 0, 0, 0.16)',
-                        borderRadius: '100%',
-                      }}
+                      className={styles.icon}
                       src={require(`@/assets/${c}`)}
                     />
                   )}
