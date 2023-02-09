@@ -4,6 +4,7 @@
 #CI_APPLICATION_REPOSITORY="${CI_REGISTRY}/amax/aplink-dev/${RELEASE_NAME}"
 
 envsubst < Dockerfile_tmp > Dockerfile
+envsubst < ../src/utils/constants.ts > constants.ts && cp constants.ts ../src/utils/constants.ts
 docker pull $CI_APPLICATION_REPOSITORY:builder ||  (docker build -t $CI_APPLICATION_REPOSITORY:builder -f ./Dockerfile_base ..; docker push $CI_APPLICATION_REPOSITORY:builder)
 
 docker build -t $CI_APPLICATION_REPOSITORY:$CI_APPLICATION_TAG \
