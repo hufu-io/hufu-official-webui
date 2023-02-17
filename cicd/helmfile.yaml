@@ -5,7 +5,7 @@ helmDefaults:
 templates:
   default: &default
     missingFileHandler: Warn
-    chart: ./chart
+    chart: /data/chart/node-chart
     wait: true
     timeout: 180
     values:
