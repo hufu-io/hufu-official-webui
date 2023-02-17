@@ -267,17 +267,17 @@ export const downBtnMap = [
   {
     isAndroid: true,
     area: intl.formatMessage({ id: 'COMAPPLINK_APP_DOWN_LINK_ONE' }),
-    href: 'https://cdn.acsiwang.com/download/APlink_${APK_VERSION}.apk',
+    href: 'https://cdn.acsiwang.com/download/APLink_${APK_VERSION}.apk',
   },
   {
     isAndroid: true,
     area: intl.formatMessage({ id: 'COMAPPLINK_APP_DOWN_LINK_TWO' }),
-    href: 'https://cdn2.aplink.app/download/APlink_${APK_VERSION}.apk',
+    href: 'https://cdn2.aplink.app/download/APLink_${APK_VERSION}.apk',
   },
   {
     isAndroid: true,
     area: intl.formatMessage({ id: 'COMAPPLINK_APP_DOWN_LINK_THREE' }),
-    href: 'https://cdn.aplink.app/download/APlink_${APK_VERSION}.apk',
+    href: 'https://cdn.aplink.app/download/APLink_${APK_VERSION}.apk',
   },
   {
     isAndroid: false,
