@@ -267,7 +267,7 @@ export const downBtnMap = [
   {
     isAndroid: true,
     area: intl.formatMessage({ id: 'COMAPPLINK_APP_DOWN_LINK_ONE' }),
-    href: 'https://cdn.acsiwang.com/download/APLink_${APK_VERSION}.apk',
+    href: 'https://aplink-sh.oss-cn-shanghai.aliyuncs.com/download/APLink_${APK_VERSION}.apk',
   },
   {
     isAndroid: true,
