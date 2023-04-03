@@ -16,8 +16,8 @@ export default [
       },
       {
         exact: true,
-        path: 'safetyWarning',
-        component: '@/pages/noticeCenter/safetyWarning/index',
+        path: 'userAgreement',
+        component: '@/pages/noticeCenter/userAgreement/index',
       },
     ],
   },
@@ -40,6 +40,11 @@ export default [
         exact: true,
         path: 'phoneIntroduce',
         component: '@/pages/helpCenter/phoneIntroduce',
+      },
+      {
+        exact: true,
+        path: 'safetyWarning',
+        component: '@/pages/helpCenter/safetyWarning/index',
       },
     ],
   },

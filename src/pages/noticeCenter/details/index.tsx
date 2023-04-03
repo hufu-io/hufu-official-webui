@@ -23,13 +23,15 @@ function NoticeDetails(props: any) {
       ) : noticeDetail?.status == 1 ? (
         <div className={styles.has_detail}>
           <p className={styles.datail_title}>{noticeDetail?.title}</p>
-          <p className={styles.datail_created}>
-            {noticeDetail?.released_at
-              ? dayjs(formatUtcString(noticeDetail?.released_at))
-                  .add(8, 'hour')
-                  .format('YYYY/MM/DD HH:mm:ss')
-              : ''}
-          </p>
+          {noticeDetail.first_sort == 2 ? null : (
+            <p className={styles.datail_created}>
+              {noticeDetail?.released_at
+                ? dayjs(formatUtcString(noticeDetail?.released_at))
+                    .add(8, 'hour')
+                    .format('YYYY/MM/DD HH:mm:ss')
+                : ''}
+            </p>
+          )}
           <div
             dangerouslySetInnerHTML={{ __html: noticeDetail?.content }}
             className={styles.detail_content}
