@@ -6,7 +6,7 @@ type propsType = {
   color?: string;
 };
 
-function ComLpoading(props: propsType) {
+function ComLoading(props: propsType) {
   const { text, className } = props;
   const classNames = [styles.loading];
   if (className) {
@@ -20,4 +20,4 @@ function ComLpoading(props: propsType) {
   );
 }
 
-export default ComLpoading;
+export default ComLoading;

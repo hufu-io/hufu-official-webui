@@ -14,6 +14,11 @@ export default [
         path: 'details/:id',
         component: '@/pages/noticeCenter/details/index',
       },
+      {
+        exact: true,
+        path: 'safetyWarning',
+        component: '@/pages/noticeCenter/safetyWarning/index',
+      },
     ],
   },
   {
