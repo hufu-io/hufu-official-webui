@@ -1,5 +1,8 @@
 import { useEffect, useState } from 'react';
 import ComLoading from '@/components/ComLoading';
+
+//url /noticeCenter/userAgreement
+
 function UserAgreement(props: any) {
   const {
     location: {
@@ -8,7 +11,10 @@ function UserAgreement(props: any) {
     history,
   } = props;
   const goPage = () => {
-    history.push(`/noticeCenter/details/${language == 'zh_CN' ? '45' : '46'}`);
+    const idArr = process.env.isProd ? [45, 46] : [111, 112];
+    history.push(
+      `/noticeCenter/details/${language == 'zh_CN' ? idArr[0] : idArr[1]}`,
+    );
   };
   useEffect(() => {
     goPage();
