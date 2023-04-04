@@ -14,6 +14,11 @@ export default [
         path: 'details/:id',
         component: '@/pages/noticeCenter/details/index',
       },
+      {
+        exact: true,
+        path: 'userAgreement',
+        component: '@/pages/noticeCenter/userAgreement/index',
+      },
     ],
   },
   {
@@ -35,6 +40,11 @@ export default [
         exact: true,
         path: 'phoneIntroduce',
         component: '@/pages/helpCenter/phoneIntroduce',
+      },
+      {
+        exact: true,
+        path: 'safetyWarning',
+        component: '@/pages/helpCenter/safetyWarning/index',
       },
     ],
   },
