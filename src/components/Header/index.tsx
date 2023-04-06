@@ -67,7 +67,7 @@ function Header(props: any) {
           <nav className={styles.pc_nav}>
             {/* pc端导航按钮 */}
             {navs.map((v) => {
-              return (
+              return v.type == 1 ? (
                 <NavLink
                   to={v.href}
                   className={
@@ -79,6 +79,10 @@ function Header(props: any) {
                 >
                   {v.label}
                 </NavLink>
+              ) : (
+                <a href={v.href} target="_blank" key={v.href}>
+                  {v.label}
+                </a>
               );
             })}
             <ChangeLang

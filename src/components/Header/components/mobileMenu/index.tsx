@@ -11,7 +11,6 @@ function MobileMenu(props: any) {
       <div className={styles.h5_btns_box}>
         <NavLink
           to="/home"
-          onClick={() => {}}
           className={
             props.location.pathname.indexOf('/home') != -1
               ? styles.nav_hover
@@ -32,9 +31,11 @@ function MobileMenu(props: any) {
         >
           {intl.formatMessage({ id: 'TOP_NAV_ANNOUNCEMENT' })}
         </a>
+        <a href="https://skynet.certik.com/projects/aplink" target="_blank">
+          {intl.formatMessage({ id: 'SECURITY_AUDIT' })}
+        </a>
         <NavLink
           to="/we"
-          onClick={() => {}}
           className={
             props.location.pathname.indexOf('/we') != -1 ? styles.nav_hover : ''
           }

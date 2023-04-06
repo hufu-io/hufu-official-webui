@@ -66,7 +66,21 @@ export const HOME_MAP_DATA = [
 
 export const INDEX_DOWN_LINK_ICONS = {
   label: intl.formatMessage({ id: 'FOOTER_NAV_TITLE_4' }),
-  item: ['git.png', 'twitter.png', 'tg.png', 'wechat.png'],
+  // item: ['git.png', 'twitter.png', 'tg.png', 'wechat.png'],
+  item: [
+    {
+      icon: 'git.png',
+      href: '',
+    },
+    {
+      icon: 'twitter.png',
+      href: 'https://twitter.com/APLink_Wallet',
+    },
+    {
+      icon: 'tg.png',
+      href: 'https://t.me/APLink_Wallet',
+    },
+  ],
 };
 
 export const FOOTER_LIST = [
@@ -252,14 +266,22 @@ export const navs = [
   {
     href: '/home',
     label: intl.formatMessage({ id: 'TOP_NAV_HOME' }),
+    type: 1,
   },
   {
     href: '/notice',
     label: intl.formatMessage({ id: 'TOP_NAV_ANNOUNCEMENT' }),
+    type: 1,
+  },
+  {
+    href: 'https://skynet.certik.com/projects/aplink',
+    label: intl.formatMessage({ id: 'SECURITY_AUDIT' }),
+    type: 2,
   },
   {
     href: '/we',
     label: intl.formatMessage({ id: 'TOP_NAV_ABOUT' }),
+    type: 1,
   },
 ];
 
