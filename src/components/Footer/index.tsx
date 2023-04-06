@@ -31,9 +31,12 @@ function Footer() {
           <div className={styles.children_box}>
             {INDEX_DOWN_LINK_ICONS.item.map((v) => {
               return (
-                <p key={v}>
-                  <img src={require(`@/assets/${v}`)} className={styles.icon} />
-                </p>
+                <a href={v.href} key={v.href} target="_blank">
+                  <img
+                    src={require(`@/assets/${v.icon}`)}
+                    className={styles.icon}
+                  />
+                </a>
               );
             })}
           </div>
