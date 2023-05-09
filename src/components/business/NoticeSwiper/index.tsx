@@ -1,11 +1,13 @@
 import { useEffect } from 'react';
 import Marquee from 'react-fast-marquee';
-import { isMobile } from '@/utils/constants';
+// import { isMobile } from '@/utils/constants';
 import { NavLink } from 'umi';
 import Swiper from 'swiper/js/swiper.js';
 import 'swiper/css/swiper.min.css';
 import styles from './index.m.less';
+import useUtils from '@/hooks/useUtils';
 function NoticeSwiper(props: any) {
+  const { isMobile } = useUtils();
   const { noticeList = [], handleClose } = props;
   const resetSwiper = (length: number) => {
     new Swiper(`.${styles.scrollY}`, {
@@ -27,7 +29,7 @@ function NoticeSwiper(props: any) {
 
   useEffect(() => {
     resetSwiper(noticeList.length);
-  }, [noticeList]);
+  }, [isMobile]);
 
   return (
     <div className={styles.alertbox}>

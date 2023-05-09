@@ -1,6 +1,5 @@
 import { getIntl, getLocale } from 'umi';
 const intl = getIntl(getLocale());
-
 //NFT icons
 export const NTF_GRID_DATA: Array<any> = [
   [
