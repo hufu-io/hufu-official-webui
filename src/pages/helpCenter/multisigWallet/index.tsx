@@ -1,0 +1,26 @@
+import { useEffect } from 'react';
+import ComLoading from '@/components/ComLoading';
+
+// /helpCenter/multisigWallet
+
+function MultisigWallet(props: any) {
+  const {
+    location: {
+      query: { language = 'en_US' },
+    },
+    history,
+  } = props;
+
+  const goPage = () => {
+    const idArr = process.env.isProd ? [47, 48] : [113, 114];
+    history.push(
+      `/helpCenter/detail/${language == 'zh_CN' ? idArr[0] : idArr[1]}`,
+    );
+  };
+  useEffect(() => {
+    goPage();
+  }, []);
+  return <ComLoading />;
+}
+
+export default MultisigWallet;

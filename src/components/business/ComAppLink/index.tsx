@@ -1,15 +1,15 @@
 import { ReactComponent as Copy } from '@/assets/copy.svg';
-
 import styles from './index.m.less';
 import { message } from 'antd';
 import { useIntl } from 'umi';
 import { useState, useEffect } from 'react';
 import copy from 'copy-to-clipboard';
-import { isMobile } from '@/utils/constants';
 import Item from './components/item';
+import useUtils from '@/hooks/useUtils';
 function ComAppLink(props: any) {
   const { btns, isMeta } = props;
   const [androidFlag, setAndroidFlag] = useState(false);
+  const { isMobile } = useUtils();
   const intl = useIntl();
   //复制下载链接
   const copyLink = () => {
@@ -42,13 +42,10 @@ function ComAppLink(props: any) {
           );
         })}
       </div>
-      <div
-        className={styles.tip}
-        style={{ display: androidFlag ? '' : 'none' }}
-      >
+      <div className={styles.tip} style={{ display: isMobile ? '' : 'none' }}>
         <div>{intl.formatMessage({ id: 'COMAPPLINK_BTNS_TIP' })}</div>
-        {/* 安卓端时的官网链接 */}
-        {androidFlag && (
+        {/* 官网链接 */}
+        {isMobile && (
           <div className={styles.son_tip}>
             <div>{intl.formatMessage({ id: 'COMAPPLINK_COPY_TEXT' })}</div>
             <div>

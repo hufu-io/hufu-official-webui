@@ -46,6 +46,11 @@ export default [
         path: 'safetyWarning',
         component: '@/pages/helpCenter/safetyWarning/index',
       },
+      {
+        exact: true,
+        path: 'multisigWallet',
+        component: '@/pages/helpCenter/multisigWallet/index',
+      },
     ],
   },
   {
