@@ -73,11 +73,11 @@ export const INDEX_DOWN_LINK_ICONS = {
     },
     {
       icon: 'twitter.png',
-      href: 'https://twitter.com/APLink_Wallet',
+      href: 'https://twitter.com/aplink_official',
     },
     {
       icon: 'tg.png',
-      href: 'https://t.me/APLink_Wallet',
+      href: 'https://t.me/aplink_official',
     },
   ],
 };
