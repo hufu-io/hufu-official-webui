@@ -10,6 +10,7 @@ function MultisigWallet(props: any) {
     },
     history,
   } = props;
+  console.log(1);
 
   const goPage = () => {
     const idArr = process.env.isProd ? [47, 48] : [113, 114];
