@@ -77,6 +77,7 @@ export const INDEX_DOWN_LINK_ICONS = {
     },
     {
       icon: 'tg.png',
+      // href: 'https://t.me/aplink_official',
       href: 'https://t.me/aplink_official',
     },
   ],
