@@ -11,6 +11,11 @@ function HelpDetails(props: any) {
   const getDetail = async () => {
     getNoticeDetail({ id });
   };
+  const {
+    location: {
+      query: { jump = false },
+    },
+  } = props;
   useEffect(() => {
     getDetail();
   }, []);
@@ -20,7 +25,11 @@ function HelpDetails(props: any) {
         <ComLoading />
       ) : noticeDetail?.status == 1 ? (
         <div className={styles.has_detail}>
-          <p className={styles.datail_title}>{noticeDetail?.title}</p>
+          {jump ? (
+            <></>
+          ) : (
+            <p className={styles.datail_title}>{noticeDetail?.title}</p>
+          )}
           <div
             dangerouslySetInnerHTML={{ __html: noticeDetail?.content }}
             className={styles.detail_content}

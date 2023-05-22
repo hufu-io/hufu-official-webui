@@ -14,7 +14,9 @@ function MultisigWallet(props: any) {
   const goPage = () => {
     const idArr = process.env.isProd ? [47, 48] : [113, 114];
     history.push(
-      `/helpCenter/detail/${language == 'zh_CN' ? idArr[0] : idArr[1]}`,
+      `/helpCenter/detail/${
+        language == 'zh_CN' ? idArr[0] : idArr[1]
+      }?jump=true`,
     );
   };
   useEffect(() => {
