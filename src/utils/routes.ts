@@ -51,6 +51,11 @@ export default [
         path: 'multisigWallet',
         component: '@/pages/helpCenter/multisigWallet/index',
       },
+      {
+        exact: true,
+        path: 'segregatedWitness',
+        component: '@/pages/helpCenter/segregatedWitness/index',
+      },
     ],
   },
   {
