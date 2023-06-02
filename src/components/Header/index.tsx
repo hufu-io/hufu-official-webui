@@ -5,10 +5,11 @@ import { langMap, navs } from '@/utils/constants';
 import MobileMenu from './components/mobileMenu';
 import ChangeLang from './components/changeLang';
 import styles from './index.m.less';
-
+import { getComClassName } from '@/utils/fn';
 function Header(props: any) {
+  const { className } = props;
   const [isShow, setIsShow] = useState(false);
-
+  const comClassName = getComClassName(styles.headerBox, className);
   //切换语言
   const languageChange = (item: any) => {
     const { key } = item;
@@ -45,7 +46,7 @@ function Header(props: any) {
     handleScroll(isShow);
   }, [isShow]);
   return (
-    <div className={styles.headerBox}>
+    <div className={comClassName}>
       <header className={`${styles.header_my} ${styles.wrapper}`}>
         <div className={styles.inner}>
           <Logo
