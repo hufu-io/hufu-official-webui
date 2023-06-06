@@ -30,44 +30,6 @@ function MobileMenu(props: any) {
             </a>
           );
         })}
-        {/* <NavLink
-          to="/home"
-          className={
-            props.location.pathname.indexOf('/home') != -1
-              ? styles.nav_hover
-              : ''
-          }
-        >
-          {intl.formatMessage({ id: 'TOP_NAV_HOME' })}
-        </NavLink>
-        <a
-          onClick={() => {
-            history.push({
-              pathname: '/noticeCenter/list',
-              query: {
-                language: localStorage.getItem('umi_locale'),
-              },
-            });
-          }}
-        >
-          {intl.formatMessage({ id: 'TOP_NAV_ANNOUNCEMENT' })}
-        </a>
-        <a
-          href="https://skynet.certik.com/projects/aplink" target="_blank"
-          className={
-            props.location.pathname.indexOf('https://skynet.certik.com/projects/aplink') != -1 ? styles.nav_hover : ''
-          }
-        >
-          {intl.formatMessage({ id: 'SECURITY_AUDIT' })}
-        </a>
-        <NavLink
-          to="/we"
-          className={
-            props.location.pathname.indexOf('/we') != -1 ? styles.nav_hover : ''
-          }
-        >
-          {intl.formatMessage({ id: 'TOP_NAV_ABOUT' })}
-        </NavLink> */}
         <div className={styles.line}></div>
         <div onClick={(e) => e.stopPropagation()} className={styles.changeItem}>
           <MobileChangeLang

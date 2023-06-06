@@ -6,11 +6,10 @@ import styles from './index.m.less';
 import dayjs from 'dayjs';
 import { formatUtcString } from '@/utils/fn';
 import ComEmpty from '@/components/ComEmpty';
+import ComLoading from '@/components/ComLoading';
 function NoticeList(props: any) {
   const intl = useIntl();
-  const { noticeList } = props;
-  // 加载标示
-  const [loading, setLoading] = useState(false);
+  const { noticeList, loading } = props;
   //是否开启上拉加载标示
   const [loadMoreFlag, setLoadMoreFlag] = useState(true);
   // 页码
@@ -20,7 +19,6 @@ function NoticeList(props: any) {
     if (loading) {
       return;
     }
-    setLoading(true);
     try {
       props.dispatch({
         type: 'global/getNoticeList',
@@ -33,14 +31,13 @@ function NoticeList(props: any) {
           type: 2,
         },
         callback: (res: any) => {
-          setLoading(false);
           setPageNum(pageNum + 1);
           if (!res.pagination || res.pagination.hasNext == false)
             setLoadMoreFlag(false);
         },
       });
     } catch (error) {
-      setLoading(false);
+      console.log(error);
     }
   };
   useEffect(() => {
@@ -50,7 +47,9 @@ function NoticeList(props: any) {
   }, []);
   return (
     <div className={styles.notice_list_box}>
-      {noticeList.list.length > 0 ? (
+      {loading ? (
+        <ComLoading />
+      ) : noticeList.list.length > 0 ? (
         <div className={styles.has_list_box}>
           <InfiniteScroll
             dataLength={noticeList.list.length}
@@ -91,9 +90,11 @@ function NoticeList(props: any) {
 const mapStateToProps = (state: any) => {
   const {
     global: { noticeList },
+    loading: { effects },
   } = state;
   return {
     noticeList,
+    loading: effects['global/getNoticeList'],
   };
 };
 export default connect(mapStateToProps)(NoticeList);
