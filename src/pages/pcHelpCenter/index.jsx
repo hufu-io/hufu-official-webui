@@ -46,7 +46,7 @@ function Notice(props) {
             {noticeList.list.map((v) => {
               return (
                 <li key={v.id}>
-                  <NavLink to={`/noticeDetail/${v.id}`}>
+                  <NavLink to={`/pcHelpCenterDetail/${v.id}`}>
                     {v.title}
                     &nbsp; &nbsp;
                     <span className={styles.date}>
@@ -70,7 +70,7 @@ function Notice(props) {
         {noticeList.list.length > 0 ? (
           <Pagination
             total={pagination.totalRecord || 0}
-            defaultPageSize={15}
+            defaultPageSize={pagination.pageSize || 15}
             current={pagination.currentPage || 1}
             onChange={handlePage}
           />
