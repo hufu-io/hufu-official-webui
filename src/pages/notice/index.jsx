@@ -4,9 +4,10 @@ import { Pagination } from 'antd';
 import dayjs from 'dayjs';
 import ComEmpty from '@/components/ComEmpty';
 import styles from './index.m.less';
+import ComLoading from '@/components/ComLoading';
 
 function Notice(props) {
-  const { noticeList } = props;
+  const { noticeList, loading } = props;
   const intl = useIntl();
   const [pagination, setPagination] = useState({});
   const getList = async (params) => {
@@ -38,7 +39,9 @@ function Notice(props) {
         <h1 className={styles.title}>
           {intl.formatMessage({ id: 'NOTICE_TITLE' })}
         </h1>
-        {noticeList.list.length > 0 ? (
+        {loading ? (
+          <ComLoading />
+        ) : noticeList.list.length > 0 ? (
           <ul className={styles.notice_box}>
             {noticeList.list.map((v) => {
               return (
@@ -79,9 +82,11 @@ function Notice(props) {
 const mapStateToProps = (state) => {
   const {
     global: { noticeList },
+    loading: { effects },
   } = state;
   return {
     noticeList,
+    loading: effects['global/getNoticeList'],
   };
 };
 
