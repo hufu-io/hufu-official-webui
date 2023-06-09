@@ -6,11 +6,11 @@ import styles from './index.m.less';
 import dayjs from 'dayjs';
 import { formatUtcString } from '@/utils/fn';
 import ComEmpty from '@/components/ComEmpty';
+import ComLoading from '@/components/ComLoading';
 function HelpList(props: any) {
   const intl = useIntl();
-  const { noticeList } = props;
-  // 加载标示
-  const [loading, setLoading] = useState(false);
+  const { noticeList, loading } = props;
+
   //是否开启上拉加载标示
   const [loadMoreFlag, setLoadMoreFlag] = useState(true);
   // 页码
@@ -20,7 +20,7 @@ function HelpList(props: any) {
     if (loading) {
       return;
     }
-    setLoading(true);
+    // setLoading(true);
     try {
       props.dispatch({
         type: 'global/getNoticeList',
@@ -33,14 +33,13 @@ function HelpList(props: any) {
           type: 2,
         },
         callback: (res: any) => {
-          setLoading(false);
           setPageNum(pageNum + 1);
           if (!res.pagination || res.pagination.hasNext == false)
             setLoadMoreFlag(false);
         },
       });
     } catch (error) {
-      setLoading(false);
+      console.log(error);
     }
   };
   useEffect(() => {
@@ -80,18 +79,21 @@ function HelpList(props: any) {
             />
           </InfiniteScroll>
         </div>
-      ) : (
+      ) : !loading ? (
         <ComEmpty msg={intl.formatMessage({ id: 'NOTICE_EMPTY_TEXT' })} />
-      )}
+      ) : null}
+      {loading && <ComLoading />}
     </div>
   );
 }
 const mapStateToProps = (state: any) => {
   const {
     global: { noticeList },
+    loading: { effects },
   } = state;
   return {
     noticeList,
+    loading: effects['global/getNoticeList'],
   };
 };
 export default connect(mapStateToProps)(HelpList);
