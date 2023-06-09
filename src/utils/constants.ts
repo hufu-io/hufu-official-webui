@@ -279,6 +279,13 @@ export const navs = [
     type: 1,
   },
   {
+    href: isMobile
+      ? `/helpCenter/list?language=${localStorage.getItem('umi_locale')}`
+      : '/pcHelpCenter',
+    label: intl.formatMessage({ id: 'HELP' }),
+    type: 1,
+  },
+  {
     href: 'https://skynet.certik.com/projects/aplink',
     label: intl.formatMessage({ id: 'SECURITY_AUDIT' }),
     type: 2,
