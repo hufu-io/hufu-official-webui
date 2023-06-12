@@ -47,9 +47,7 @@ function NoticeList(props: any) {
   }, []);
   return (
     <div className={styles.notice_list_box}>
-      {loading ? (
-        <ComLoading />
-      ) : noticeList.list.length > 0 ? (
+      {noticeList.list.length > 0 ? (
         <div className={styles.has_list_box}>
           <InfiniteScroll
             dataLength={noticeList.list.length}
@@ -81,9 +79,10 @@ function NoticeList(props: any) {
             />
           </InfiniteScroll>
         </div>
-      ) : (
+      ) : !loading ? (
         <ComEmpty msg={intl.formatMessage({ id: 'NOTICE_EMPTY_TEXT' })} />
-      )}
+      ) : null}
+      {loading && <ComLoading />}
     </div>
   );
 }
