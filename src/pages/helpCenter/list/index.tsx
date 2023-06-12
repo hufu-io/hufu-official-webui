@@ -70,8 +70,8 @@ function HelpList(props: any) {
                 >
                   <List.Item.Meta
                     title={<a>{item.title}</a>}
-                    description={dayjs(formatUtcString(item.released_at))
-                      .add(8, 'hour')
+                    description={dayjs(formatUtcString(item.updated_at))
+                      .local()
                       .format('YYYY/MM/DD HH:mm:ss')}
                   />
                 </List.Item>
