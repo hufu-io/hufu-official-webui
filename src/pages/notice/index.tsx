@@ -1,0 +1,70 @@
+import { useIntl, NavLink, connect } from 'umi';
+import { useState, useEffect } from 'react';
+import dayjs from 'dayjs';
+import styles from './index.m.less';
+import ComPcList from '@/components/ComPcList';
+function Notice(props: ComObject) {
+  const { noticeList, loading } = props;
+  const intl = useIntl();
+  const [pagination, setPagination] = useState({});
+  const getList = async (params?: ComObject) => {
+    props.dispatch({
+      type: 'global/getNoticeList',
+      params: {
+        first_sort: 1,
+        lang: localStorage.getItem('umi_locale') == 'zh_CN' ? 1 : 2,
+        status: 1,
+        size: 15,
+        page: 1,
+        type: 1,
+        ...params,
+      },
+      callback: (res: ComObject) => {
+        setPagination(res.pagination);
+      },
+    });
+  };
+  const handlePage = (page: number) => {
+    getList({ page });
+  };
+  const renderChildren = (item: ComObject) => {
+    return (
+      <li key={item.id}>
+        <NavLink to={`/noticeDetail/${item.id}`}>
+          {item.title}
+          &nbsp; &nbsp;
+          <span className={styles.date}>
+            ({dayjs(item.updated_at).local().format('YYYY/MM/DD HH:mm:ss')})
+          </span>
+        </NavLink>
+      </li>
+    );
+  };
+  useEffect(() => {
+    getList();
+  }, []);
+  return (
+    <div className={styles.pcNoticeCenter}>
+      <ComPcList
+        title={intl.formatMessage({ id: 'NOTICE_TITLE' })}
+        loading={loading}
+        list={noticeList}
+        pagination={pagination}
+        handlePage={handlePage}
+        renderChildren={renderChildren}
+      />
+    </div>
+  );
+}
+const mapStateToProps = (state: ComObject) => {
+  const {
+    global: { noticeList },
+    loading: { effects },
+  } = state;
+  return {
+    noticeList,
+    loading: effects['global/getNoticeList'],
+  };
+};
+
+export default connect(mapStateToProps)(Notice);

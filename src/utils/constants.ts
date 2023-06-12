@@ -1,5 +1,8 @@
 import { getIntl, getLocale } from 'umi';
 const intl = getIntl(getLocale());
+
+export const isMobile = document.body.clientWidth <= 768;
+
 //NFT icons
 export const NTF_GRID_DATA: Array<any> = [
   [
@@ -269,8 +272,17 @@ export const navs = [
     type: 1,
   },
   {
-    href: '/notice',
+    href: isMobile
+      ? `/noticeCenter/list?language=${localStorage.getItem('umi_locale')}`
+      : '/notice',
     label: intl.formatMessage({ id: 'TOP_NAV_ANNOUNCEMENT' }),
+    type: 1,
+  },
+  {
+    href: isMobile
+      ? `/helpCenter/list?language=${localStorage.getItem('umi_locale')}`
+      : '/pcHelpCenter',
+    label: intl.formatMessage({ id: 'HELP_CENTER' }),
     type: 1,
   },
   {
@@ -325,5 +337,3 @@ export const metaverseBtnMap = [
     href: 'https://aplink-sh.oss-cn-shanghai.aliyuncs.com/metaverse/APLink_Meta.apk',
   },
 ];
-
-export const isMobile = document.body.clientWidth <= 768;

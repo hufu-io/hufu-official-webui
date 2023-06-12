@@ -5,27 +5,28 @@ import { langMap, navs } from '@/utils/constants';
 import MobileMenu from './components/mobileMenu';
 import ChangeLang from './components/changeLang';
 import styles from './index.m.less';
-
+import { getComClassName } from '@/utils/fn';
 function Header(props: any) {
+  const { className } = props;
   const [isShow, setIsShow] = useState(false);
-
+  const comClassName = getComClassName(styles.headerBox, className);
   //切换语言
   const languageChange = (item: any) => {
     const { key } = item;
     setLocale(key);
   };
   // 遮罩禁止滚动相关
-  const stopScroll = useCallback((event: any) => {
-    event.preventDefault();
-  }, []);
-  const handleScroll = (flag: boolean) => {
-    const body = document.body;
-    if (flag) {
-      body.addEventListener('touchmove', stopScroll, { passive: false });
-    } else {
-      body.removeEventListener('touchmove', stopScroll);
-    }
-  };
+  // const stopScroll = useCallback((event: any) => {
+  //   event.preventDefault();
+  // }, []);
+  // const handleScroll = (flag: boolean) => {
+  //   const body = document.body;
+  //   if (flag) {
+  //     body.addEventListener('touchmove', stopScroll, { passive: false });
+  //   } else {
+  //     body.removeEventListener('touchmove', stopScroll);
+  //   }
+  // };
   //app带参数进入官网
   const resetLang = () => {
     if (props.location.query.language) {
@@ -41,11 +42,11 @@ function Header(props: any) {
     // app进入页面时的语言判断
     resetLang();
   }, []);
-  useEffect(() => {
-    handleScroll(isShow);
-  }, [isShow]);
+  // useEffect(() => {
+  //   handleScroll(isShow);
+  // }, [isShow]);
   return (
-    <div className={styles.headerBox}>
+    <div className={comClassName}>
       <header className={`${styles.header_my} ${styles.wrapper}`}>
         <div className={styles.inner}>
           <Logo
@@ -60,7 +61,8 @@ function Header(props: any) {
             style={{ width: isShow ? '15px' : '17px' }}
             className={styles.h5_menu_btn}
             onClick={() => {
-              setIsShow(!isShow), handleScroll(!isShow);
+              setIsShow(!isShow);
+              // handleScroll(!isShow);
             }}
           />
 

@@ -71,6 +71,16 @@ export default [
         path: '/noticeDetail/:id',
         component: '@/pages/noticeDetail/index',
       },
+      {
+        exact: true,
+        path: 'pcHelpCenter',
+        component: '@/pages/pcHelpCenter/index',
+      },
+      {
+        exact: true,
+        path: '/pcHelpCenterDetail/:id',
+        component: '@/pages/pcHelpCenterDetail/index',
+      },
       { exact: true, path: 'metaverse', component: '@/pages/metaverse/index' },
       { path: '*', redirect: '/home' },
     ],

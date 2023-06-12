@@ -12,7 +12,7 @@
     "prettier": "prettier --write '**/*.{js,jsx,tsx,ts,less,md,json}'",
     "test": "umi-test",
     "test:coverage": "umi-test --coverage",
-    "serve": "serve ./dist",
+    "server": "serve ./dist",
     "preprod-build": "yarn i18n-download",
     "prei18n-download": "yarn i18n-clean",
     "i18n-download": "lokalise2 --config config.yml file download --format json --unzip-to ./src/locales/",

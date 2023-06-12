@@ -8,3 +8,8 @@ declare module '*.svg' {
   const url: string;
   export default url;
 }
+
+interface ComObject {
+  [key: string]: any;
+}
+type ComFn = (args?: any) => void;

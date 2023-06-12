@@ -26,8 +26,8 @@ function NoticeDetails(props: any) {
           {noticeDetail.first_sort == 2 ? null : (
             <p className={styles.datail_created}>
               {noticeDetail?.released_at
-                ? dayjs(formatUtcString(noticeDetail?.released_at))
-                    .add(8, 'hour')
+                ? dayjs(noticeDetail.updated_at)
+                    .local()
                     .format('YYYY/MM/DD HH:mm:ss')
                 : ''}
             </p>
