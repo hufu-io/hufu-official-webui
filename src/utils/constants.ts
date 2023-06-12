@@ -282,7 +282,7 @@ export const navs = [
     href: isMobile
       ? `/helpCenter/list?language=${localStorage.getItem('umi_locale')}`
       : '/pcHelpCenter',
-    label: intl.formatMessage({ id: 'HELP' }),
+    label: intl.formatMessage({ id: 'HELP_CENTER' }),
     type: 1,
   },
   {
