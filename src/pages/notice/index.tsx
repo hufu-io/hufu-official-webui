@@ -34,11 +34,7 @@ function Notice(props: ComObject) {
           {item.title}
           &nbsp; &nbsp;
           <span className={styles.date}>
-            (
-            {dayjs(item.released_at)
-              .add(8, 'hour')
-              .format('YYYY/MM/DD HH:mm:ss')}
-            )
+            ({dayjs(item.updated_at).local().format('YYYY/MM/DD HH:mm:ss')})
           </span>
         </NavLink>
       </li>
