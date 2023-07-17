@@ -9,7 +9,7 @@ function CodeWallet(props: any) {
   const intl = useIntl();
   const location: any = useLocation();
   const { language = 'en_US' } = location.query;
-  const idArr = process.env.isProd ? [56, 57] : [146, 145];
+  const idArr = process.env.isProd ? [57, 56] : [146, 145];
 
   const getDetail = async () => {
     getNoticeDetail({ id: language == 'en_US' ? idArr[0] : idArr[1] });
