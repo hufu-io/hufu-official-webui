@@ -56,6 +56,11 @@ export default [
         path: 'segregatedWitness',
         component: '@/pages/helpCenter/segregatedWitness/index',
       },
+      {
+        exact: true,
+        path: 'codeWallet',
+        component: '@/pages/helpCenter/codeWallet/index',
+      },
     ],
   },
   {

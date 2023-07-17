@@ -1,12 +1,9 @@
 import { useEffect, useState } from 'react';
 import { List } from 'antd';
 import { history, useIntl, setLocale, connect } from 'umi';
-import InfiniteScroll from 'react-infinite-scroll-component';
 import styles from './index.m.less';
 import dayjs from 'dayjs';
-import { formatUtcString } from '@/utils/fn';
-import ComEmpty from '@/components/ComEmpty';
-import ComLoading from '@/components/ComLoading';
+import ComScrollList from '@/components/ComScrollList';
 function HelpList(props: any) {
   const intl = useIntl();
   const { noticeList, loading } = props;
@@ -42,6 +39,23 @@ function HelpList(props: any) {
       console.log(error);
     }
   };
+  const renderChildren = (item: ComObject) => {
+    return (
+      <List.Item
+        key={item.id}
+        onClick={() => {
+          history.push(`/helpCenter/detail/${item.id}`);
+        }}
+      >
+        <List.Item.Meta
+          title={<a>{item.title}</a>}
+          description={dayjs(item.updated_at)
+            .local()
+            .format('YYYY/MM/DD HH:mm:ss')}
+        />
+      </List.Item>
+    );
+  };
   useEffect(() => {
     !props.location.query.language && setLocale('en_US');
     props.location.query.language && setLocale(props.location.query.language);
@@ -49,40 +63,15 @@ function HelpList(props: any) {
   }, []);
   return (
     <div className={styles.help_list_box}>
-      {noticeList.list.length > 0 ? (
-        <div className={styles.has_list_box}>
-          <InfiniteScroll
-            dataLength={noticeList.list.length}
-            next={getList}
-            hasMore={loadMoreFlag}
-            loader={false}
-            scrollThreshold={0.9}
-          >
-            <List
-              header={<div>{intl.formatMessage({ id: 'HELP_TITLE' })}</div>}
-              dataSource={noticeList.list}
-              renderItem={(item: any) => (
-                <List.Item
-                  key={item.id}
-                  onClick={() => {
-                    history.push(`/helpCenter/detail/${item.id}`);
-                  }}
-                >
-                  <List.Item.Meta
-                    title={<a>{item.title}</a>}
-                    description={dayjs(item.updated_at)
-                      .local()
-                      .format('YYYY/MM/DD HH:mm:ss')}
-                  />
-                </List.Item>
-              )}
-            />
-          </InfiniteScroll>
-        </div>
-      ) : !loading ? (
-        <ComEmpty msg={intl.formatMessage({ id: 'NOTICE_EMPTY_TEXT' })} />
-      ) : null}
-      {loading && <ComLoading />}
+      <ComScrollList
+        list={noticeList}
+        loading={loading}
+        next={getList}
+        hasMore={loadMoreFlag}
+        title={intl.formatMessage({ id: 'HELP_TITLE' })}
+        renderChildren={renderChildren}
+        emptyMsg={intl.formatMessage({ id: 'NOTICE_EMPTY_TEXT' })}
+      />
     </div>
   );
 }
