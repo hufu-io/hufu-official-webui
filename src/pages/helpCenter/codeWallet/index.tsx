@@ -24,6 +24,7 @@ function CodeWallet(props: any) {
         <ComLoading />
       ) : noticeDetail?.status == 1 ? (
         <div className={styles.has_detail}>
+          <p className={styles.datail_title}>{noticeDetail?.title}</p>
           <div
             dangerouslySetInnerHTML={{ __html: noticeDetail?.content }}
             className={styles.detail_content}
