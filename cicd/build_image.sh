@@ -11,6 +11,10 @@ fi
 
 docker pull $CI_APPLICATION_REPOSITORY:builder ||  (docker build -t $CI_APPLICATION_REPOSITORY:builder -f ./Dockerfile_base ..; docker push $CI_APPLICATION_REPOSITORY:builder)
 
+if [ ! -z $BUILD_BASE ];then
+    docker build -t $CI_APPLICATION_REPOSITORY:builder -f ./Dockerfile_base ..; docker push $CI_APPLICATION_REPOSITORY:builder
+fi
+
 docker build -t $CI_APPLICATION_REPOSITORY:$CI_APPLICATION_TAG \
   -t $CI_APPLICATION_REPOSITORY:$LATEST_TAG \
   -f Dockerfile .. || exit 1
