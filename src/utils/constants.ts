@@ -324,7 +324,7 @@ export const metaverseBtnMap = [
   {
     isAndroid: true,
     // area: intl.formatMessage({ id: 'COMAPPLINK_APP_DOWN_LINK_ONE' }),
-    href: 'https://aplink-prod.oss-ap-southeast-1.aliyuncs.com/metaverse/APLink_Meta.apk',
+    href: 'https://cdn.aplink.app/metaverse/APLink_Meta.apk',
   },
   // {
   //   isAndroid: true,
