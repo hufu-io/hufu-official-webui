@@ -61,6 +61,11 @@ export default [
         path: 'codeWallet',
         component: '@/pages/helpCenter/codeWallet/index',
       },
+      {
+        exact: true,
+        path: 'protocolEIP1559',
+        component: '@/pages/helpCenter/protocolEIP1559/index',
+      },
     ],
   },
   {
