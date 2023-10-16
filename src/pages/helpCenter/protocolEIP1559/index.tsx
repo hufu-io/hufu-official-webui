@@ -9,7 +9,7 @@ function ProtocolEIP1559(props: any) {
   const intl = useIntl();
   const location: any = useLocation();
   const { language = 'en_US' } = location.query;
-  const idArr = process.env.isProd ? [64, 65] : [64, 65];
+  const idArr = process.env.isProd ? [65, 64] : [65, 64];
 
   const getDetail = async () => {
     getNoticeDetail({ id: language == 'en_US' ? idArr[0] : idArr[1] });
