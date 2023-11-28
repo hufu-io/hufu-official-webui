@@ -47,7 +47,7 @@ function NoticeList(props: any) {
       >
         <List.Item.Meta
           title={<a>{item.title}</a>}
-          description={dayjs(item.updated_at)
+          description={dayjs(item.released_at)
             .local()
             .format('YYYY/MM/DD HH:mm:ss')}
         />
