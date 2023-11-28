@@ -26,7 +26,7 @@ function NoticeDetails(props: any) {
           {noticeDetail.first_sort == 2 ? null : (
             <p className={styles.datail_created}>
               {noticeDetail?.released_at
-                ? dayjs(noticeDetail.updated_at)
+                ? dayjs(noticeDetail.released_at)
                     .local()
                     .format('YYYY/MM/DD HH:mm:ss')
                 : ''}

@@ -8,11 +8,7 @@ import useObserver from '@/hooks/useObserver';
 
 function MainLaoyt(props: any) {
   const { isView } = useObserver({ target: '#showTag' });
-  useEffect(() => {
-    if (process.env.H5_BASE_URL == 'https://m-ap.ambt.art') {
-      const vConsole = new VConsole();
-    }
-  }, []);
+
   return (
     <div className={styles.body_box}>
       <Header className={`${isView ? styles.fixedTop : ''}`} />

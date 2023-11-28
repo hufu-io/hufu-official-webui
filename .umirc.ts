@@ -35,7 +35,7 @@ export default defineConfig({
   },
   proxy: {
     '/api': {
-      target: 'https://m-ap.ambt.art/',
+      target: 'https://m-ap.amaxtest.com/',
       changeOrigin: true,
       pathRewrite: { '^/api': '' },
     },
@@ -44,7 +44,7 @@ export default defineConfig({
   define: {
     'process.env.H5_BASE_URL': isProduct
       ? 'https://m.aplink.app'
-      : 'https://m-ap.ambt.art',
+      : 'https://m-ap.amaxtest.com',
     'process.env.isProd': isProduct,
   },
   routes: [...routes],
