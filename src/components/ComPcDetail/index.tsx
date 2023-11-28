@@ -18,7 +18,7 @@ function ComPcDetail(props: Props) {
           <h1 className={styles.datail_title}>{data.title}</h1>
           <p className={styles.datail_created}>
             {data.released_at
-              ? dayjs(data.updated_at).local().format('YYYY/MM/DD HH:mm:ss')
+              ? dayjs(data.released_at).local().format('YYYY/MM/DD HH:mm:ss')
               : ''}
           </p>
           <div
