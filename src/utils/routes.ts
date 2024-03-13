@@ -63,6 +63,11 @@ export default [
       },
       {
         exact: true,
+        path: 'tronDetail',
+        component: '@/pages/helpCenter/tronDetail/index',
+      },
+      {
+        exact: true,
         path: 'protocolEIP1559',
         component: '@/pages/helpCenter/protocolEIP1559/index',
       },
