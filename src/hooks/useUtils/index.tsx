@@ -1,5 +1,5 @@
+import { initLocaleLanguage } from '@/utils/fn';
 import { useEffect, useState } from 'react';
-import { getLocale } from 'umi';
 
 const useUtils = () => {
   const [isMobile, setIsMobile] = useState(false);
@@ -23,7 +23,7 @@ const useUtils = () => {
   };
   return {
     isMobile,
-    language: getLocale(),
+    language: initLocaleLanguage(),
   };
 };
 export default useUtils;

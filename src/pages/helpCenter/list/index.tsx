@@ -1,9 +1,9 @@
-import { useEffect, useState } from 'react';
-import { List } from 'antd';
-import { history, useIntl, setLocale, connect } from 'umi';
-import styles from './index.m.less';
-import dayjs from 'dayjs';
 import ComScrollList from '@/components/ComScrollList';
+import { List } from 'antd';
+import dayjs from 'dayjs';
+import { useEffect, useState } from 'react';
+import { connect, history, setLocale, useIntl } from 'umi';
+import styles from './index.m.less';
 function HelpList(props: any) {
   const intl = useIntl();
   const { noticeList, loading } = props;
