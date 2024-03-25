@@ -1,5 +1,6 @@
-import { useEffect, useState } from 'react';
 import ComLoading from '@/components/ComLoading';
+import { isZh } from '@/utils/fn';
+import { useEffect } from 'react';
 
 //url /noticeCenter/userAgreement
 
@@ -13,7 +14,7 @@ function UserAgreement(props: any) {
   const goPage = () => {
     const idArr = process.env.isProd ? [45, 46] : [111, 112];
     history.push(
-      `/noticeCenter/details/${language == 'zh_CN' ? idArr[0] : idArr[1]}`,
+      `/noticeCenter/details/${isZh(language) ? idArr[0] : idArr[1]}`,
     );
   };
   useEffect(() => {

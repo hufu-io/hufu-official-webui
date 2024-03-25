@@ -1,12 +1,13 @@
-import './index.less';
-import DappSwiper from './components/dappSwiper';
+import NoticeSwiper from '@/components/business/NoticeSwiper';
+import { isZh } from '@/utils/fn';
+import { useEffect, useState } from 'react';
+import { connect, getLocale, useIntl } from 'umi';
 import AppNav from './components/appNav';
+import DappSwiper from './components/dappSwiper';
+import DownLink from './components/downLink';
 import NftGrid from './components/nftGrid';
 import UserMap from './components/userMap';
-import NoticeSwiper from '@/components/business/NoticeSwiper';
-import DownLink from './components/downLink';
-import { useIntl, connect } from 'umi';
-import { useState, useEffect } from 'react';
+import './index.less';
 
 function Home(props: any) {
   const { homeNoticeList } = props;
@@ -16,7 +17,7 @@ function Home(props: any) {
     props.dispatch({
       type: 'global/getHomeNoticeList',
       params: {
-        lang: localStorage.getItem('umi_locale') == 'zh_CN' ? 1 : 2,
+        lang: isZh(getLocale()) ? 1 : 2,
       },
     });
   };

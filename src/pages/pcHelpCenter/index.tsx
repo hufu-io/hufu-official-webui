@@ -1,7 +1,8 @@
-import { useIntl, NavLink, connect } from 'umi';
-import { useState, useEffect } from 'react';
-import dayjs from 'dayjs';
 import ComPcList from '@/components/ComPcList';
+import { isZh } from '@/utils/fn';
+import dayjs from 'dayjs';
+import { useEffect, useState } from 'react';
+import { NavLink, connect, getLocale, useIntl } from 'umi';
 import styles from './index.m.less';
 function Notice(props: ComObject) {
   const { noticeList, loading } = props;
@@ -12,7 +13,7 @@ function Notice(props: ComObject) {
       type: 'global/getNoticeList',
       params: {
         first_sort: 3,
-        lang: localStorage.getItem('umi_locale') == 'zh_CN' ? 1 : 2,
+        lang: isZh(getLocale()) ? 1 : 2,
         status: 1,
         size: 15,
         page: 1,

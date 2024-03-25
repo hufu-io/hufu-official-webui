@@ -1,11 +1,12 @@
-import styles from './index.m.less';
-import { useState, useEffect } from 'react';
-import { Row, Col } from 'antd';
-import { useIntl, NavLink, connect, getLocale } from 'umi';
-import ComAppLink from '@/components/business/ComAppLink';
-import { HOME_APP_INTRODUCE_TEXTS, metaverseBtnMap } from '@/utils/constants';
-import NoticeSwiper from '@/components/business/NoticeSwiper';
 import rightArrow from '@/assets/right-arrow.svg';
+import ComAppLink from '@/components/business/ComAppLink';
+import NoticeSwiper from '@/components/business/NoticeSwiper';
+import { HOME_APP_INTRODUCE_TEXTS, metaverseBtnMap } from '@/utils/constants';
+import { isZh } from '@/utils/fn';
+import { Col, Row } from 'antd';
+import { useEffect, useState } from 'react';
+import { NavLink, connect, getLocale, useIntl } from 'umi';
+import styles from './index.m.less';
 function Metaverse(props: any) {
   const { homeNoticeList } = props;
   const intl = useIntl();
@@ -14,7 +15,7 @@ function Metaverse(props: any) {
     props.dispatch({
       type: 'global/getHomeNoticeList',
       params: {
-        lang: getLocale() == 'zh_CN' ? 1 : 2,
+        lang: isZh(getLocale()) ? 1 : 2,
       },
     });
   };

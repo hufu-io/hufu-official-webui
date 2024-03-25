@@ -1,18 +1,17 @@
 import ComEmpty from '@/components/ComEmpty';
 import ComLoading from '@/components/ComLoading';
-import useUtils from '@/hooks/useUtils';
+import { isZh } from '@/utils/fn';
 import { useEffect } from 'react';
-import { connect, useIntl } from 'umi';
+import { connect, getLocale, useIntl } from 'umi';
 import styles from './index.m.less';
 
 function CodeWallet(props: any) {
   const { getNoticeDetail, noticeDetail, loading } = props;
   const intl = useIntl();
-  const { language } = useUtils();
   const idArr = process.env.isProd ? [57, 56] : [146, 145];
 
   const getDetail = async () => {
-    getNoticeDetail({ id: language == 'en_US' ? idArr[0] : idArr[1] });
+    getNoticeDetail({ id: !isZh(getLocale()) ? idArr[0] : idArr[1] });
   };
   useEffect(() => {
     getDetail();
