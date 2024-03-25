@@ -58,8 +58,15 @@ function HelpList(props: any) {
     );
   };
   useEffect(() => {
-    !props.location.query.language && setLocale('en_US');
-    props.location.query.language && setLocale(props.location.query.language);
+    if (props.location.query.language) {
+      const language = isZh(props.location.query.language)
+        ? 'zh_CN'
+        : props.location.query.language;
+      setLocale(language);
+    } else {
+      setLocale('en_US');
+    }
+
     getList();
   }, []);
   return (
