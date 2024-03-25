@@ -1,14 +1,14 @@
-import { useState, useEffect } from 'react';
-import { useIntl, connect, useLocation } from 'umi';
 import ComEmpty from '@/components/ComEmpty';
 import ComLoading from '@/components/ComLoading';
+import useUtils from '@/hooks/useUtils';
+import { useEffect } from 'react';
+import { connect, useIntl } from 'umi';
 import styles from './index.m.less';
 
 function CodeWallet(props: any) {
   const { getNoticeDetail, noticeDetail, loading } = props;
   const intl = useIntl();
-  const location: any = useLocation();
-  const { language = 'en_US' } = location.query;
+  const { language } = useUtils();
   const idArr = process.env.isProd ? [57, 56] : [146, 145];
 
   const getDetail = async () => {

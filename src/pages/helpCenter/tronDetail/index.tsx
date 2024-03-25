@@ -1,19 +1,22 @@
 import ComEmpty from '@/components/ComEmpty';
 import ComLoading from '@/components/ComLoading';
+import useUtils from '@/hooks/useUtils';
 import { useEffect } from 'react';
-import { connect, useIntl, useLocation } from 'umi';
+import { connect, useIntl } from 'umi';
 import styles from './index.m.less';
 
 function TronDetail(props: any) {
   const { getNoticeDetail, noticeDetail, loading } = props;
   const intl = useIntl();
-  const location: any = useLocation();
-  const { language = 'en_US' } = location.query;
+  const { language } = useUtils();
   const idArr = process.env.isProd ? [71, 70] : [155, 154];
 
   const getDetail = async () => {
-    getNoticeDetail({ id: language == 'en_US' ? idArr[0] : idArr[1] });
+    getNoticeDetail({
+      id: language == 'en_US' ? idArr[0] : idArr[1],
+    });
   };
+
   useEffect(() => {
     getDetail();
   }, []);

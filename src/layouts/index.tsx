@@ -1,10 +1,8 @@
-import { useEffect } from 'react';
-import Header from '@/components/Header';
 import Footer from '@/components/Footer';
-import VConsole from 'vconsole';
+import Header from '@/components/Header';
+import useObserver from '@/hooks/useObserver';
 import 'antd/dist/antd.css';
 import styles from './index.m.less';
-import useObserver from '@/hooks/useObserver';
 
 function MainLaoyt(props: any) {
   const { isView } = useObserver({ target: '#showTag' });

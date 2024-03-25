@@ -1,6 +1,6 @@
 import dayjs from 'dayjs';
 import utc from 'dayjs/plugin/utc';
-import { getLocale, setLocale } from 'umi';
+import { getLocale } from 'umi';
 
 dayjs.extend(utc);
 const DATE_TIME_FORMAT = 'YYYY/MM/DD HH:mm:ss';
@@ -42,23 +42,18 @@ export const APLinkLang: string | undefined = (() => {
 export const defaultLangLists = [
   {
     label: 'all',
-    value: 'en-US',
+    value: 'en_US',
     key: '0',
   },
   {
     label: '中文',
-    value: 'zh-CN',
+    value: 'zh_CN',
     key: '1',
   },
   {
     label: '英文',
-    value: 'en-US',
+    value: 'en_US',
     key: '2',
-  },
-  {
-    label: '老挝',
-    value: 'lao_u',
-    key: '3',
   },
 ];
 
@@ -79,6 +74,5 @@ export const getLangIndex = (lang: string) => {
 export const initLocaleLanguage = () => {
   let lan = APLinkLang ? APLinkLang : getLocale();
   const { lang } = getLangIndex(lan) ?? lan;
-  setLocale(lang);
-  return lan;
+  return lang;
 };

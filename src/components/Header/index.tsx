@@ -1,11 +1,11 @@
-import { useState, useEffect, useCallback } from 'react';
 import { ReactComponent as Logo } from '@/assets/pc-logo.svg';
-import { NavLink, setLocale, getLocale, history, withRouter } from 'umi';
 import { langMap, navs } from '@/utils/constants';
-import MobileMenu from './components/mobileMenu';
-import ChangeLang from './components/changeLang';
-import styles from './index.m.less';
 import { getComClassName } from '@/utils/fn';
+import { useEffect, useState } from 'react';
+import { NavLink, getLocale, history, setLocale, withRouter } from 'umi';
+import ChangeLang from './components/changeLang';
+import MobileMenu from './components/mobileMenu';
+import styles from './index.m.less';
 function Header(props: any) {
   const { className } = props;
   const [isShow, setIsShow] = useState(false);
