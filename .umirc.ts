@@ -23,11 +23,13 @@ const metaArr = isProduct
 export default defineConfig({
   favicon: '/16_q.png',
   title: 'APLink',
-  externals: { vconsole: 'VConsole' },
-  headScripts: [
-    'https://cdn.bootcdn.net/ajax/libs/vConsole/3.15.1/vconsole.min.js',
-    'new window.VConsole();',
-  ],
+  externals: isProduct ? {} : { vconsole: 'VConsole' },
+  headScripts: isProduct
+    ? []
+    : [
+        'https://cdn.bootcdn.net/ajax/libs/vConsole/3.15.1/vconsole.min.js',
+        'new window.VConsole();',
+      ],
   nodeModulesTransform: {
     type: 'none',
   },

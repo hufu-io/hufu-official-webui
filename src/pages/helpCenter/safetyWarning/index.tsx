@@ -1,5 +1,6 @@
-import { useEffect, useState } from 'react';
 import ComLoading from '@/components/ComLoading';
+import { isZh } from '@/utils/fn';
+import { useEffect } from 'react';
 import styles from './index.m.less';
 
 //url /helpCenter/safetyWarning
@@ -14,9 +15,7 @@ function SafetyWarning(props: any) {
 
   const goPage = () => {
     const idArr = process.env.isProd ? [42, 43] : [109, 110];
-    history.push(
-      `/helpCenter/detail/${language == 'zh_CN' ? idArr[0] : idArr[1]}`,
-    );
+    history.push(`/helpCenter/detail/${isZh(language) ? idArr[0] : idArr[1]}`);
   };
   useEffect(() => {
     goPage();

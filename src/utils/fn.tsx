@@ -76,3 +76,6 @@ export const initLocaleLanguage = () => {
   const { lang } = getLangIndex(lan) ?? lan;
   return lang;
 };
+export const isZh = (lang: string) => {
+  return /^zh\w?/.test(lang);
+};

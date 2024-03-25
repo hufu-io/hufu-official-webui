@@ -1,4 +1,5 @@
 import ComScrollList from '@/components/ComScrollList';
+import { isZh } from '@/utils/fn';
 import { List } from 'antd';
 import dayjs from 'dayjs';
 import { useEffect, useState } from 'react';
@@ -23,7 +24,7 @@ function HelpList(props: any) {
         type: 'global/getNoticeList',
         params: {
           first_sort: 3,
-          lang: props.location.query.language == 'zh_CN' ? 1 : 2,
+          lang: isZh(props.location.query.language) ? 1 : 2,
           status: 1,
           size: 15,
           page: pageNum,
@@ -57,8 +58,15 @@ function HelpList(props: any) {
     );
   };
   useEffect(() => {
-    !props.location.query.language && setLocale('en_US');
-    props.location.query.language && setLocale(props.location.query.language);
+    if (props.location.query.language) {
+      const language = isZh(props.location.query.language)
+        ? 'zh_CN'
+        : props.location.query.language;
+      setLocale(language);
+    } else {
+      setLocale('en_US');
+    }
+
     getList();
   }, []);
   return (

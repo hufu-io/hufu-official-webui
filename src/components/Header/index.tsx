@@ -1,6 +1,6 @@
 import { ReactComponent as Logo } from '@/assets/pc-logo.svg';
 import { langMap, navs } from '@/utils/constants';
-import { getComClassName } from '@/utils/fn';
+import { getComClassName, isZh } from '@/utils/fn';
 import { useEffect, useState } from 'react';
 import { NavLink, getLocale, history, setLocale, withRouter } from 'umi';
 import ChangeLang from './components/changeLang';
@@ -30,7 +30,10 @@ function Header(props: any) {
   //app带参数进入官网
   const resetLang = () => {
     if (props.location.query.language) {
-      setLocale(props.location.query.language, false);
+      const language = isZh(props.location.query.language)
+        ? 'zh_CN'
+        : props.location.query.language;
+      setLocale(language, false);
       props.history.push('/home');
     }
   };
