@@ -1,11 +1,15 @@
+import ChromeSrc from '@/assets/chrome.svg';
 import { ReactComponent as Copy } from '@/assets/copy.svg';
-import styles from './index.m.less';
-import { message } from 'antd';
-import { useIntl } from 'umi';
-import { useState, useEffect } from 'react';
-import copy from 'copy-to-clipboard';
-import Item from './components/item';
 import useUtils from '@/hooks/useUtils';
+import { message } from 'antd';
+import copy from 'copy-to-clipboard';
+import { useEffect, useState } from 'react';
+import { useIntl } from 'umi';
+import Item from './components/item';
+import styles from './index.m.less';
+const downLink =
+  'https://chromewebstore.google.com/detail/armadillo/ahkbnfljhaifiikpkhnkeobchonbpjpb?hl=zh-CN&utm_source=ext_sidebar';
+
 function ComAppLink(props: any) {
   const { btns, isMeta } = props;
   const [androidFlag, setAndroidFlag] = useState(false);
@@ -41,7 +45,17 @@ function ComAppLink(props: any) {
             />
           );
         })}
+        {!isMobile && (
+          <a className={styles.chrome} href={downLink} target={'_blank'}>
+            <img src={ChromeSrc} className={styles.chromeImage} />
+            <div className={styles.content}>
+              <div className={styles.title}>Downlonad</div>
+              <div className={styles.des}>Chrome extension</div>
+            </div>
+          </a>
+        )}
       </div>
+
       <div className={styles.tip} style={{ display: isMobile ? '' : 'none' }}>
         <div>{intl.formatMessage({ id: 'COMAPPLINK_BTNS_TIP' })}</div>
         {/* 官网链接 */}
