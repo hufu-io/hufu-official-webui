@@ -1,4 +1,5 @@
 import axios from 'axios';
+import { getLocale } from 'umi';
 
 const fetch = axios.create({
   baseURL: process.env.H5_BASE_URL,
@@ -8,6 +9,7 @@ const fetch = axios.create({
 // 添加请求拦截器
 fetch.interceptors.request.use(
   (config: any) => {
+    config.headers['lang'] = getLocale();
     return config;
   },
   (error) =>
