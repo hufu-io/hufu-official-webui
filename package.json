@@ -6,8 +6,8 @@
   "scripts": {
     "start": "umi dev",
     "build": "umi build",
-    "dev-build": "cross-env DEPLOY_ENV=dev UMI_UI=none SENTRY_ENV=testing umi build",
-    "prod-build": "cross-env DEPLOY_ENV=prod UMI_UI=none SENTRY_ENV=prod umi build",
+    "build:dev": "cross-env DEPLOY_ENV=dev UMI_UI=none SENTRY_ENV=testing umi build",
+    "build:prod": "cross-env DEPLOY_ENV=prod UMI_UI=none SENTRY_ENV=prod umi build",
     "postinstall": "umi generate tmp",
     "prettier": "prettier --write '**/*.{js,jsx,tsx,ts,less,md,json}'",
     "test": "umi-test",
