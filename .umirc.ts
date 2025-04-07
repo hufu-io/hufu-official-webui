@@ -41,7 +41,7 @@ export default defineConfig({
   },
   proxy: {
     '/api': {
-      target: 'https://m-ap.amaxtest.com/',
+      target: 'https://t.hufu.io/',
       changeOrigin: true,
       pathRewrite: { '^/api': '' },
     },
@@ -49,8 +49,8 @@ export default defineConfig({
 
   define: {
     'process.env.H5_BASE_URL': isProduct
-      ? 'https://m.aplink.app'
-      : 'https://m-ap.amaxtest.com',
+      ? 'https://app.hufu.io'
+      : 'https://tapp.hufu.io',
     'process.env.isProd': isProduct,
   },
   routes: [...routes],
