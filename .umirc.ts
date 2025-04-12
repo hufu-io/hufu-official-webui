@@ -23,7 +23,7 @@ const metaArr = isProduct
 export default defineConfig({
   favicon: '/16_q.png',
   title: 'APLink',
-  externals: isProduct ? {} : { vconsole: 'VConsole' },
+  externals: isProduct ? {} : {},
   headScripts: isProduct
     ? []
     : [
