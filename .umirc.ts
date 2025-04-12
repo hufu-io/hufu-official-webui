@@ -27,8 +27,8 @@ export default defineConfig({
   headScripts: isProduct
     ? []
     : [
-        'https://cdn.bootcdn.net/ajax/libs/vConsole/3.15.1/vconsole.min.js',
-        'new window.VConsole();',
+        // 'https://cdn.bootcdn.net/ajax/libs/vConsole/3.15.1/vconsole.min.js',
+        // 'new window.VConsole();',
       ],
   nodeModulesTransform: {
     type: 'none',
