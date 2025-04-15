@@ -83,7 +83,7 @@ export default function IndexPage() {
                             <CardBody className='flex flex-col justify-center  items-center px-[42px]'>
                                 <p className='font-bold text-[32px]'>{t('lk13')}<span
                                     className='text-[#0077EB]'>{t('lk14')}</span></p>
-                                <p className='text-justify mt-[36px] text-[18px]'>
+                                <p className='text-justify mt-[36px] text-[18px] leading-[32px]'>
                                     {t('lk15')}
                                 </p>
                             </CardBody>
@@ -95,7 +95,7 @@ export default function IndexPage() {
                             <CardBody className='flex flex-col justify-center  items-center px-[42px]'>
                                 <p className='font-bold text-[32px]'><span className='text-[#0077EB]'>{t('lk16')}</span>Web3
                                 </p>
-                                <p className='text-justify mt-[36px] text-[18px]'>
+                                <p className='text-justify mt-[36px] text-[18px] leading-[32px]'>
                                     {t('lk17')}
                                 </p>
                             </CardBody>
@@ -108,7 +108,7 @@ export default function IndexPage() {
                             <CardBody className='flex flex-col justify-center  items-center px-[42px]'>
                                 <p className='font-bold text-[32px]'><span className='text-[#0077EB]'>{t('lk18')}</span>Web3
                                 </p>
-                                <p className='text-justify mt-[36px] text-[18px]'>
+                                <p className='text-justify mt-[36px] text-[18px] leading-[32px]'>
                                     {t('lk19')}
                                 </p>
                             </CardBody>
