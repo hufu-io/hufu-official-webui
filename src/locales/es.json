@@ -1,0 +1,23 @@
+{
+  "lk1": "página delantera",
+  "lk2": "Preguntas frecuentes",
+  "lk3": "Abrazando el futuro de la Web3 y la IA",
+  "lk4": "Monedero multicadena + redes sociales + IA + Web3",
+  "lk5": "¿Por qué elegirnos?",
+  "lk6": "Gestión integral de activos multicadena",
+  "lk7": "Admite la gestión de activos entre cadenas y una conmutación de red sin interrupciones",
+  "lk8": "La vida en la cadena de bloques: un agente de IA lidera el camino",
+  "lk9": "Análisis y orientación instantáneos para simplificar cada paso de la Web3",
+  "lk10": "Nueva experiencia social en la cadena",
+  "lk11": "Chat cifrado de extremo a extremo,",
+  "lk12": "Crea tu círculo Web3 directamente en tu billetera",
+  "lk13": "Avanzado",
+  "lk14": "Mecanismo de seguridad",
+  "lk15": "HuFu Wallet adopta la arquitectura HD y genera claves privadas maestras y rutas de derivación basadas en los estándares BIP-32\/BIP-44 para lograr una gestión unificada de los activos entre cadenas y el aislamiento de la clave privada. Los mnemónicos se generan a través de PBKDF2 para garantizar la seguridad de la entropía y evitar el descifrado por fuerza bruta. La cuenta puede implementar un mecanismo de múltiples firmas para evitar fugas en un solo punto. La autenticación del usuario integra biometría y autenticación de dos factores, y protege la privacidad mediante la prueba de conocimiento cero. La firma de transacciones se realiza en un entorno sandbox para evitar ataques de canal lateral. Además, HuFu también tiene módulos integrados de auditoría de contratos inteligentes y detección de comportamiento anormal para monitorear las actividades en cadena en tiempo real para garantizar que los activos estén libres de preocupaciones.",
+  "lk16": "Empoderamiento social",
+  "lk17": "HuFu Wallet integra profundamente funciones sociales en su arquitectura descentralizada, haciendo pleno uso de las características de alto rendimiento y el sistema de cuentas de HuFu. Puede transferir activos directamente de punto a punto a través de DID socialmente compatible, reemplazando las complejas direcciones de clave pública tradicionales y simplificando el proceso de interacción. Al mismo tiempo, DAO y la gestión de la comunidad están estrechamente integrados en el marco distribuido. Los contratos inteligentes admiten la interoperabilidad entre cadenas y brindan herramientas de gobernanza en cadena para salas de chat y discusiones grupales, como votación, ejecución de propuestas y asignación de autoridad, para garantizar una gestión comunitaria eficiente y transparente.",
+  "lk18": "Impulsado por IA",
+  "lk19": "La combinación de AI Agent y la billetera Web3 es un paso clave para que la tecnología blockchain avance hacia la inteligencia y la inclusión. Basándose en la naturaleza descentralizada de blockchain y el poderoso poder computacional de la IA, esta fusión logra una combinación perfecta de gestión automatizada de activos, ejecución de transacciones entre cadenas y optimización de la estrategia DeFi. El análisis de datos en cadena en tiempo real, la prueba de conocimiento cero para garantizar la privacidad, los contratos inteligentes para impulsar operaciones fluidas y la personalización de estrategias permiten a los usuarios controlar fácilmente sus activos en un mundo descentralizado y disfrutar de eficiencia y libertad más allá de las finanzas tradicionales.",
+  "lk20": "Ecosistema",
+  "lk21": "Como infraestructura clave para que los usuarios accedan al ecosistema DeFi, HuFu Wallet está profundamente integrada con el protocolo DeFi y se basa en contratos inteligentes para impulsar una serie de funciones financieras complejas, que incluyen, entre otras, transacciones automatizadas, minería de liquidez, préstamos descentralizados y gestión de activos entre cadenas. Su valor principal radica en mejorar la accesibilidad, la seguridad y la eficiencia operativa de DeFi a través de la innovación tecnológica."
+}

@@ -1,5 +1,0 @@
-#!/bin/bash
-
-# export CI_APPLICATION_REPOSITORY=${CI_REGISTRY}/${REGISTRY_NAMESPACE}/${RELEASE_NAME}
-
-helmfile apply

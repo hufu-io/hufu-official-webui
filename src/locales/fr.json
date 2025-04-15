@@ -1,0 +1,23 @@
+{
+  "lk1": "première page",
+  "lk2": "Questions fréquemment posées",
+  "lk3": "Adopter l'avenir du Web3 et de l'IA",
+  "lk4": "Portefeuille multi-chaînes + social + IA + Web3",
+  "lk5": "Pourquoi nous choisir",
+  "lk6": "Gestion d'actifs multi-chaînes à guichet unique",
+  "lk7": "Prise en charge de la gestion des actifs inter-chaînes et de la commutation réseau transparente",
+  "lk8": "La vie sur la blockchain, l'agent IA ouvre la voie",
+  "lk9": "Analyse et conseils instantanés pour simplifier chaque étape du Web3",
+  "lk10": "Nouvelle expérience sociale sur la chaîne",
+  "lk11": "Chat crypté de bout en bout,",
+  "lk12": "Créez votre cercle Web3 directement dans votre portefeuille",
+  "lk13": "Avancé",
+  "lk14": "Mécanisme de sécurité",
+  "lk15": "Le portefeuille HuFu adopte une architecture HD et génère des clés privées principales et des chemins de dérivation basés sur les normes BIP-32\/BIP-44 pour obtenir une gestion unifiée des actifs inter-chaînes et l'isolation des clés privées. Les mnémoniques sont générés via PBKDF2 pour assurer la sécurité de l'entropie et empêcher le craquage par force brute. Le compte peut mettre en œuvre un mécanisme multi-signature pour éviter les fuites en un seul point. L'authentification des utilisateurs intègre la biométrie et l'authentification à deux facteurs et protège la confidentialité grâce à une preuve à connaissance nulle. La signature des transactions est effectuée dans un environnement sandbox pour empêcher les attaques par canal auxiliaire. De plus, HuFu dispose également de modules intégrés d'audit de contrats intelligents et de détection de comportements anormaux pour surveiller les activités en chaîne en temps réel afin de garantir que les actifs sont sans souci.",
+  "lk16": "Autonomisation sociale",
+  "lk17": "Le portefeuille HuFu intègre profondément les fonctions sociales dans son architecture décentralisée, exploitant pleinement les caractéristiques hautes performances et le système de compte de HuFu. Il peut transférer directement des actifs point à point via un DID convivial, remplaçant les adresses de clés publiques complexes traditionnelles et simplifiant le processus d'interaction. Dans le même temps, la DAO et la gestion communautaire sont étroitement intégrées dans le cadre distribué. Les contrats intelligents prennent en charge l'interopérabilité inter-chaînes et fournissent des outils de gouvernance en chaîne pour les salles de discussion et les discussions de groupe, tels que le vote, l'exécution de propositions et l'attribution d'autorité, afin de garantir une gestion communautaire efficace et transparente.",
+  "lk18": "Alimenté par l'IA",
+  "lk19": "La combinaison de l'agent AI et du portefeuille Web3 est une étape clé pour que la technologie blockchain évolue vers l'intelligence et l'inclusivité. S'appuyant sur la nature décentralisée de la blockchain et sur la puissante puissance de calcul de l'IA, cette fusion réalise une combinaison parfaite de gestion automatisée des actifs, d'exécution de transactions inter-chaînes et d'optimisation de la stratégie DeFi. L'analyse des données en chaîne en temps réel, la preuve à connaissance nulle pour garantir la confidentialité, les contrats intelligents pour piloter des opérations transparentes et la personnalisation de la stratégie personnalisée permettent aux utilisateurs de contrôler facilement leurs actifs dans un monde décentralisé et de profiter d'une efficacité et d'une liberté au-delà de la finance traditionnelle.",
+  "lk20": "Écosystème",
+  "lk21": "En tant qu'infrastructure clé permettant aux utilisateurs d'accéder à l'écosystème DeFi, HuFu Wallet est profondément intégré au protocole DeFi et s'appuie sur des contrats intelligents pour piloter une série de fonctions financières complexes, y compris, mais sans s'y limiter, les transactions automatisées, l'extraction de liquidités, les prêts décentralisés et la gestion des actifs inter-chaînes. Sa valeur fondamentale réside dans l’amélioration de l’accessibilité, de la sécurité et de l’efficacité opérationnelle de la DeFi grâce à l’innovation technologique."
+}

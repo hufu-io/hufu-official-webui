@@ -1,0 +1,13 @@
+.item-info-wrapper {
+    width: 1280px;
+    position: -webkit-sticky;
+    position: sticky;
+    height: 80vh;
+    top: 10%;
+}
+
+.item-info-app {
+    gap: 10rem;
+    margin-bottom: unset;
+    grid-template-columns: repeat(2, 1fr);
+}
