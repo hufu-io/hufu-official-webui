@@ -15,13 +15,14 @@ import card_img_3 from "@/assets/card_img_3.webp";
 import {Button, Card, CardBody, Image} from "@heroui/react";
 
 export default function IndexPage() {
-    const { t } = useTranslation();
+    const { t,i18n } = useTranslation();
     return (
         <DefaultLayout>
             <div className="bg-[#FAFAFF] text-[#222222]">
                 <section className="h-[800px] flex flex-col justify-center relative w-full">
                     <div className='pl-[120px] w-[542px] z-10'>
-                        <h1 className='text-[58px] font-bold text-[#252B42]'>{t('lk3')}</h1>
+                        {i18n.language ==='en'?<h1 className='text-[58px] font-bold text-[#252B42]'><span className='text-[#2A79F9]'>H</span>ugging <span className='text-[#85DEFA]'>F</span>uture of Web3 & AI</h1>:<h1 className='text-[58px] font-bold text-[#252B42]'>{t('lk3')}</h1>}
+
                         <p className='text-[#737373] text-[20px] mt-[32px]'>{t('lk4')}</p>
                         <div className='flex items-center mt-[38px]'>
                             <Image src={icon_ios} height={24}></Image>
