@@ -116,7 +116,7 @@ export default function DefaultLayout({
             </a>
           </div>
           <p className="text-[18px] mt-[32px]">
-            © 2024 FullOn All Rights Reserved.
+            © 2025 Hufu Wallet All Rights Reserved.
           </p>
         </footer>
       )}
