@@ -1,7 +1,7 @@
 export type SiteConfig = typeof siteConfig;
 
 export const siteConfig = {
-  name: "fullon",
+  name: "HuFu",
   description: "The ultra-scalable & interoperable L1 blockchain.",
   developerLinks: {
     github: "https://github.com/fullon-labs",
@@ -30,19 +30,5 @@ export const siteConfig = {
     whatsapp: "",
     instagram: "",
     twitter: "https://twitter.com/fullonlabs",
-  },
-  partners: {
-    starnest: "https://starnest.app/",
-    cga: "https://cga.gg",
-    doo: "https://doo.com",
-    aboutcap: "https://www.aboutcap.com",
-    perper: "https://perper.net/",
-    crewai: "https://www.crewai.com/",
-    solsea: "https://solsea.io/",
-  },
-  cdnImg: {
-    homeCenter: "https://cdn.flon.network/images/official/home_one.svg",
-    mpHomeBg: "https://cdn.flon.network/images/official/mp_home_bg.svg",
-    bgOne: "https://cdn.flon.network/images/official/bg_one.svg",
-  },
+  }
 };

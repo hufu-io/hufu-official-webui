@@ -16,7 +16,7 @@ import {
 import { useState } from "react";
 import { useTranslation } from "react-i18next";
 
-import logo from "@/assets/logo.svg";
+import logo from "@/assets/logo.png";
 import icon_language from "@/assets/icon_language.svg";
 import icon_arrow_down from "@/assets/icon_arrow_down.svg";
 import { StorageHelper } from "@/utils/storage";
@@ -54,7 +54,7 @@ export const Navbar = () => {
             color="foreground"
             href="/"
           >
-            <Image className="rounded-none" height={42} src={logo} />
+            <Image className="rounded-none" height={36} src={logo} />
           </Link>
         </NavbarBrand>
       </NavbarContent>
