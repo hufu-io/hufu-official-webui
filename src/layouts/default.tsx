@@ -22,8 +22,8 @@ export default function DefaultLayout({
       {newIsDesktop ? <Navbar /> : <NavbarM />}
       <main className='pt-[60px]'>{children}</main>
       {newIsDesktop ? (
-        <footer className="w-full flex items-center justify-between h-[146px] px-[80px]" style={{background:'linear-gradient(90.00deg, rgb(34, 34, 34),rgb(102, 102, 102) 100%)'}}>
-            <p className="text-[20px] text-white">© 2024 FullOn All Rights Reserved.</p>
+        <footer className="w-full flex items-center justify-between h-[100px] px-[80px]" style={{background:'linear-gradient(90.00deg, rgb(34, 34, 34),rgb(102, 102, 102) 100%)'}}>
+            <p className="text-[14px] text-white">© 2024 HuFu Wallet All Rights Reserved.</p>
             <div className="flex justify-end items-center">
               <a
                 className="flex"

@@ -39,16 +39,16 @@ export default function IndexPage() {
 
 
                 </section>
-                <section className="bg-[#F3F3FC] flex flex-col items-center relative w-full pt-[120px]">
-                    <p className='text-[60px] font-medium mb-[80px]'>{t('lk5')}</p>
+                <section className="bg-[#F3F3FC] flex flex-col items-center relative w-full pt-[80px]">
+                    <p className='text-[42px] font-medium mb-[60px]'>{t('lk5')}</p>
                     <div>
 
                     </div>
                     <div className='item-info-wrapper'>
                         <div className='item-info-app relative flex flex-col justify-center'>
                             <div className='absolute z-20 text-white pl-[150px] w-[600px]'>
-                                <p className='text-[44px] font-bold'>{t('lk6')}</p>
-                                <p className='text-[24px] mt-[24px]'>{t('lk7')}</p>
+                                <p className='text-[38px] font-bold'>{t('lk6')}</p>
+                                <p className='text-[20px] mt-[24px]'>{t('lk7')}</p>
                             </div>
                             <Image src={card_img_1} className='w-full'></Image>
                         </div>
@@ -57,8 +57,8 @@ export default function IndexPage() {
                     <div className='item-info-wrapper'>
                         <div className='item-info-app relative flex flex-col justify-center'>
                             <div className='absolute z-20 text-white pl-[150px]  w-[600px]'>
-                                <p className='text-[44px] font-bold'>{t('lk8')}</p>
-                                <p className='text-[24px] mt-[24px]'>{t('lk9')}</p>
+                                <p className='text-[38px] font-bold'>{t('lk8')}</p>
+                                <p className='text-[20px] mt-[24px]'>{t('lk9')}</p>
                             </div>
                             <Image src={card_img_2} className='w-full'></Image>
                         </div>
@@ -67,9 +67,9 @@ export default function IndexPage() {
                     <div className='item-info-wrapper'>
                         <div className='item-info-app relative flex flex-col justify-center'>
                             <div className='absolute z-20 text-white pl-[150px] w-[600px]'>
-                                <p className='text-[44px] font-bold'>{t('lk10')}</p>
-                                <p className='text-[24px] mt-[24px]'>{t('lk11')}</p>
-                                <p className='text-[24px] mt-[4px]'>{t('lk12')}</p>
+                                <p className='text-[38px] font-bold'>{t('lk10')}</p>
+                                <p className='text-[20px] mt-[24px]'>{t('lk11')}</p>
+                                <p className='text-[20px] mt-[4px]'>{t('lk12')}</p>
                             </div>
                             <Image src={card_img_3} className='w-full'></Image>
                         </div>
@@ -81,9 +81,9 @@ export default function IndexPage() {
                         <Image src={info_img_1}></Image>
                         <Card className='ml-[40px] h-[370px] w-[872px] bg-[#F4F4F7]'>
                             <CardBody className='flex flex-col justify-center  items-center px-[42px]'>
-                                <p className='font-bold text-[36px]'>{t('lk13')}<span
+                                <p className='font-bold text-[32px]'>{t('lk13')}<span
                                     className='text-[#0077EB]'>{t('lk14')}</span></p>
-                                <p className='text-justify mt-[48px] text-[20px]'>
+                                <p className='text-justify mt-[36px] text-[18px]'>
                                     {t('lk15')}
                                 </p>
                             </CardBody>
@@ -93,9 +93,9 @@ export default function IndexPage() {
 
                         <Card className='mr-[40px] h-[370px] w-[872px] bg-[#F4F4F7]'>
                             <CardBody className='flex flex-col justify-center  items-center px-[42px]'>
-                                <p className='font-bold text-[36px]'><span className='text-[#0077EB]'>{t('lk16')}</span>Web3
+                                <p className='font-bold text-[32px]'><span className='text-[#0077EB]'>{t('lk16')}</span>Web3
                                 </p>
-                                <p className='text-justify mt-[48px] text-[20px]'>
+                                <p className='text-justify mt-[36px] text-[18px]'>
                                     {t('lk17')}
                                 </p>
                             </CardBody>
@@ -106,18 +106,18 @@ export default function IndexPage() {
                         <Image src={info_img_3}></Image>
                         <Card className='ml-[40px] h-[370px] w-[872px] bg-[#F4F4F7]'>
                             <CardBody className='flex flex-col justify-center  items-center px-[42px]'>
-                                <p className='font-bold text-[36px]'><span className='text-[#0077EB]'>{t('lk18')}</span>Web3
+                                <p className='font-bold text-[32px]'><span className='text-[#0077EB]'>{t('lk18')}</span>Web3
                                 </p>
-                                <p className='text-justify mt-[48px] text-[20px]'>
+                                <p className='text-justify mt-[36px] text-[18px]'>
                                     {t('lk19')}
                                 </p>
                             </CardBody>
                         </Card>
                     </div>
                 </section>
-                <section className=" flex flex-col items-center relative w-full pt-[120px] pb-[80px]">
-                    <p className='text-[60px] font-medium'>{t('lk20')}</p>
-                    <div className='w-[1280px] text-justify text-[20px] mb-[40px] mt-[32px] text-[#666666]'>
+                <section className=" flex flex-col items-center relative w-full pt-[80px] pb-[80px]">
+                    <p className='text-[42px] font-medium'>{t('lk20')}</p>
+                    <div className='w-[1280px] text-justify text-[18px] mb-[40px] mt-[32px] text-[#666666]'>
                         {t('lk21')}
                     </div>
                     <Image src={ecology_img}></Image>

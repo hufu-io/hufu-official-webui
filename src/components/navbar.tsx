@@ -59,19 +59,16 @@ export const Navbar = () => {
         </NavbarBrand>
       </NavbarContent>
       <NavbarContent className="" justify="center">
-        <NavbarItem className="relative overflow-hidden cursor-pointer">
-          <div className="flex items-center">
-            {t("lk1")}
-          </div>
-        </NavbarItem>
-        <NavbarItem className="relative overflow-hidden cursor-pointer">
+
+
+      </NavbarContent>
+      <NavbarContent justify="end">
+        <NavbarItem className="relative overflow-hidden cursor-pointer mr-[48px]">
           <div className="flex items-center ml-[48px]">
             {t("lk2")}
           </div>
 
         </NavbarItem>
-      </NavbarContent>
-      <NavbarContent justify="end">
         <Dropdown
           classNames={{
             content: [
