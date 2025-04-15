@@ -46,7 +46,7 @@ export default function IndexPage() {
                     </div>
                     <div className='item-info-wrapper'>
                         <div className='item-info-app relative flex flex-col justify-center'>
-                            <div className='absolute z-20 text-white pl-[150px]'>
+                            <div className='absolute z-20 text-white pl-[150px] w-[600px]'>
                                 <p className='text-[44px] font-bold'>{t('lk6')}</p>
                                 <p className='text-[24px] mt-[24px]'>{t('lk7')}</p>
                             </div>
@@ -56,7 +56,7 @@ export default function IndexPage() {
                     </div>
                     <div className='item-info-wrapper'>
                         <div className='item-info-app relative flex flex-col justify-center'>
-                            <div className='absolute z-20 text-white pl-[150px]'>
+                            <div className='absolute z-20 text-white pl-[150px]  w-[600px]'>
                                 <p className='text-[44px] font-bold'>{t('lk8')}</p>
                                 <p className='text-[24px] mt-[24px]'>{t('lk9')}</p>
                             </div>
@@ -66,7 +66,7 @@ export default function IndexPage() {
                     </div>
                     <div className='item-info-wrapper'>
                         <div className='item-info-app relative flex flex-col justify-center'>
-                            <div className='absolute z-20 text-white pl-[150px]'>
+                            <div className='absolute z-20 text-white pl-[150px] w-[600px]'>
                                 <p className='text-[44px] font-bold'>{t('lk10')}</p>
                                 <p className='text-[24px] mt-[24px]'>{t('lk11')}</p>
                                 <p className='text-[24px] mt-[4px]'>{t('lk12')}</p>
