@@ -15,7 +15,6 @@ import icon_arrow_top from "@/assets/icon_arrow_top.svg";
 import icon_arrow_top_right from "@/assets/icon_arrow_top_right.svg";
 import { StorageHelper } from "@/utils/storage";
 import { siteConfig } from "@/config/site";
-import icon_forum from "@/assets/icon_forum.png";
 
 const languagesList = [
   { label: "en", value: "English" },
