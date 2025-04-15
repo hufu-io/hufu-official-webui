@@ -8,6 +8,7 @@
     "serve:uat": "vite --mode uat",
     "serve:prod": "vite --mode prod",
     "build:dev": "vite build --mode dev",
+    "build:test": "vite build --mode uat",
     "build:prod": "vite build --mode prod",
     "lint": "eslint -c .eslintrc.json ./src/**/**/*.{ts,tsx} --fix",
     "preview": "vite preview"
