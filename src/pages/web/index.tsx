@@ -21,7 +21,7 @@ export default function IndexPage() {
             <div className="bg-[#FAFAFF] text-[#222222]">
                 <section className="h-[800px] flex flex-col justify-center relative w-full">
                     <div className='pl-[120px] w-[542px] z-10'>
-                        {i18n.language ==='en'?<h1 className='text-[58px] font-bold text-[#252B42]'><span className='text-[#2A79F9]'>Hu</span>gging <span className='text-[#85DEFA]'>Fu</span>ture of Web3 & AI</h1>:<h1 className='text-[58px] font-bold text-[#252B42]'>{t('lk3')}</h1>}
+                        {i18n.language ==='en'?<h1 className='text-[58px] font-bold text-[#252B42]'><span className='text-[#2A79F9]'>Hü</span>gging <span className='text-[#85DEFA]'>Fü</span>ture of Web3 & AI</h1>:<h1 className='text-[58px] font-bold text-[#252B42]'>{t('lk3')}</h1>}
 
                         <p className='text-[#737373] text-[20px] mt-[32px]'>{t('lk4')}</p>
                         <div className='flex items-center mt-[38px]'>
