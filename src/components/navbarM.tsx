@@ -10,7 +10,7 @@ import { Image } from "@heroui/react";
 import { useState } from "react";
 import { useTranslation } from "react-i18next";
 
-import flon_logo from "@/assets/flon_logo.svg";
+import logo from "@/assets/logo.svg";
 import icon_arrow_top from "@/assets/icon_arrow_top.svg";
 import icon_arrow_top_right from "@/assets/icon_arrow_top_right.svg";
 import { StorageHelper } from "@/utils/storage";
@@ -57,7 +57,7 @@ export const NavbarM = () => {
             color="foreground"
             href="/"
           >
-            <Image className="rounded-none" height={28} src={flon_logo} />
+            <Image className="rounded-none" height={28} src={logo} />
           </Link>
         </NavbarBrand>
       </NavbarContent>
