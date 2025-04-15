@@ -28,9 +28,11 @@ export default function IndexPage() {
                             <Image src={icon_ios} height={24}></Image>
                             <Image src={icon_andriod} height={24} className='ml-4'></Image>
                             <Image src={icon_chrome} height={24} className='ml-4'></Image>
+                            <a href="https://cdn.hufu.io/app/hufu-latest.apk" download>
                             <Button color="primary"
                                     className='ml-6 text-[20px] w-[200px] h-[60px] bg-gradient-to-tr from-[#3E78FF] to-[#60A0FF]'
                                     radius="full" endContent={<Image src={icon_download} width={30}/>}>HuFu.apk</Button>
+                            </a>
                         </div>
 
                     </div>
