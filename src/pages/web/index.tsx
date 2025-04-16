@@ -13,6 +13,7 @@ import card_img_1 from "@/assets/card_img_1.webp";
 import card_img_2 from "@/assets/card_img_2.webp";
 import card_img_3 from "@/assets/card_img_3.webp";
 import {Button, Card, CardBody, Image} from "@heroui/react";
+import {siteConfig} from "@/config/site";
 
 export default function IndexPage() {
     const { t,i18n } = useTranslation();
@@ -20,7 +21,7 @@ export default function IndexPage() {
         <DefaultLayout>
             <div className="bg-[#FAFAFF] text-[#222222]">
                 <section className="h-[800px] flex flex-col justify-center relative w-full">
-                    <div className='pl-[120px] w-[542px] z-10'>
+                    <div className='pl-[120px] w-[542px] z-30'>
                         {i18n.language ==='en'?<h1 className='text-[58px] font-bold text-[#252B42]'><span className='text-[#2A79F9]'>Hü</span>gging <span className='text-[#85DEFA]'>Fü</span>ture of Web3 & AI</h1>:<h1 className='text-[58px] font-bold text-[#252B42]'>{t('lk3')}</h1>}
 
                         <p className='text-[#737373] text-[20px] mt-[32px]'>{t('lk4')}</p>
@@ -28,7 +29,7 @@ export default function IndexPage() {
                             <Image src={icon_ios} height={24}></Image>
                             <Image src={icon_andriod} height={24} className='ml-4'></Image>
                             <Image src={icon_chrome} height={24} className='ml-4'></Image>
-                            <a href="https://cdn.hufu.io/app/hufu-latest.apk" download>
+                            <a href={siteConfig.hufuApkLink} download>
                             <Button color="primary"
                                     className='ml-6 text-[20px] w-[200px] h-[60px] bg-gradient-to-tr from-[#3E78FF] to-[#60A0FF]'
                                     radius="full" endContent={<Image src={icon_download} width={30}/>}>HuFu.apk</Button>
@@ -36,7 +37,7 @@ export default function IndexPage() {
                         </div>
 
                     </div>
-                    <div className='absolute right-0 bottom-0'>
+                    <div className='absolute right-0 bottom-0 z-0'>
                         <Image src={bg_phone} width={1022} height={719}></Image>
                     </div>
 
