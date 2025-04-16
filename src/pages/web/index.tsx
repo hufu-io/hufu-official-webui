@@ -1,5 +1,5 @@
 import DefaultLayout from "@/layouts/default";
-import { useTranslation } from "react-i18next";
+import {useTranslation} from "react-i18next";
 import icon_ios from "@/assets/icon_ios.svg";
 import icon_andriod from "@/assets/icon_andriod.svg";
 import icon_chrome from "@/assets/icon_chrome.svg";
@@ -16,13 +16,15 @@ import {Button, Card, CardBody, Image} from "@heroui/react";
 import {siteConfig} from "@/config/site";
 
 export default function IndexPage() {
-    const { t,i18n } = useTranslation();
+    const {t, i18n} = useTranslation();
     return (
         <DefaultLayout>
             <div className="bg-[#FAFAFF] text-[#222222]">
                 <section className="h-[800px] flex flex-col justify-center relative w-full">
-                    <div className='pl-[120px] w-[542px] z-30'>
-                        {i18n.language ==='en'?<h1 className='text-[58px] font-bold text-[#252B42]'><span className='text-[#2A79F9]'>Hü</span>gging <span className='text-[#85DEFA]'>Fü</span>ture of Web3 & AI</h1>:<h1 className='text-[58px] font-bold text-[#252B42]'>{t('lk3')}</h1>}
+                    <div className='home-top-margin-left w-[442px] z-30'>
+                        {i18n.language === 'en' ? <h1 className='text-[58px] font-bold text-[#252B42]'><span
+                            className='text-[#2A79F9]'>Hü</span>gging <span className='text-[#85DEFA]'>Fü</span>ture of
+                            Web3 & AI</h1> : <h1 className='text-[58px] font-bold text-[#252B42]'>{t('lk3')}</h1>}
 
                         <p className='text-[#737373] text-[20px] mt-[32px]'>{t('lk4')}</p>
                         <div className='flex items-center mt-[38px]'>
@@ -30,9 +32,10 @@ export default function IndexPage() {
                             <Image src={icon_andriod} height={24} className='ml-4'></Image>
                             <Image src={icon_chrome} height={24} className='ml-4'></Image>
                             <a href={siteConfig.hufuApkLink} download>
-                            <Button color="primary"
-                                    className='ml-6 text-[20px] w-[200px] h-[60px] bg-gradient-to-tr from-[#3E78FF] to-[#60A0FF]'
-                                    radius="full" endContent={<Image src={icon_download} width={30}/>}>HuFu.apk</Button>
+                                <Button color="primary"
+                                        className='ml-6 text-[20px] w-[200px] h-[60px] bg-gradient-to-tr from-[#3E78FF] to-[#60A0FF]'
+                                        radius="full"
+                                        endContent={<Image src={icon_download} width={30}/>}>HuFu.apk</Button>
                             </a>
                         </div>
 
@@ -45,45 +48,43 @@ export default function IndexPage() {
                 </section>
                 <section className="bg-[#F3F3FC] flex flex-col items-center relative w-full pt-[80px]">
                     <p className='text-[42px] font-medium mb-[60px]'>{t('lk5')}</p>
-                    <div>
 
-                    </div>
-                    <div className='item-info-wrapper'>
+                    <div className='item-info-wrapper com-width '>
                         <div className='item-info-app relative flex flex-col justify-center'>
                             <div className='absolute z-20 text-white pl-[150px] w-[600px]'>
                                 <p className='text-[38px] font-bold'>{t('lk6')}</p>
                                 <p className='text-[20px] mt-[24px]'>{t('lk7')}</p>
                             </div>
-                            <Image src={card_img_1} className='w-full'></Image>
+                            <img src={card_img_1} className='w-full' alt=''></img>
                         </div>
 
                     </div>
-                    <div className='item-info-wrapper'>
+                    <div className='item-info-wrapper com-width'>
                         <div className='item-info-app relative flex flex-col justify-center'>
                             <div className='absolute z-20 text-white pl-[150px]  w-[600px]'>
                                 <p className='text-[38px] font-bold'>{t('lk8')}</p>
                                 <p className='text-[20px] mt-[24px]'>{t('lk9')}</p>
                             </div>
-                            <Image src={card_img_2} className='w-full'></Image>
+                            <img src={card_img_2} className='w-full' alt=''></img>
                         </div>
 
                     </div>
-                    <div className='item-info-wrapper'>
+                    <div className='item-info-wrapper com-width'>
                         <div className='item-info-app relative flex flex-col justify-center'>
                             <div className='absolute z-20 text-white pl-[150px] w-[600px]'>
                                 <p className='text-[38px] font-bold'>{t('lk10')}</p>
                                 <p className='text-[20px] mt-[24px]'>{t('lk11')}</p>
                                 <p className='text-[20px] mt-[4px]'>{t('lk12')}</p>
                             </div>
-                            <Image src={card_img_3} className='w-full'></Image>
+                            <img src={card_img_3} className='w-full' alt=''></img>
                         </div>
 
                     </div>
                 </section>
-                <section className="flex flex-col items-center  relative w-full pt-[86px]">
-                    <div className='flex justify-center items-center '>
-                        <Image src={info_img_1}></Image>
-                        <Card className='ml-[40px] h-[370px] w-[872px] bg-[#F4F4F7]'>
+                <section className="flex flex-col items-center  relative w-full card-padding-top">
+                    <div className='flex justify-between items-center card-margin-top com-width'>
+                        <img src={info_img_1} className='flex-shrink-0' width={370} alt=''></img>
+                        <Card className='ml-[40px] h-[370px] bg-[#F4F4F7] flex-auto'>
                             <CardBody className='flex flex-col justify-center  items-center px-[42px]'>
                                 <p className='font-bold text-[32px]'>{t('lk13')}<span
                                     className='text-[#0077EB]'>{t('lk14')}</span></p>
@@ -93,9 +94,9 @@ export default function IndexPage() {
                             </CardBody>
                         </Card>
                     </div>
-                    <div className='flex justify-center items-center mt-[36px]'>
+                    <div className='flex justify-center items-center card-margin-top com-width'>
 
-                        <Card className='mr-[40px] h-[370px] w-[872px] bg-[#F4F4F7]'>
+                        <Card className='mr-[40px] h-[370px] flex-auto bg-[#F4F4F7]'>
                             <CardBody className='flex flex-col justify-center  items-center px-[42px]'>
                                 <p className='font-bold text-[32px]'><span className='text-[#0077EB]'>{t('lk16')}</span>Web3
                                 </p>
@@ -104,11 +105,11 @@ export default function IndexPage() {
                                 </p>
                             </CardBody>
                         </Card>
-                        <Image src={info_img_2}></Image>
+                        <img src={info_img_2} className='flex-shrink-0' width={370} alt=''></img>
                     </div>
-                    <div className='flex justify-center items-center mt-[36px]'>
-                        <Image src={info_img_3}></Image>
-                        <Card className='ml-[40px] h-[370px] w-[872px] bg-[#F4F4F7]'>
+                    <div className='flex justify-center items-center card-margin-top com-width'>
+                        <img src={info_img_3} className='flex-shrink-0' width={370} alt=''></img>
+                        <Card className='ml-[40px] h-[370px] flex-auto bg-[#F4F4F7]'>
                             <CardBody className='flex flex-col justify-center  items-center px-[42px]'>
                                 <p className='font-bold text-[32px]'><span className='text-[#0077EB]'>{t('lk18')}</span>Web3
                                 </p>
@@ -120,11 +121,11 @@ export default function IndexPage() {
                     </div>
                 </section>
                 <section className=" flex flex-col items-center relative w-full pt-[80px] pb-[80px]">
-                    <p className='text-[42px] font-medium'>{t('lk20')}</p>
-                    <div className='w-[1280px] text-justify text-[18px] mb-[40px] mt-[32px] text-[#666666]'>
+                    <p className='text-[42px] font-medium '>{t('lk20')}</p>
+                    <div className=' text-justify text-[18px] mb-[40px] mt-[32px] text-[#666666] com-width'>
                         {t('lk21')}
                     </div>
-                    <Image src={ecology_img}></Image>
+                    <img src={ecology_img} className='com-width' alt=''/>
                 </section>
             </div>
         </DefaultLayout>

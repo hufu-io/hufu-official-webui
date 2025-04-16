@@ -1,5 +1,4 @@
 .item-info-wrapper {
-    width: 1280px;
     position: -webkit-sticky;
     position: sticky;
     height: 80vh;
@@ -10,4 +9,75 @@
     gap: 10rem;
     margin-bottom: unset;
     grid-template-columns: repeat(2, 1fr);
+}
+
+@media screen and (min-width: 1290px) and (max-width: 1500px) {
+    .home-top-margin-left {
+        margin-left: 120px;
+    }
+
+    .com-width {
+        width: 80%
+    }
+
+    .card-padding-top {
+        padding-top: 86px;
+    }
+
+    .card-margin-top {
+        margin-top: 36px;
+    }
+}
+
+@media screen and (min-width: 1501px) and (max-width: 1700px) {
+    .home-top-margin-left {
+        margin-left: 180px;
+    }
+
+    .com-width {
+        width: 86%
+    }
+
+    .card-padding-top {
+        padding-top: 86px;
+    }
+
+    .card-margin-top {
+        margin-top: 80px;
+    }
+}
+
+
+@media screen and (min-width: 1701px) and (max-width: 1800px) {
+    .home-top-margin-left {
+        margin-left: 280px;
+    }
+
+    .com-width {
+        width: 80%
+    }
+
+    .card-padding-top {
+        padding-top: 36px;
+    }
+
+    .card-margin-top {
+        margin-top: 80px;
+    }
+}
+
+@media screen and (min-width: 1801px) and (max-width: 3000px) {
+    .home-top-margin-left {
+        margin-left: 380px;
+    }
+
+    .com-width {
+        width: 80%
+    }
+    .card-padding-top {
+        padding-top: 120px;
+    }
+    .card-margin-top {
+        margin-top: 100px;
+    }
 }
