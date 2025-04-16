@@ -16,13 +16,13 @@ export default function DefaultLayout({
 }) {
   const screenWidth = window.innerWidth;
   const newIsDesktop = screenWidth >= 768;
-
+  const hasFooter = location.pathname.indexOf("/faq") > -1
   return (
     <div className="relative  flex flex-col ">
       {newIsDesktop ? <Navbar /> : <NavbarM />}
       <main className='pt-[60px]'>{children}</main>
       {newIsDesktop ? (
-        <footer className="w-full flex items-center justify-between h-[100px] px-[80px]" style={{background:'linear-gradient(90.00deg, rgb(34, 34, 34),rgb(102, 102, 102) 100%)'}}>
+        <footer className="w-full flex items-center justify-between h-[100px] px-[80px]" style={{background:'linear-gradient(90.00deg, rgb(34, 34, 34),rgb(102, 102, 102) 100%)',display:hasFooter?'none':'flex'}}>
             <p className="text-[14px] text-white">© 2024 HuFu Wallet All Rights Reserved.</p>
             <div className="flex justify-end items-center">
               <a

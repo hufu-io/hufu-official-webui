@@ -64,9 +64,14 @@ export const Navbar = () => {
       </NavbarContent>
       <NavbarContent justify="end">
         <NavbarItem className="relative overflow-hidden cursor-pointer mr-[48px]">
-          <div className="flex items-center ml-[48px]">
+          <Link
+              className="flex items-center ml-[48px]"
+              color="foreground"
+              href="/faq"
+          >
             {t("lk2")}
-          </div>
+          </Link>
+
 
         </NavbarItem>
         <Dropdown
