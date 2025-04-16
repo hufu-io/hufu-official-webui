@@ -10,6 +10,18 @@
     margin-bottom: unset;
     grid-template-columns: repeat(2, 1fr);
 }
+.notice-content{
+    background-color: rgba(104, 178, 239, .1);
+    padding: 0 20px;
+    height: 58px;
+}
+.notice-content a{
+    line-height: 58px;
+    padding: 0 20px;
+}
+.notice-content a:hover{
+    color: #3E78FF;
+}
 
 @media screen and (min-width: 1290px) and (max-width: 1500px) {
     .home-top-margin-left {

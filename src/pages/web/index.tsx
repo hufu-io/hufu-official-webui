@@ -14,12 +14,59 @@ import card_img_2 from "@/assets/card_img_2.webp";
 import card_img_3 from "@/assets/card_img_3.webp";
 import {Button, Card, CardBody, Image} from "@heroui/react";
 import {siteConfig} from "@/config/site";
+import {useEffect, useState} from "react";
+import api from "@/api";
+import Marquee from "react-marquee-slider";
+import icon_notice from "@/assets/icon_notice.svg";
 
 export default function IndexPage() {
     const {t, i18n} = useTranslation();
+    const [noticeList, setNoticeList] = useState<any[]>([]);
+    useEffect(() => {
+        const initData = async () => {
+            const data = await api.getNoticeList({
+                first_sort: 1,
+                lang: ["zh-CN", "zh-HK", "zh"].includes(i18n.language) ? 1 : 2,
+                status: 1,
+                size: 15,
+                page: 1
+            })
+            console.log(data)
+            setNoticeList(data.list)
+        }
+        void initData()
+    }, [])
     return (
         <DefaultLayout>
             <div className="bg-[#FAFAFF] text-[#222222]">
+                {noticeList.length > 0 && <div className='notice-content flex justify-center'>
+                    <div className='w-[600px] flex justify-center items-center'>
+                        <div className='pr-4'>
+                            <Image src={icon_notice} width={28} className='mr-2'></Image>
+                        </div>
+
+                        <Marquee
+                            gradient={false}
+                            speed={10}
+                            pauseOnHover={true}
+                            play={noticeList.length > 1 ? true : false}
+                        >
+                            {noticeList.map((v: any) => {
+                                return (
+                                    <a
+                                        className="flex"
+                                        href={v.detail_url}
+                                        rel="noreferrer"
+                                        target="_blank"
+                                    >
+                                        {v.title}
+                                    </a>
+                                );
+                            })}
+                        </Marquee>
+                    </div>
+                </div>}
+
                 <section className="h-[800px] flex flex-col justify-center relative w-full">
                     <div className='home-top-margin-left w-[442px] z-30'>
                         {i18n.language === 'en' ? <h1 className='text-[58px] font-bold text-[#252B42]'><span

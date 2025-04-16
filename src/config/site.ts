@@ -4,6 +4,7 @@ export const siteConfig = {
   name: "HuFu",
   description: "Secure, seamless blockchain asset management for decentralized finance.",
   hufuApkLink:"https://cdn.hufu.io/app/hufu-latest.apk",
+
   developerLinks: {
     github: "https://github.com/fullon-labs",
     twitter: "https://twitter.com/fullonlabs",
