@@ -54,7 +54,7 @@ export const NavbarM = () => {
           <Link
             className="flex justify-start items-center gap-1"
             color="foreground"
-            href="/"
+            href="/m"
           >
             <Image className="rounded-none" height={28} src={logo} />
           </Link>
@@ -69,7 +69,7 @@ export const NavbarM = () => {
             <Link
                 className="flex justify-start items-center gap-1"
                 color="foreground"
-                href="/"
+                href="/m"
             >
               <p className='text-[16px]'>{t("lk1")}</p>
             </Link>
