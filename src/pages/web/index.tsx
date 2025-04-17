@@ -22,20 +22,20 @@ import icon_notice from "@/assets/icon_notice.svg";
 export default function IndexPage() {
     const {t, i18n} = useTranslation();
     const [noticeList, setNoticeList] = useState<any[]>([]);
-    useEffect(() => {
-        const initData = async () => {
-            const data = await api.getNoticeList({
-                first_sort: 1,
-                lang: ["zh-CN", "zh-HK", "zh"].includes(i18n.language) ? 1 : 2,
-                status: 1,
-                size: 15,
-                page: 1
-            })
-            console.log(data)
-            setNoticeList(data.list)
-        }
-        void initData()
-    }, [])
+    // useEffect(() => {
+    //     const initData = async () => {
+    //         const data = await api.getNoticeList({
+    //             first_sort: 1,
+    //             lang: ["zh-CN", "zh-HK", "zh"].includes(i18n.language) ? 1 : 2,
+    //             status: 1,
+    //             size: 15,
+    //             page: 1
+    //         })
+    //         console.log(data)
+    //         setNoticeList(data.list)
+    //     }
+    //     void initData()
+    // }, [])
     return (
         <DefaultLayout>
             <div className="bg-[#FAFAFF] text-[#222222]">
