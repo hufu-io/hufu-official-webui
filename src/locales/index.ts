@@ -24,7 +24,13 @@ if (navigator.language === "zh-TW") {
 if (navigator.language === "en-US") {
     defaultLange = "en";
 }
-
+if (
+    !["en", "zh-CN", "zh-HK", "es", "fr", "ja", "ko", "zh-SG"].includes(
+        defaultLange,
+    )
+) {
+    defaultLange = "en";
+}
 console.log("language:", navigator.language);
 i18n
     .use(LanguageDetector) // 自动检测用户语言
