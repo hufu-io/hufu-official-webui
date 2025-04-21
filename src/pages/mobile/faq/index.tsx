@@ -3,7 +3,7 @@ import {Accordion, AccordionItem} from "@heroui/react";
 import { useTranslation } from "react-i18next";
 
 export default function FaqPage() {
-    const { t, i18n } = useTranslation();
+    const { t } = useTranslation();
     return (
         <DefaultLayout>
           <div className='flex flex-col items-center py-[36px]' >

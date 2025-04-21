@@ -1,5 +1,5 @@
 import DefaultLayout from "@/layouts/default";
-import {Accordion, AccordionItem, Card, CardBody} from "@heroui/react";
+import {Card, CardBody} from "@heroui/react";
 import {useEffect, useState} from "react";
 import api from "@/api";
 import {useTranslation} from "react-i18next";
@@ -12,7 +12,7 @@ export default function NoticePage() {
         const initData = async () => {
             const data = await api.getNoticeList({
                 first_sort: 1,
-                lang: ["zh-CN", "zh-HK", "zh"].includes(i18n.language) ? 1 : 2,
+                lang: ["zh-CN", "zh-HK", "zh","zh-SG"].includes(i18n.language) ? 1 : 2,
                 status: 1,
                 size: 15,
                 page: 1
