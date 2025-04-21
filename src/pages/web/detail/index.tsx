@@ -1,12 +1,9 @@
 import DefaultLayout from "@/layouts/default";
-import {Accordion, AccordionItem, Card, CardBody} from "@heroui/react";
 import {useEffect, useState} from "react";
 import api from "@/api";
-import {useTranslation} from "react-i18next";
 import {useParams} from "react-router-dom";
-
+import dayjs from 'dayjs';
 export default function NoticeDetailPage() {
-    const {i18n} = useTranslation();
     const {id} = useParams();
     console.log('id', id)
     const [noticeInfo, setNoticeInfo] = useState<any>({});
@@ -23,9 +20,16 @@ export default function NoticeDetailPage() {
     return (
         <DefaultLayout>
             <div className='flex flex-col py-[60px] px-[152px]'>
-                <div>
-                    <h1>{noticeInfo.title}</h1>
-                </div>
+                <h1 className='font-bold text-[28px] text-black'>{noticeInfo.title}</h1>
+                <p className='text-[14px] text-[#a1a5b8] mt-[14px]'>
+                    {noticeInfo.released_at
+                        ? dayjs(noticeInfo.released_at).format('YYYY-MM-DD HH:mm:ss')
+                        : ''}
+                </p>
+                <div
+                    className='mt-[24px] text-[#3d5066] leading-[32px]'
+                    dangerouslySetInnerHTML={{ __html: noticeInfo.content }}
+                ></div>
             </div>
         </DefaultLayout>
     )
