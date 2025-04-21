@@ -41,7 +41,7 @@ export default function IndexPageM() {
             </section>
             <section className="bg-[#F3F3FC] flex flex-col items-center relative w-full text-center pt-[48px]">
                 <p className='text-[20px] font-medium mb-[48px]'>{t('lk5')}</p>
-                <div className='item-info-wrapper'>
+                <div className='item-info-mp-wrapper'>
                     <div className='item-info-app relative flex flex-col items-center'>
                         <div className='absolute top-[36px] z-20 text-white w-[280px]'>
                             <p className='text-[20px] font-bold'>{t('lk6')}</p>
@@ -51,7 +51,7 @@ export default function IndexPageM() {
                     </div>
 
                 </div>
-              <div className='item-info-wrapper'>
+              <div className='item-info-mp-wrapper'>
                 <div className='item-info-app relative flex flex-col items-center'>
                   <div className='absolute top-[36px] z-20 text-white w-[280px]'>
                             <p className='text-[20px] font-bold'>{t('lk8')}</p>
@@ -61,7 +61,7 @@ export default function IndexPageM() {
                     </div>
 
                 </div>
-              <div className='item-info-wrapper'>
+              <div className='item-info-mp-wrapper'>
                 <div className='item-info-app relative flex flex-col items-center'>
                   <div className='absolute top-[36px] z-20 text-white w-[280px]'>
                             <p className='text-[20px] font-bold'>{t('lk10')}</p>
