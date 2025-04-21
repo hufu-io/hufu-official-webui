@@ -14,8 +14,7 @@ import card_img_2 from "@/assets/card_img_2.webp";
 import card_img_3 from "@/assets/card_img_3.webp";
 import {Button, Card, CardBody, Image} from "@heroui/react";
 import {siteConfig} from "@/config/site";
-import {useEffect, useState} from "react";
-import api from "@/api";
+import {useState} from "react";
 import Marquee from "react-marquee-slider";
 import icon_notice from "@/assets/icon_notice.svg";
 
