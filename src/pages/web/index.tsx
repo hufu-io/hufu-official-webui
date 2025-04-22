@@ -5,9 +5,9 @@ import icon_andriod from "@/assets/icon_andriod.svg";
 import icon_chrome from "@/assets/icon_chrome.svg";
 import icon_download from "@/assets/icon_download.svg";
 import bg_phone from "@/assets/bg_phone.webp";
-import info_img_1 from "@/assets/info_img_1.svg";
-import info_img_2 from "@/assets/info_img_2.svg";
-import info_img_3 from "@/assets/info_img_3.svg";
+import info_img_1 from "@/assets/info_img_1.webp";
+import info_img_2 from "@/assets/info_img_2.webp";
+import info_img_3 from "@/assets/info_img_3.webp";
 import ecology_img from "@/assets/ecology_img.svg";
 import card_img_1 from "@/assets/card_img_1.webp";
 import card_img_2 from "@/assets/card_img_2.webp";
@@ -129,8 +129,11 @@ export default function IndexPage() {
                 </section>
                 <section className="flex flex-col items-center  relative w-full card-padding-top">
                     <div className='flex justify-between items-center card-margin-top com-width'>
-                        <img src={info_img_1} className='flex-shrink-0' width={370} alt=''></img>
-                        <Card className='ml-[40px] h-[370px] bg-[#F4F4F7] flex-auto'>
+                        <img src={info_img_1} className='flex-shrink-0'  data-aos="fade-right"
+                             data-aos-offset="200"
+                             data-aos-easing="ease-in-sine" width={370} alt=''></img>
+                        <Card className='ml-[40px] h-[370px] bg-[#F4F4F7] flex-auto' data-aos="fade-left"   data-aos-offset="200"
+                              data-aos-easing="ease-in-sine" >
                             <CardBody className='flex flex-col justify-center  items-center px-[42px]'>
                                 <p className='font-bold text-[32px]'>{t('lk13')}<span
                                     className='text-[#0077EB]'>{t('lk14')}</span></p>
@@ -142,7 +145,9 @@ export default function IndexPage() {
                     </div>
                     <div className='flex justify-center items-center card-margin-top com-width'>
 
-                        <Card className='mr-[40px] h-[370px] flex-auto bg-[#F4F4F7]'>
+                        <Card className='mr-[40px] h-[370px] flex-auto bg-[#F4F4F7]' data-aos="fade-right"
+                              data-aos-offset="200"
+                              data-aos-easing="ease-in-sine" >
                             <CardBody className='flex flex-col justify-center  items-center px-[42px]'>
                                 <p className='font-bold text-[32px]'><span className='text-[#0077EB]'>{t('lk16')}</span>Web3
                                 </p>
@@ -151,11 +156,15 @@ export default function IndexPage() {
                                 </p>
                             </CardBody>
                         </Card>
-                        <img src={info_img_2} className='flex-shrink-0' width={370} alt=''></img>
+                        <img src={info_img_2} className='flex-shrink-0' width={370} alt='' data-aos="fade-left"   data-aos-offset="200"
+                             data-aos-easing="ease-in-sine"></img>
                     </div>
                     <div className='flex justify-center items-center card-margin-top com-width'>
-                        <img src={info_img_3} className='flex-shrink-0' width={370} alt=''></img>
-                        <Card className='ml-[40px] h-[370px] flex-auto bg-[#F4F4F7]'>
+                        <img src={info_img_3} className='flex-shrink-0' width={370} alt='' data-aos="fade-right"
+                             data-aos-offset="200"
+                             data-aos-easing="ease-in-sine"></img>
+                        <Card className='ml-[40px] h-[370px] flex-auto bg-[#F4F4F7]' data-aos="fade-left"   data-aos-offset="200"
+                              data-aos-easing="ease-in-sine">
                             <CardBody className='flex flex-col justify-center  items-center px-[42px]'>
                                 <p className='font-bold text-[32px]'><span className='text-[#0077EB]'>{t('lk18')}</span>Web3
                                 </p>

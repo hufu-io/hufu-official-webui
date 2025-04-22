@@ -8,9 +8,15 @@ import FaqPageM from "@/pages/mobile/faq";
 import NoticePageM from "@/pages/mobile/notice";
 import NoticeDetailPageM from "@/pages/mobile/detail";
 import ResponsiveRedirect from "@/components/ResponsiveRedirect";
-
-
+import AOS from 'aos';
+import 'aos/dist/aos.css';
+import {useEffect} from "react";
 function App() {
+    useEffect(() => {
+        AOS.init({
+            duration: 1000, // Global animation duration
+        });
+    }, []);
     return (
 
             <>
