@@ -26,7 +26,7 @@ if (navigator.language === "en-US") {
 }
 if (
     !["en", "zh-CN", "zh-HK", "es", "fr", "ja", "ko", "zh-SG"].includes(
-        defaultLange,
+        defaultLange
     )
 ) {
     defaultLange = "en";

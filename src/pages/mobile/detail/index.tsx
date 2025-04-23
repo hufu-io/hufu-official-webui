@@ -20,15 +20,15 @@ export default function NoticeDetailPage() {
     }, [id])
     return (
         <DefaultLayout>
-            <div className='flex flex-col py-[24px] px-[16px] text-justify'>
+            <div className='flex flex-col py-[24px] px-[16px] '>
                 <h1 className='font-bold text-[28px] text-black'>{noticeInfo.title}</h1>
-                <p className='text-[14px] text-[#a1a5b8] mt-[12px]'>
+                {noticeInfo.first_sort == 2 ? null :  <p className='text-[14px] text-[#a1a5b8] mt-[12px]'>
                     {noticeInfo.released_at
                         ? dayjs(noticeInfo.released_at).format('YYYY-MM-DD HH:mm:ss')
                         : ''}
-                </p>
+                </p>}
                 <div
-                    className='mt-[18px] text-[16px] text-[#3d5066] leading-[36px]'
+                    className='text-justify mt-[18px] text-[16px] text-[#3d5066] leading-[36px]'
                     dangerouslySetInnerHTML={{__html: noticeInfo.content}}
                 ></div>
             </div>
