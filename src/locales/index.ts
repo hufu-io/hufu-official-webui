@@ -42,6 +42,9 @@ i18n
             "zh-HK": {
                 translation: zh_HK,
             },
+            "zh": {
+                translation: zh,
+            },
             "zh-SG": {
                 translation: zh,
             },

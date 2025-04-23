@@ -10,9 +10,9 @@ import icon_download from "@/assets/icon_download.svg";
 import card_img_mp_1 from "@/assets/card_img_mp_1.webp";
 import card_img_mp_2 from "@/assets/card_img_mp_2.webp";
 import card_img_mp_3 from "@/assets/card_img_mp_3.webp";
-import info_img_1 from "@/assets/info_img_1.svg";
-import info_img_2 from "@/assets/info_img_2.svg";
-import info_img_3 from "@/assets/info_img_3.svg";
+import info_img_1 from "@/assets/info_img_1.webp";
+import info_img_2 from "@/assets/info_img_2.webp";
+import info_img_3 from "@/assets/info_img_3.webp";
 import ecology_mp_img from "@/assets/ecology_mp_img.svg";
 
 export default function IndexPageM() {
@@ -41,7 +41,7 @@ export default function IndexPageM() {
             </section>
             <section className="bg-[#F3F3FC] flex flex-col items-center relative w-full text-center pt-[48px]">
                 <p className='text-[20px] font-medium mb-[48px]'>{t('lk5')}</p>
-                <div className='item-info-wrapper'>
+                <div className='item-info-mp-wrapper'>
                     <div className='item-info-app relative flex flex-col items-center'>
                         <div className='absolute top-[36px] z-20 text-white w-[280px]'>
                             <p className='text-[20px] font-bold'>{t('lk6')}</p>
@@ -51,7 +51,7 @@ export default function IndexPageM() {
                     </div>
 
                 </div>
-              <div className='item-info-wrapper'>
+              <div className='item-info-mp-wrapper'>
                 <div className='item-info-app relative flex flex-col items-center'>
                   <div className='absolute top-[36px] z-20 text-white w-[280px]'>
                             <p className='text-[20px] font-bold'>{t('lk8')}</p>
@@ -61,7 +61,7 @@ export default function IndexPageM() {
                     </div>
 
                 </div>
-              <div className='item-info-wrapper'>
+              <div className='item-info-mp-wrapper'>
                 <div className='item-info-app relative flex flex-col items-center'>
                   <div className='absolute top-[36px] z-20 text-white w-[280px]'>
                             <p className='text-[20px] font-bold'>{t('lk10')}</p>
@@ -74,7 +74,8 @@ export default function IndexPageM() {
                 </div>
             </section>
             <section className="flex flex-col items-center px-[12px] py-[36px] bg-[#FAFAFF]">
-                <Card className='p-[6px] bg-[#F4F4F7]'>
+
+                <Card className='p-[6px] bg-[#F4F4F7]'  data-aos="flip-up" data-aos-offset="300" data-aos-duration="3000">
                     <CardBody className='flex flex-col justify-center  items-center'>
                         <p className='font-bold text-[20px]'>{t('lk13')}<span
                             className='text-[#0077EB]'>{t('lk14')}</span></p>
@@ -85,7 +86,7 @@ export default function IndexPageM() {
                     </CardBody>
                 </Card>
 
-                <Card className='p-[6px] bg-[#F4F4F7] mt-[24px]'>
+                <Card className='p-[6px] bg-[#F4F4F7] mt-[24px]' data-aos="flip-down" data-aos-offset="300" data-aos-duration="6000">
                     <CardBody className='flex flex-col justify-center  items-center'>
                         <p className='font-bold text-[20px]'><span className='text-[#0077EB]'>{t('lk16')}</span>Web3</p>
                         <p className='text-justify mt-[16px] text-[14px] leading-[32px]'>
@@ -94,7 +95,7 @@ export default function IndexPageM() {
                         <img src={info_img_2} className='flex-shrink-0 mt-[24px]'  alt=''></img>
                     </CardBody>
                 </Card>
-                <Card className='p-[6px] bg-[#F4F4F7] mt-[24px]'>
+                <Card className='p-[6px] bg-[#F4F4F7] mt-[24px]' data-aos="flip-left" data-aos-offset="300" data-aos-duration="9000">
                     <CardBody className='flex flex-col justify-center  items-center'>
                         <p className='font-bold text-[20px]'><span className='text-[#0077EB]'>{t('lk18')}</span>Web3</p>
                         <p className='text-justify mt-[16px] text-[14px] leading-[32px]'>

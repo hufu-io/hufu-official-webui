@@ -14,7 +14,14 @@ class ServerApi {
 
     return data;
   };
+  getNoticeDetail = async (params) => {
+    const data = await get(
+        this.baseConfig.httpRequest + "/notice/detail",
+        params,
+    );
 
+    return data;
+  };
 }
 
 const classObj = new ServerApi();
