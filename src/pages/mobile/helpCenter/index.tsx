@@ -32,7 +32,7 @@ export default function HelpCenterPage() {
                                 <Link
                                     className="flex justify-start items-center gap-1"
                                     color="foreground"
-                                    href={`/m/noticeCenter/details/${item.id}`}
+                                    href={`/m/helpCenter/details/${item.id}`}
                                 >
                                     {item.title}
                                 </Link>
