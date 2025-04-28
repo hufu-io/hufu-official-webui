@@ -22,7 +22,7 @@ export default function DefaultLayout({
 }) {
     const screenWidth = window.innerWidth;
     const newIsDesktop = screenWidth >= 768;
-    const hasFooter = location.pathname.indexOf("/faq") > -1 || location.pathname.indexOf("/notice") > -1
+    const hasFooter = location.pathname.indexOf("/faq") > -1 || location.pathname.indexOf("/notice") > -1 || location.pathname.indexOf("/helpCenter") > -1
     return (
         <div className="relative  flex flex-col ">
             {newIsDesktop ? <Navbar/> : <NavbarM/>}
