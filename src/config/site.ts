@@ -3,7 +3,7 @@ export type SiteConfig = typeof siteConfig;
 export const siteConfig = {
   name: "HuFu",
   description: "Secure, seamless blockchain asset management for decentralized finance.",
-  hufuApkLink:"https://cdn.hufu.io/app/hufu-latest.apk",
+  hufuApkLink:"https://cdn.hufu.io/apk/hufu-latest.apk",
 
   developerLinks: {
     github: "https://github.com/fullon-labs",
