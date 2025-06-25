@@ -14,9 +14,10 @@ import info_img_1 from "@/assets/info_img_1.webp";
 import info_img_2 from "@/assets/info_img_2.webp";
 import info_img_3 from "@/assets/info_img_3.webp";
 import ecology_mp_img from "@/assets/ecology_mp_img.svg";
+import {TFunction} from "i18next";
 
 export default function IndexPageM() {
-    const {t, i18n} = useTranslation();
+    const {t, i18n} = useTranslation() as TFunction<any>;
     return (
         <DefaultLayout>
             <section className="flex flex-col justify-center items-center bg-[#FAFAFF]">
@@ -27,9 +28,17 @@ export default function IndexPageM() {
                 </div>
                 <p className='text-[#737373] text-[16px] mt-[10px]'>{t('lk4')}</p>
                 <div className='flex items-center mt-[38px]'>
+                    <a href={siteConfig.hufuAppleLink}   rel="noreferrer"
+                       target="_blank">
                     <Image src={icon_ios} height={20}></Image>
+                    </a>
+                    <a href={siteConfig.hufuApkLink} download>
                     <Image src={icon_andriod} height={20} className='ml-4'></Image>
+                    </a>
+                    <a href={siteConfig.hufuChromewebstore}   rel="noreferrer"
+                       target="_blank">
                     <Image src={icon_chrome} height={20} className='ml-4'></Image>
+                    </a>
                 </div>
                 <a href={siteConfig.hufuApkLink} className='mt-[18px]' download>
                     <Button color="primary"
