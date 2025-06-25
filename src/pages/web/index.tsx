@@ -17,9 +17,10 @@ import {siteConfig} from "@/config/site";
 import {useState} from "react";
 import Marquee from "react-marquee-slider";
 import icon_notice from "@/assets/icon_notice.svg";
+import {TFunction} from "i18next";
 
 export default function IndexPage() {
-    const {t, i18n} = useTranslation();
+    const {t, i18n} = useTranslation()  as TFunction<any>;
     const [noticeList, setNoticeList] = useState<any[]>([]);
     // useEffect(() => {
     //     const initData = async () => {
@@ -74,9 +75,17 @@ export default function IndexPage() {
 
                         <p className='text-[#737373] text-[20px] mt-[32px]'>{t('lk4')}</p>
                         <div className='flex items-center mt-[38px]'>
+                            <a href={siteConfig.hufuAppleLink}   rel="noreferrer"
+                               target="_blank">
                             <Image src={icon_ios} height={24}></Image>
+                            </a>
+                            <a href={siteConfig.hufuApkLink} download>
                             <Image src={icon_andriod} height={24} className='ml-4'></Image>
+                            </a>
+                            <a href={siteConfig.hufuChromewebstore}   rel="noreferrer"
+                               target="_blank">
                             <Image src={icon_chrome} height={24} className='ml-4'></Image>
+                            </a>
                             <a href={siteConfig.hufuApkLink} download>
                                 <Button color="primary"
                                         className='ml-6 text-[20px] w-[200px] h-[60px] bg-gradient-to-tr from-[#3E78FF] to-[#60A0FF]'
