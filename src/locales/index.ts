@@ -9,29 +9,30 @@ import fr from "./fr.json";
 import ja from "./ja.json";
 import ko from "./ko.json";
 import zh_HK from "./zh_HK.json";
+import {siteConfig} from "@/config/site";
 
-let defaultLange = navigator.language;
+const rawLang = navigator.language;
 
-if (navigator.language === "zh") {
-    defaultLange = "zh-HK";
+// 统一语言映射表
+const langAliasMap: Record<string, string> = {
+    "zh": "zh-HK",
+    "zh-CN": "zh-HK",
+    "zh-TW": "zh-HK",
+    "zh-SG": "zh-SG", // 注意：zh-SG 是受支持的 key，映射应保留
+    "en-US": "en",
+};
+
+// 获取语言 key 列表
+const languageKeys = Object.keys(siteConfig.languagesOption);
+
+// 应用映射
+let defaultLang = langAliasMap[rawLang] || rawLang;
+
+// fallback：不支持的语言 → en
+if (!languageKeys.includes(defaultLang)) {
+    defaultLang = "en";
 }
-if (navigator.language === "zh-CN") {
-    defaultLange = "zh-HK";
-}
-if (navigator.language === "zh-TW") {
-    defaultLange = "zh-HK";
-}
-if (navigator.language === "en-US") {
-    defaultLange = "en";
-}
-if (
-    !["en", "zh-CN", "zh-HK", "es", "fr", "ja", "ko", "zh-SG"].includes(
-        defaultLange
-    )
-) {
-    defaultLange = "en";
-}
-console.log("language:", navigator.language);
+
 i18n
     .use(LanguageDetector) // 自动检测用户语言
     .use(initReactI18next) // 绑定 react-i18next
@@ -53,14 +54,14 @@ i18n
             ja: {translation: ja},
             ko: {translation: ko},
         },
-        fallbackLng: defaultLange, // 默认语言
+        fallbackLng: defaultLang, // 默认语言
         // lng: navigator.language, // 默认语言
         debug: true, // 开启调试模式
         interpolation: {
             escapeValue: false, // React 已经安全转义
         },
         detection: {
-            order: ["localStorage", defaultLange], // 先检查 localStorage，再检查浏览器语言
+            order: ["localStorage", defaultLang], // 先检查 localStorage，再检查浏览器语言
             caches: ["localStorage"], // 语言设置存储在 localStorage
         },
     });

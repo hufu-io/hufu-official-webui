@@ -19,13 +19,23 @@ import ResponsiveRedirect from "@/components/ResponsiveRedirect";
 import AOS from 'aos';
 import 'aos/dist/aos.css';
 import {useEffect} from "react";
+import {siteConfig} from "@/config/site";
+import {useTranslation} from "react-i18next";
+import {TFunction} from "i18next";
 
 function App() {
+    const { i18n } = useTranslation() as TFunction<any>;
     useEffect(() => {
         AOS.init({
             duration: 1000, // Global animation duration
         });
     }, []);
+    useEffect(() => {
+        const languageKeys = Object.keys(siteConfig.languagesOption);
+        if(!languageKeys.includes(i18n.language)){
+            i18n.changeLanguage("en").catch(() => {});
+        }
+    }, [i18n.language]);
     return (
 
             <>

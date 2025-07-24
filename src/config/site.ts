@@ -6,6 +6,26 @@ export const siteConfig = {
   hufuApkLink:"https://cdn.hufu.io/apk/hufu-latest.apk",
   hufuChromewebstore:"https://chromewebstore.google.com/detail/bhlplnlefbpjjmakenlpngjojneobpof?utm_source=item-share-cb",
   hufuAppleLink:"https://apps.apple.com/hk/app/hufu-wallet/id6745240051",
+  languagesList:[
+    { label: "en", value: "English" },
+    { label: "ja", value: "日本語" },
+    { label: "ko", value: "한국어" },
+    { label: "fr", value: "Français" },
+    { label: "es", value: "Español" },
+    { label: "zh-CN", value: "简体" },
+    { label: "zh-HK", value: "繁體" },
+
+  ],
+  languagesOption:{
+    "en":"English",
+    "ja":"日本語",
+    "ko":"한국어",
+    "zh-CN":"简体",
+    "zh-HK":"繁體",
+    "zh-SG":"简体",
+    "fr":"Français",
+    "es":"Español"
+  },
   developerLinks: {
     github: "https://github.com/fullon-labs",
     twitter: "https://twitter.com/fullonlabs",

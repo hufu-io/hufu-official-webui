@@ -16,15 +16,6 @@ import icon_arrow_top_right from "@/assets/icon_arrow_top_right.svg";
 import { StorageHelper } from "@/utils/storage";
 import { siteConfig } from "@/config/site";
 
-const languagesList = [
-  { label: "en", value: "English" },
-  { label: "fr", value: "Français" },
-  { label: "ja", value: "日本語" },
-  { label: "ko", value: "한국어" },
-  { label: "es", value: "Español" },
-  { label: "zh-CN", value: "中文" },
-  { label: "zh-HK", value: "繁體" },
-];
 
 export const NavbarM = () => {
   const { t, i18n } = useTranslation();
@@ -99,7 +90,7 @@ export const NavbarM = () => {
             </div>
             {selectedMenu === "languages" && (
               <div className="flex flex-col items-center text-[16px]">
-                {languagesList.map((item: any) => {
+                {siteConfig.languagesList.map((item: any) => {
                   return (
                     <div
                       key={item.label}

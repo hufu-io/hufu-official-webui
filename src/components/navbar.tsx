@@ -20,16 +20,8 @@ import logo from "@/assets/logo.png";
 import icon_language from "@/assets/icon_language.svg";
 import icon_arrow_down from "@/assets/icon_arrow_down.svg";
 import { StorageHelper } from "@/utils/storage";
+import {siteConfig} from "@/config/site";
 
-const languagesList = [
-  { label: "en", value: "English" },
-  { label: "fr", value: "Français" },
-  { label: "ja", value: "日本語" },
-  { label: "ko", value: "한국어" },
-  { label: "es", value: "Español" },
-  { label: "zh-CN", value: "中文" },
-  { label: "zh-HK", value: "繁體" },
-];
 
 export const Navbar = () => {
   const { t, i18n } = useTranslation();
@@ -86,10 +78,7 @@ export const Navbar = () => {
             <div className="flex items-center cursor-pointer">
               <Image height={20} src={icon_language} />
               <p className="ml-4 mr-2 text-[16px] w-[50px] text-[#222222]">
-                {
-                  languagesList.find((item) => item.label === i18n.language)
-                    ?.value
-                }
+                {siteConfig.languagesOption[i18n.language]}
               </p>
               <Image src={icon_arrow_down} width={8} />
             </div>
@@ -102,7 +91,7 @@ export const Navbar = () => {
             variant="faded"
             onSelectionChange={(e) => changeLang(e)}
           >
-            {languagesList.map((item: any) => {
+            {siteConfig.languagesList.map((item: any) => {
               return <DropdownItem key={item.label}>{item.value}</DropdownItem>;
             })}
           </DropdownMenu>
