@@ -5,7 +5,7 @@ import {
   NavbarContent,
   NavbarMenu,
   NavbarMenuToggle,
-} from "@heroui/navbar";
+} from "@heroui/react";
 import { Image } from "@heroui/react";
 import { useState } from "react";
 import { useTranslation } from "react-i18next";

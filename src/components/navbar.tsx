@@ -4,7 +4,7 @@ import {
   NavbarBrand,
   NavbarContent,
   NavbarItem,
-} from "@heroui/navbar";
+} from "@heroui/react";
 import {
   Dropdown,
   DropdownItem,
