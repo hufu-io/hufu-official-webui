@@ -3,7 +3,7 @@ import {Card, CardBody} from "@heroui/react";
 import {useEffect, useState} from "react";
 import api from "@/api";
 import {useTranslation} from "react-i18next";
-import {Link} from "@heroui/link";
+import {Link} from "react-router-dom";
 
 export default function NoticePage() {
     const {i18n} = useTranslation();

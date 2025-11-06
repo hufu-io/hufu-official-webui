@@ -1,4 +1,4 @@
-import { Link } from "@heroui/link";
+import { Link } from "react-router-dom";
 import {
   Navbar as HeroUINavbar,
   NavbarBrand,
