@@ -5,7 +5,7 @@ export const siteConfig = {
   description: "Secure, seamless blockchain asset management for decentralized finance.",
   hufuApkLink:"https://cdn.hufu.io/apk/prod/hufu-latest.apk",
   googlePlayLink:"https://play.google.com/store/apps/details?id=com.hufu.flutter",
-  hufuChromewebstore:"https://chromewebstore.google.com/detail/bhlplnlefbpjjmakenlpngjojneobpof?utm_source=item-share-cb",
+  hufuChromewebstore:"https://chromewebstore.google.com/detail/hufu-wallet/eeaniaajpipfaknedgpmjmdjdbglbhoe?utm_source=item-share-cb",
   hufuAppleLink:"https://apps.apple.com/hk/app/hufu-wallet/id6745240051",
   languagesList:[
     { label: "en", value: "English" },
