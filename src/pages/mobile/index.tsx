@@ -35,7 +35,7 @@ export default function IndexPageM() {
                     <a href={siteConfig.googlePlayLink} download>
                     <Image src={icon_andriod} height={20} className='ml-4'></Image>
                     </a>
-                    <a href={siteConfig.hufuChromewebstore}   rel="noreferrer"
+                    <a href={siteConfig.hufuChromewebstore+i18n.language}   rel="noreferrer"
                        target="_blank">
                     <Image src={icon_chrome} height={20} className='ml-4'></Image>
                     </a>

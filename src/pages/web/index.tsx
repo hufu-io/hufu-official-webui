@@ -79,10 +79,11 @@ export default function IndexPage() {
                                target="_blank">
                             <Image src={icon_ios} height={24}></Image>
                             </a>
-                            <a href={siteConfig.googlePlayLink} download>
-                            <Image src={icon_andriod} height={24} className='ml-4'></Image>
+                             <a href={siteConfig.googlePlayLink} download>
+                                <Image src={icon_andriod} height={24} className='ml-4'></Image>
                             </a>
-                            <a href={siteConfig.hufuChromewebstore}   rel="noreferrer"
+
+                            <a href={siteConfig.hufuChromewebstore+i18n.language}   rel="noreferrer"
                                target="_blank">
                             <Image src={icon_chrome} height={24} className='ml-4'></Image>
                             </a>
