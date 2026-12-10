@@ -1,5 +1,9 @@
 {
   "rewrites": [
+    { "source": "/privacy", "destination": "/privacy/index.html" },
+    { "source": "/privacy/", "destination": "/privacy/index.html" },
+    { "source": "/account-deletion", "destination": "/account-deletion/index.html" },
+    { "source": "/account-deletion/", "destination": "/account-deletion/index.html" },
     { "source": "/(.*)", "destination": "/" }
   ]
 }
